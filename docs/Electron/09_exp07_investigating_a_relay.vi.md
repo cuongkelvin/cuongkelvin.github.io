@@ -26,7 +26,7 @@ Một số relay loại nặng (heavy-duty) kiểu cũ (old-school) được đ�
 
 ## Cẩn thận: Vấn đề cực tính
 
-Nguồn điện bạn cấp cho relay để làm nó hoạt động được gọi là *operating current*. Nguồn này được đặt vào cặp chân ở một đầu, được nối với một *coil* bên trong relay.
+Nguồn điện bạn cấp cho relay để làm nó hoạt động được gọi là *dòng điện hoạt động* (operating current). Nguồn này được đặt vào cặp chân ở một đầu, được nối với một *coil* bên trong relay.
 
 Ở nhiều relay, coil không có cực tính—phía dương của nguồn có thể nối với chân nào cũng được. Ở các relay khác, cực tính là quan trọng. Loại relay tôi đề nghị cho thí nghiệm này không kén cực tính, nhưng nếu bạn dùng loại relay khác, hãy luôn kiểm tra datasheet của nó để chắc chắn.
 
@@ -36,7 +36,7 @@ Bước đầu tiên là đảm bảo relay của bạn hoạt động. Trong H�
 
 Giờ hãy thử chuyển test lead đen sang chân còn trống gần bạn hơn một nấc. Hành vi của meter bị đảo ngược, nên nó kêu bíp khi bạn không ấn nút, và ngừng kêu khi bạn ấn. Nếu bạn đang nghĩ rằng có lẽ bên trong relay có một switch double-throw, bạn hoàn toàn đúng. Nguồn từ pin gạt switch.
 
-Tại sao điều này hữu ích? Vì relay có thể được kích hoạt bởi một voltage nhỏ và một current nhỏ, nhưng có thể chuyển mạch voltage lớn hơn hoặc current cao hơn. Ví dụ, khi bạn khởi động ô tô, một ổ khoá điện tương đối nhỏ, rẻ (hoặc một cảm biến được điều khiển bằng remote cầm tay) gửi một tín hiệu nhỏ qua một sợi dây mảnh, rẻ tiền tới một relay đặt gần motor khởi động. Relay kích hoạt motor qua một sợi dây dày hơn, đắt hơn nhiều, có khả năng mang tới 100 amp. Tương tự, bên trong máy giặt, ở đâu đó có một timer gửi tín hiệu tới một relay nối nguồn cho motor quay lồng giặt đầy quần áo ướt.
+Tại sao điều này hữu ích? Vì relay có thể được kích hoạt bởi một điện áp nhỏ và một dòng điện nhỏ, nhưng có thể chuyển mạch điện áp lớn hơn hoặc dòng điện cao hơn. Ví dụ, khi bạn khởi động ô tô, một ổ khoá điện tương đối nhỏ, rẻ (hoặc một cảm biến được điều khiển bằng remote cầm tay) gửi một tín hiệu nhỏ qua một sợi dây mảnh, rẻ tiền tới một relay đặt gần motor khởi động. Relay kích hoạt motor qua một sợi dây dày hơn, đắt hơn nhiều, có khả năng mang tới 100 amp. Tương tự, bên trong máy giặt, ở đâu đó có một timer gửi tín hiệu tới một relay nối nguồn cho motor quay lồng giặt đầy quần áo ướt.
 
 ![](images/fig129.png)
 
@@ -64,7 +64,7 @@ Có thể bạn đang thắc mắc tại sao coil trong relay lại có vẻ đ�
 
 ## Các relay khác
 
-Tôi tin rằng chức năng chân tôi đã mô tả là phổ biến nhất cho relay cỡ này. Tuy nhiên, một số relay làm khác. Khi gặp một relay lần đầu, bạn có thể tìm hiểu cách nó hoạt động bằng cách xem datasheet, hoặc bằng cách thử các cặp chân khác nhau bằng meter trong khi đặt voltage vào coil. Bằng phương pháp loại trừ, bạn có thể tìm ra cách các chân được nối. Hầu như luôn luôn, một cặp chân sẽ tách biệt khỏi mọi chân khác, và cặp này sẽ kích hoạt coil.
+Tôi tin rằng chức năng chân tôi đã mô tả là phổ biến nhất cho relay cỡ này. Tuy nhiên, một số relay làm khác. Khi gặp một relay lần đầu, bạn có thể tìm hiểu cách nó hoạt động bằng cách xem datasheet, hoặc bằng cách thử các cặp chân khác nhau bằng meter trong khi đặt điện áp vào coil. Bằng phương pháp loại trừ, bạn có thể tìm ra cách các chân được nối. Hầu như luôn luôn, một cặp chân sẽ tách biệt khỏi mọi chân khác, và cặp này sẽ kích hoạt coil.
 
 Nếu xem datasheet, bạn sẽ thấy các sơ đồ như trong Hình 7-4, do một nhà sản xuất của loại relay bạn đang dùng cung cấp. Kiểu sơ đồ này khác với kiểu tôi dùng trong Hình 7-3, nhưng bạn có thể thấy các kết nối là như nhau.
 
@@ -74,7 +74,7 @@ Nếu xem datasheet, bạn sẽ thấy các sơ đồ như trong Hình 7-4, do m
 
 - Một số relay có hai cực, một số chỉ có một; một số là double-throw, và một số là single-throw.
 
-- Một số coil dùng operating current AC thay vì DC.
+- Một số coil dùng dòng điện hoạt động AC thay vì DC.
 
 Hình 7-5 cho thấy một số ký hiệu schematic cho nhiều loại relay. Loại A là single-pole, single-throw. Loại B là single-pole, double-throw. Loại C là single-pole, single-throw, vẽ theo kiểu tôi thích dùng, với một hình chữ nhật trắng nhắc bạn rằng các bộ phận được đóng gói trong một linh kiện duy nhất. Loại D là single-pole, double-throw. Loại E là double-pole, double throw. Loại F là single-pole, double-throw, latching.
 
@@ -82,11 +82,11 @@ Hình 7-5 cho thấy một số ký hiệu schematic cho nhiều loại relay. L
 
 *Hình 7-5. Ký hiệu schematic cho nhiều kiểu relay.*
 
-Hầu hết các ký hiệu relay yêu cầu bạn hình dung rằng voltage trong coil sẽ kéo các tiếp điểm cực về phía nó. Tiếc là, như bạn đã thấy, nhiều relay thực tế tạo ấn tượng rằng chúng làm điều ngược lại. Luôn kiểm tra datasheet để tìm ra điều gì thực sự đang xảy ra.
+Hầu hết các ký hiệu relay yêu cầu bạn hình dung rằng điện áp trong coil sẽ kéo các tiếp điểm cực về phía nó. Tiếc là, như bạn đã thấy, nhiều relay thực tế tạo ấn tượng rằng chúng làm điều ngược lại. Luôn kiểm tra datasheet để tìm ra điều gì thực sự đang xảy ra.
 
 Schematic của relay luôn được vẽ với switch bên trong ở vị trí *nghỉ* (relaxed), khi không có nguồn—ngoại trừ relay latching, nơi vị trí của switch là tuỳ ý.
 
-Loại relay bạn đang thử là *small-signal relay*, nghĩa là nó không thể chuyển mạch nhiều current. Datasheet sẽ cho bạn biết giới hạn của nó. Relay lớn hơn có thể có khả năng chuyển mạch nhiều ampere, và điều quan trọng là chọn relay có tiếp điểm được định mức cho current tối đa trong mạch, cũng giống như bạn phải dùng bất kỳ switch nào được định mức đúng công suất.
+Loại relay bạn đang thử là *small-signal relay*, nghĩa là nó không thể chuyển mạch nhiều dòng điện. Datasheet sẽ cho bạn biết giới hạn của nó. Relay lớn hơn có thể có khả năng chuyển mạch nhiều ampere, và điều quan trọng là chọn relay có tiếp điểm được định mức cho dòng điện tối đa trong mạch, cũng giống như bạn phải dùng bất kỳ switch nào được định mức đúng công suất.
 
 Trong các thí nghiệm sau, bạn sẽ khám phá vài ứng dụng thực tế của relay—ví dụ, trong một khoá số điện tử. Trước khi đến đó, tôi sẽ chỉ bạn cách biến relay thành một bộ dao động (oscillator). Và trước *cả việc đó*, tôi nghĩ chúng ta nên xem bên trong.
 
@@ -130,7 +130,7 @@ Bạn có thể so sánh sơ đồ với một relay thật mà tôi đã mở r
 
 Nhiều cỡ relay được cho với vỏ đã tháo trong Hình 7-12. Tất cả đều tình cờ được thiết kế cho 12 volt DC. Relay ô tô ở ngoài cùng bên trái đơn giản nhất và dễ hiểu nhất, vì những người thiết kế nó không phải lo nhiều về kích thước. Có khá nhiều chỗ bên trong thân xe cho các relay mỗi cạnh dài một inch.
 
-Relay nhỏ hơn được thiết kế khéo léo hơn, phức tạp hơn và khó tìm hiểu hơn. Thường, nhưng không phải luôn luôn, relay nhỏ hơn được thiết kế để chuyển mạch current nhỏ hơn relay lớn.
+Relay nhỏ hơn được thiết kế khéo léo hơn, phức tạp hơn và khó tìm hiểu hơn. Thường, nhưng không phải luôn luôn, relay nhỏ hơn được thiết kế để chuyển mạch dòng điện nhỏ hơn relay lớn.
 
 ![](images/fig140.png)
 
@@ -138,10 +138,10 @@ Relay nhỏ hơn được thiết kế khéo léo hơn, phức tạp hơn và kh
 
 ## Thuật ngữ về relay
 
-*Coil voltage* là voltage lý tưởng mà relay muốn nhận khi bạn cấp điện cho nó.
+*Điện áp coil* (Coil voltage) là điện áp lý tưởng mà relay muốn nhận khi bạn cấp điện cho nó.
 
-*Set voltage* là mức tối thiểu chưa lý tưởng (less-than-ideal) mà coil cần để đóng switch. Trong thực tế, relay có lẽ vẫn hoạt động với voltage thấp hơn cả set voltage, nhưng chức năng của nó sẽ không được đảm bảo.
+*Điện áp hút* (Set voltage) là mức tối thiểu chưa lý tưởng (less-than-ideal) mà coil cần để đóng switch. Trong thực tế, relay có lẽ vẫn hoạt động với điện áp thấp hơn cả điện áp hút, nhưng chức năng của nó sẽ không được đảm bảo.
 
-*Operating current* là mức tiêu thụ điện của coil, thường tính bằng milliamp, khi relay được cấp điện. Đôi khi công suất được biểu thị bằng milliwatt.
+*Dòng điện hoạt động* (Operating current) là mức tiêu thụ điện của coil, thường tính bằng milliamp, khi relay được cấp điện. Đôi khi công suất được biểu thị bằng milliwatt.
 
-*Switching capacity* là lượng current tối đa mà các tiếp điểm bên trong relay có thể chuyển mạch mà không bị hỏng. Thường con số này dành cho tải điện trở (resistive load), nghĩa là một thiết bị thụ động như bóng đèn sợi đốt kiểu cũ (old-school). Hãy nhớ rằng một tải như motor hút một dòng khởi động ban đầu, thường gấp đôi current nó tiêu thụ sau khi đã chạy.
+*Switching capacity* là lượng dòng điện tối đa mà các tiếp điểm bên trong relay có thể chuyển mạch mà không bị hỏng. Thường con số này dành cho tải điện trở (resistive load), nghĩa là một thiết bị thụ động như bóng đèn sợi đốt kiểu cũ (old-school). Hãy nhớ rằng một tải như motor hút một dòng khởi động ban đầu, thường gấp đôi dòng điện nó tiêu thụ sau khi đã chạy.

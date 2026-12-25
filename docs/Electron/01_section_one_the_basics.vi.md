@@ -4,7 +4,7 @@ Phần này gồm các thí nghiệm từ 1 đến 5.
 
 Trong Thí nghiệm 1, tôi muốn bạn được nếm thử điện— theo đúng nghĩa đen! Bạn sẽ trải nghiệm dòng điện (electric current) và khám phá bản chất của điện trở (electrical resistance).
 
-Trong thí nghiệm 2 và 3 bạn sẽ dùng meter để đo current và voltage, và trong Thí nghiệm 4 bạn sẽ tính công suất (wattage). Trên đường đi, bạn có thể làm cháy một LED, làm đứt một fuse, và suy ra một định luật cơ bản trong điện tử.
+Trong thí nghiệm 2 và 3 bạn sẽ dùng meter để đo dòng điện và điện áp, và trong Thí nghiệm 4 bạn sẽ tính công suất (wattage). Trên đường đi, bạn có thể làm cháy một LED, làm đứt một fuse, và suy ra một định luật cơ bản trong điện tử.
 
 Thí nghiệm 5 sẽ là một trò giải trí, dùng các vật dụng hằng ngày để tạo ra điện ngay trên mặt bàn.
 
@@ -22,7 +22,7 @@ Các nhà bán kit có thể gửi hàng ra nước ngoài, nhưng tiếc là c�
 
 Một *multimeter* cầm tay là dụng cụ thiết yếu nhất khi bạn học điện tử. Nó sẽ cho bạn biết điều gì đang diễn ra bên trong một mạch, giống như máy MRI cho bác sĩ biết điều gì đang xảy ra bên trong cơ thể người.
 
-Chữ “multi” trong “multimeter” nghĩa là nó có thể đo nhiều chức năng, quan trọng nhất là voltage, current và điện trở (electrical resistance). Khi các kỹ sư điện tử nói bâng quơ về “một meter”, có lẽ họ muốn nói multimeter. Ban đầu nó có thể trông phức tạp hoặc đáng sợ, nhưng thực ra nó đơn giản hơn một chiếc điện thoại hiện đại, và dùng không khó hơn một chiếc máy ảnh.
+Chữ “multi” trong “multimeter” nghĩa là nó có thể đo nhiều chức năng, quan trọng nhất là điện áp, dòng điện và điện trở (electrical resistance). Khi các kỹ sư điện tử nói bâng quơ về “một meter”, có lẽ họ muốn nói multimeter. Ban đầu nó có thể trông phức tạp hoặc đáng sợ, nhưng thực ra nó đơn giản hơn một chiếc điện thoại hiện đại, và dùng không khó hơn một chiếc máy ảnh.
 
 Loại meter bạn cần được gọi đúng tên là *digital multimeter,* vì nó có màn hình hiển thị số. Đôi khi bạn có thể gặp *analog multimeter*, loại có kim di chuyển trên một thang đo, nhưng nó không dễ dùng như vậy, và tôi không khuyên dùng.
 
@@ -32,11 +32,11 @@ Một trong những meter nhỏ nhất, đơn giản nhất mà tôi từng th�
 
 Tính năng rõ ràng nhất mà bạn có thể có ở một meter đắt hơn là *auto-ranging*. Để giải thích điều này, hãy tưởng tượng bạn muốn đo nhiệt độ. Nếu bạn dùng nhiệt kế lò nướng, bạn sẽ hài lòng nếu nó chính xác trong khoảng năm độ trong dải từ 200 đến 500 độ Fahrenheit. Nhưng nếu bạn muốn đo thân nhiệt, bạn sẽ muốn độ chính xác có lẽ 0.1 độ trong một dải hẹp từ 95 đến 105.
 
-Tình huống cũng tương tự khi đo voltage hoặc các giá trị khác trong điện tử. Đôi khi bạn quan tâm đến những số nhỏ và độ chính xác cao, nhưng lúc khác bạn cần những số lớn, và bạn sẽ chấp nhận độ chính xác thấp hơn.
+Tình huống cũng tương tự khi đo điện áp hoặc các giá trị khác trong điện tử. Đôi khi bạn quan tâm đến những số nhỏ và độ chính xác cao, nhưng lúc khác bạn cần những số lớn, và bạn sẽ chấp nhận độ chính xác thấp hơn.
 
-Một meter *manual-ranging* đòi hỏi bạn chọn một dải giá trị bằng cách xoay núm trước khi đo. Ví dụ, để kiểm tra voltage của một viên pin AA 1.5-volt, bạn sẽ đặt meter đo tới 2 volt, sau đó nó sẽ cho bạn biết voltage thực tế với độ chính xác tốt.
+Một meter *manual-ranging* đòi hỏi bạn chọn một dải giá trị bằng cách xoay núm trước khi đo. Ví dụ, để kiểm tra điện áp của một viên pin AA 1.5-volt, bạn sẽ đặt meter đo tới 2 volt, sau đó nó sẽ cho bạn biết điện áp thực tế với độ chính xác tốt.
 
-Một meter *auto-ranging* sẽ tự cảm nhận voltage và tự chọn dải phù hợp. Nghe thì hay, và meter auto-ranging đang ngày càng rẻ hơn—nhưng cá nhân tôi không thực sự thích chúng. Mỗi lần cố quyết định dùng dải nào, meter mất vài giây, mà tôi lại là người thiếu kiên nhẫn. Hơn nữa, vì bạn không chọn dải, bạn sẽ không biết ngay các con số trên màn hình nghĩa là gì. Giả sử bạn thấy `1.48`. Đó là volt hay millivolt? Màn hình sẽ hiện một chữ V hoặc mV nhỏ để cho bạn biết, nhưng nếu bạn quên nhìn, có thể nhầm lẫn.
+Một meter *auto-ranging* sẽ tự cảm nhận điện áp và tự chọn dải phù hợp. Nghe thì hay, và meter auto-ranging đang ngày càng rẻ hơn—nhưng cá nhân tôi không thực sự thích chúng. Mỗi lần cố quyết định dùng dải nào, meter mất vài giây, mà tôi lại là người thiếu kiên nhẫn. Hơn nữa, vì bạn không chọn dải, bạn sẽ không biết ngay các con số trên màn hình nghĩa là gì. Giả sử bạn thấy `1.48`. Đó là volt hay millivolt? Màn hình sẽ hiện một chữ V hoặc mV nhỏ để cho bạn biết, nhưng nếu bạn quên nhìn, có thể nhầm lẫn.
 
 - Tôi đề nghị bạn dùng meter manual-ranging. Bạn sẽ ít có cơ hội mắc lỗi hơn, nó thường rẻ hơn một meter auto-ranging tương đương, và nó sẽ ít gây bực bội hơn, nếu bạn thiếu kiên nhẫn như tôi.
 
@@ -64,13 +64,13 @@ Tôi sẽ giải quyết vấn đề này bằng cách gọi meter trong Hình 1
 
 Một câu trả lời có thể là độ bền. Tôi chưa dùng chiếc meter cụ thể đó trong thời gian dài, nhưng nói chung, các tiếp điểm của switch chọn ở mặt trước meter có thể mòn theo thời gian. Điều này có thể không quan trọng với bạn nếu bạn chưa biết mình có quan tâm lâu dài (long-term) đến điện tử hay không.
 
-Bạn cũng có thể có thêm tính năng khi chi nhiều tiền hơn, nhưng đây là một chủ đề khó, vì các tính năng kéo theo một số thuật ngữ. Tôi chưa giải thích gì về voltage và amperage, chưa nói đến việc kiểm tra transistor—nên tôi chỉ cho bạn xem các ký hiệu và chữ viết tắt mà bạn có thể thấy quanh núm xoay ở mặt trước meter, và tôi sẽ gợi ý cái nào quan trọng. Bạn sẽ học ý nghĩa chính xác của chúng khi đọc tiếp cuốn sách.
+Bạn cũng có thể có thêm tính năng khi chi nhiều tiền hơn, nhưng đây là một chủ đề khó, vì các tính năng kéo theo một số thuật ngữ. Tôi chưa giải thích gì về điện áp và amperage, chưa nói đến việc kiểm tra transistor—nên tôi chỉ cho bạn xem các ký hiệu và chữ viết tắt mà bạn có thể thấy quanh núm xoay ở mặt trước meter, và tôi sẽ gợi ý cái nào quan trọng. Bạn sẽ học ý nghĩa chính xác của chúng khi đọc tiếp cuốn sách.
 
 Trong Hình 1-4, các mục màu đỏ là thiết yếu. Các mục màu đen thì có cũng hay, nhưng không thiết yếu cho các thí nghiệm trong cuốn sách này.
 
 Các nhà sản xuất meter liên tục nghĩ ra thêm những tính năng trông ấn tượng, nhưng nhiều tính năng trong số đó không hữu ích lắm. Đây là vài ví dụ mà bạn không thực sự cần:
 
-- *NCV* nghĩa là kiểm tra “no contact voltage” (voltage không tiếp xúc). Khi bạn giữ meter gần một ổ cắm điện hoặc một sợi dây trong nhà, meter sẽ cho bạn biết có voltage hay không. Điều này không liên quan đến *Make: Electronics*.
+- *NCV* nghĩa là kiểm tra “no contact voltage” (điện áp không tiếp xúc). Khi bạn giữ meter gần một ổ cắm điện hoặc một sợi dây trong nhà, meter sẽ cho bạn biết có điện áp hay không. Điều này không liên quan đến *Make: Electronics*.
 
 - *Đo nhiệt độ.* Meter có thể phát hiện một linh kiện có đang quá nóng hay không, nhưng với mục đích của chúng ta, chạm ngón tay vào linh kiện là đủ.
 
@@ -100,7 +100,7 @@ Giờ tôi sẽ cho bạn xem thêm vài núm xoay meter để minh họa các d
 
 Tiếp tục xem quanh núm xoay, bạn sẽ thấy các mục quan trọng trong Hình 1-4 đều có mặt, được khoanh tròn, và các dải đo đầy đủ. Meter này có vẻ là một lựa chọn tốt.
 
-Giờ hãy xem Hình 1-7. Meter này không có switch chọn AC hay DC. Thay vào đó, nó có các vị trí riêng trên núm xoay. Bên trái, bạn thấy chữ **V** với ký hiệu nghĩa là DC. Bên phải, một chữ **V** khác có đường lượn sóng bên cạnh, nghĩa là AC, và chỉ hai vị trí switch màu trắng cạnh nó. Ký hiệu tia chớp (lightning-bolt) đơn giản nghĩa là “cẩn thận”, và quả thật bạn nên cẩn thận nếu định đo 600 volt, dù tôi không hình dung nổi khi nào bạn lại muốn làm vậy. Voltage thấp quan trọng hơn với mục đích của chúng ta, mà meter này không có dải thấp cho volt AC. Tôi không hài lòng về điều đó, vì đôi khi bạn có thể muốn đo các voltage dao động—chẳng hạn ở output của một chip timer.
+Giờ hãy xem Hình 1-7. Meter này không có switch chọn AC hay DC. Thay vào đó, nó có các vị trí riêng trên núm xoay. Bên trái, bạn thấy chữ **V** với ký hiệu nghĩa là DC. Bên phải, một chữ **V** khác có đường lượn sóng bên cạnh, nghĩa là AC, và chỉ hai vị trí switch màu trắng cạnh nó. Ký hiệu tia chớp (lightning-bolt) đơn giản nghĩa là “cẩn thận”, và quả thật bạn nên cẩn thận nếu định đo 600 volt, dù tôi không hình dung nổi khi nào bạn lại muốn làm vậy. Điện áp thấp quan trọng hơn với mục đích của chúng ta, mà meter này không có dải thấp cho volt AC. Tôi không hài lòng về điều đó, vì đôi khi bạn có thể muốn đo các điện áp dao động—chẳng hạn ở output của một chip timer.
 
 ![](images/fig006.png)
 
@@ -190,13 +190,13 @@ Thường được biết đến hơn với tên *LED*, chúng có nhiều hình
 
 *Hình 1-13. Ảnh cận cảnh một standard through-hole LED indicator.*
 
-Trong suốt cuốn sách này tôi sẽ thường nhắc đến *LED đỏ thông dụng* (generic red LED). Tôi muốn chúng màu đỏ, vì LED đỏ sẽ hoạt động với current nhỏ hơn và voltage thấp hơn một số màu khác, điều này sẽ quan trọng trong một số thí nghiệm. “Thông dụng” ở đây tôi muốn nói loại rẻ nhất thường có bán. Chúng được dùng trong rất nhiều ứng dụng, nên giữ ít nhất một tá là hữu ích.
+Trong suốt cuốn sách này tôi sẽ thường nhắc đến *LED đỏ thông dụng* (generic red LED). Tôi muốn chúng màu đỏ, vì LED đỏ sẽ hoạt động với dòng điện nhỏ hơn và điện áp thấp hơn một số màu khác, điều này sẽ quan trọng trong một số thí nghiệm. “Thông dụng” ở đây tôi muốn nói loại rẻ nhất thường có bán. Chúng được dùng trong rất nhiều ứng dụng, nên giữ ít nhất một tá là hữu ích.
 
 Một số LED thông dụng được bọc trong nhựa hoặc resin *trong suốt* (water clear), và có thể khiến bạn ngạc nhiên khi phát ra màu lúc được cấp điện. Các LED khác, như chiếc trong Hình 1-13, được gọi là *diffuse*, vì chúng được bọc trong nhựa hoặc resin nhuộm cùng màu với màu chúng sẽ phát ra. LED trong suốt (Water-clear) sáng hơn, nếu mọi khía cạnh khác như nhau, nhưng tôi nghĩ LED diffuse nhìn dễ chịu hơn.
 
 ## Resistor
 
-Bạn sẽ cần nhiều loại *resistor* để kiểm soát voltage ở các phần khác nhau của một mạch. Hai resistor được cho cận cảnh trong Hình 1-14 (ngoài đời, mỗi chiếc dài chưa tới 1/2"). Về sau tôi sẽ giải thích cách các vạch màu cho bạn biết giá trị của từng resistor. Màu thân resistor không quan trọng với mục đích của chúng ta.
+Bạn sẽ cần nhiều loại *resistor* để kiểm soát điện áp ở các phần khác nhau của một mạch. Hai resistor được cho cận cảnh trong Hình 1-14 (ngoài đời, mỗi chiếc dài chưa tới 1/2"). Về sau tôi sẽ giải thích cách các vạch màu cho bạn biết giá trị của từng resistor. Màu thân resistor không quan trọng với mục đích của chúng ta.
 
 ![](images/fig014.png)
 

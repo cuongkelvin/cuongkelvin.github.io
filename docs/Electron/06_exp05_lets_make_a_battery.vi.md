@@ -2,7 +2,7 @@
 
 Từ lâu, trước khi có web, trẻ con thiếu thốn khủng khiếp đến mức phải tự mua vui bằng những dự án làm trên bàn bếp như làm pin bằng cách cắm một cây đinh và một đồng penny vào quả chanh. Khó tin, nhưng có thật!
 
-Thí nghiệm pin chanh (lemon-battery) cổ điển thực ra còn thú vị hơn bây giờ, khi chúng ta có LED phản ứng với một dòng current rất nhỏ. Nếu bạn chưa từng thử, đây là lúc thích hợp.
+Thí nghiệm pin chanh (lemon-battery) cổ điển thực ra còn thú vị hơn bây giờ, khi chúng ta có LED phản ứng với một dòng điện rất nhỏ. Nếu bạn chưa từng thử, đây là lúc thích hợp.
 
 **Bạn sẽ cần:**
 
@@ -32,11 +32,11 @@ Kẽm thì rắc rối hơn một chút. Thứ bạn cần là một chi tiết 
 
 Cắt đôi một quả chanh, và cắm một đồng penny vào. Càng gần đồng penny càng tốt, *nhưng không chạm vào nó*, hãy cắm tấm nối hoặc ke góc mạ kẽm vào. Giờ đặt multimeter để đo được tới 2V DC, và giữ probe đỏ áp vào đồng penny trong khi giữ probe đen áp vào tấm nối. Bạn sẽ thấy meter đo được từ 0.8V đến 1V.
 
-Để cấp điện cho LED, bạn cần forward voltage cao hơn. Làm sao có được? Bằng cách mắc các pin nối tiếp. Nói cách khác—thêm chanh! Bạn có thể dùng test lead kẹp cá sấu để nối các pin, như trong Hình 5-1. Hãy để ý rằng mỗi lead nối một ke góc với một đồng penny. Đừng nối penny với penny hoặc ke góc với ke góc.
+Để cấp điện cho LED, bạn cần điện áp thuận cao hơn. Làm sao có được? Bằng cách mắc các pin nối tiếp. Nói cách khác—thêm chanh! Bạn có thể dùng test lead kẹp cá sấu để nối các pin, như trong Hình 5-1. Hãy để ý rằng mỗi lead nối một ke góc với một đồng penny. Đừng nối penny với penny hoặc ke góc với ke góc.
 
 ![](images/fig069.png)
 
-*Hình 5-1. Một viên pin three-lemon sẽ tạo ra vừa đủ current để chạy một LED.*
+*Hình 5-1. Một bộ pin ba quả chanh (three-lemon) sẽ tạo ra vừa đủ dòng điện để chạy một LED.*
 
 Nếu bố trí cẩn thận, giữ các đồng penny và ke góc gần nhau nhưng đảm bảo chúng không thực sự chạm vào nhau, bạn sẽ có thể làm LED sáng bằng ba viên pin nước chanh (lemon-juice) mắc nối tiếp.
 
@@ -46,7 +46,7 @@ Một lựa chọn khác là dùng một hộp đựng linh kiện nhỏ, như t
 
 *Hình 5-2. Nước cốt chanh, dù từ quả chanh hay từ chai bóp, sẽ cho kết quả ổn định.*
 
-Tôi quyết định dùng bốn ngăn cho viên pin nước cốt của mình, vì tải do LED gây ra kéo voltage xuống phần nào, và pin không có khả năng cấp đủ current để gây hư hại gì. Viên pin nước cốt của bạn có điện trở trong tương đối cao!
+Tôi quyết định dùng bốn ngăn cho viên pin nước cốt của mình, vì tải do LED gây ra kéo điện áp xuống phần nào, và pin không có khả năng cấp đủ dòng điện để gây hư hại gì. Viên pin nước cốt của bạn có điện trở trong tương đối cao!
 
 Cách bố trí trong ảnh đã hoạt động ngay lập tức.
 
@@ -72,7 +72,7 @@ Từng cặp electron đi ra từ đồng và kết đôi với từng cặp ion
 
 Thực tế không hoàn toàn đơn giản như tôi kể, nhưng tôi để bạn tự đọc thêm nếu muốn biết đầy đủ câu chuyện.
 
-Mô tả này áp dụng cho *pin sơ cấp* (primary battery), nghĩa là loại pin sẵn sàng tạo ra điện ngay khi có một kết nối giữa hai cực cho phép electron chuyển từ điện cực này sang điện cực kia. Lượng current mà pin sơ cấp có thể tạo ra được quyết định bởi tốc độ mà các phản ứng hoá học bên trong pin có thể giải phóng electron. Khi kim loại thô trong các điện cực đã được dùng hết trong các phản ứng hoá học, pin không thể tạo ra điện nữa và coi như chết. Nó không thể dễ dàng sạc lại, vì các phản ứng hoá học không dễ đảo ngược, và các điện cực có thể đã bị hư hỏng.
+Mô tả này áp dụng cho *pin sơ cấp* (primary battery), nghĩa là loại pin sẵn sàng tạo ra điện ngay khi có một kết nối giữa hai cực cho phép electron chuyển từ điện cực này sang điện cực kia. Lượng dòng điện mà pin sơ cấp có thể tạo ra được quyết định bởi tốc độ mà các phản ứng hoá học bên trong pin có thể giải phóng electron. Khi kim loại thô trong các điện cực đã được dùng hết trong các phản ứng hoá học, pin không thể tạo ra điện nữa và coi như chết. Nó không thể dễ dàng sạc lại, vì các phản ứng hoá học không dễ đảo ngược, và các điện cực có thể đã bị hư hỏng.
 
 Trong pin sạc, còn gọi là *pin thứ cấp* (secondary battery), việc lựa chọn điện cực và chất điện phân khéo hơn cho phép đảo ngược các phản ứng hoá học.
 
@@ -96,7 +96,7 @@ Vì truyền thống và sự tiện lợi, khái niệm dòng chảy từ dươ
 
 - Dòng chảy từ dương sang âm nay được gọi đúng tên là *dòng điện quy ước* (conventional current).
 
-Trong các ký hiệu schematic biểu diễn những linh kiện như diode và transistor, bạn sẽ thấy các mũi tên nhắc bạn nên đặt những linh kiện này theo chiều nào—và các mũi tên đều chỉ từ dương sang âm. Trong suốt cuốn sách này, tôi sẽ mô tả current theo cách đó.
+Trong các ký hiệu schematic biểu diễn những linh kiện như diode và transistor, bạn sẽ thấy các mũi tên nhắc bạn nên đặt những linh kiện này theo chiều nào—và các mũi tên đều chỉ từ dương sang âm. Trong suốt cuốn sách này, tôi sẽ mô tả dòng điện theo cách đó.
 
 ## Dọn dẹp và tái sử dụng
 

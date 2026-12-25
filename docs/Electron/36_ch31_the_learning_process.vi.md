@@ -289,7 +289,7 @@ và bạn sẽ tìm thấy một số video hướng dẫn khiến việc này t
 
 **Đèn điện tử chân không. Đến thời điểm này, chúng chủ yếu có giá trị**
 
-lịch sử. Nhưng có điều gì đó rất đặc biệt và đẹp đẽ ở những ống thuỷ tinh chứa các phần tử nung nóng phát ra ánh sáng màu cam, nhất là nếu bạn có thể đặt chúng trong những chiếc tủ gỗ cầu kỳ. Trong tay một người thợ lành nghề, amplifier đèn và radio đèn trở thành những tác phẩm nghệ thuật. Bạn phải làm việc với voltage tương đối cao, nhưng nếu bạn cẩn thận về điều đó, tôi nghĩ rủi ro là chấp nhận được.
+lịch sử. Nhưng có điều gì đó rất đặc biệt và đẹp đẽ ở những ống thuỷ tinh chứa các phần tử nung nóng phát ra ánh sáng màu cam, nhất là nếu bạn có thể đặt chúng trong những chiếc tủ gỗ cầu kỳ. Trong tay một người thợ lành nghề, amplifier đèn và radio đèn trở thành những tác phẩm nghệ thuật. Bạn phải làm việc với điện áp tương đối cao, nhưng nếu bạn cẩn thận về điều đó, tôi nghĩ rủi ro là chấp nhận được.
 
 **PCB ăn mòn. Sau khi thiết kế một mạch, bạn có thể tạo một**
 

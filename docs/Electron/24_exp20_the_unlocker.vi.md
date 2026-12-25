@@ -12,7 +12,7 @@ Tôi sẽ gọi thiết bị này là “Unlocker” (Bộ mở khoá), dù nó 
 
 Câu hỏi lớn là liệu dự án này có phải ý hay không. Để triển khai Unlocker cho máy tính, bạn sẽ phải mở nó ra, cắt một sợi dây, và gắn dây của riêng bạn vào.
 
-Bạn sẽ không đụng đến bo mạch nào, và bạn chỉ làm việc với nút “start”, vốn dùng voltage thấp. Dù vậy, cụm từ “làm mất hiệu lực bảo hành” vẫn xuất hiện trong đầu.
+Bạn sẽ không đụng đến bo mạch nào, và bạn chỉ làm việc với nút “start”, vốn dùng điện áp thấp. Dù vậy, cụm từ “làm mất hiệu lực bảo hành” vẫn xuất hiện trong đầu.
 
 Có lẽ bạn chỉ nên lắp mạch này trên breadboard, để mô phỏng việc mở khoá một máy tính. Rồi hãy quyết định có muốn đi xa hơn không.
 
@@ -110,7 +110,7 @@ Quả thật là có, và Hình 20-3 cho thấy cách làm. Nó cho thấy nhi�
 
 *Hình 20-4. Sơ đồ đi dây cho ba cổng AND xếp chồng.*
 
-Hãy nhớ từ Hình 19-16 rằng mỗi cổng AND có một output bình thường ở mức logic-low, và cách duy nhất để làm nó lên high là cả hai input đều high. Sau khi xem xét Hình 20-3, tôi nghĩ bạn sẽ đồng ý rằng để tạo output logic-high ở dưới cùng, *mọi* input ở trên cùng phải high. Vậy, nếu các nút 1, 2, 3 và 4 cấp voltage dương vào các input ở tầng trên cùng của các cổng, output ở dưới cùng sẽ chỉ dương nếu mọi nút đều được ấn. Hình 20-4 cho thấy cách thêm các nút và pulldown resistor, với phần tóm tắt ở dưới cùng.
+Hãy nhớ từ Hình 19-16 rằng mỗi cổng AND có một output bình thường ở mức logic-low, và cách duy nhất để làm nó lên high là cả hai input đều high. Sau khi xem xét Hình 20-3, tôi nghĩ bạn sẽ đồng ý rằng để tạo output logic-high ở dưới cùng, *mọi* input ở trên cùng phải high. Vậy, nếu các nút 1, 2, 3 và 4 cấp điện áp dương vào các input ở tầng trên cùng của các cổng, output ở dưới cùng sẽ chỉ dương nếu mọi nút đều được ấn. Hình 20-4 cho thấy cách thêm các nút và pulldown resistor, với phần tóm tắt ở dưới cùng.
 
 Nhân tiện, với các input của cổng AND thứ ba, không cần pulldown resistor, vì output từ các cổng phía trên nó luôn ở logic-high hoặc logic-low, và chúng không bao giờ thả nổi.
 
@@ -138,7 +138,7 @@ Chồng cổng AND của tôi sẽ cho output *high* nếu các nút *đúng* đ
 
 *Hình 20-7. AND tất cả các nút.*
 
-Hừm. Tôi không thấy cách xử lý việc này dễ dàng. Nhưng rồi tôi nảy ra một ý: Đảo ngược các voltage! Nhóm nút “không được ấn” có thể được xử lý qua một chồng cổng AND khác, nếu các voltage được đảo ngược.
+Hừm. Tôi không thấy cách xử lý việc này dễ dàng. Nhưng rồi tôi nảy ra một ý: Đảo ngược các điện áp! Nhóm nút “không được ấn” có thể được xử lý qua một chồng cổng AND khác, nếu các điện áp được đảo ngược.
 
 Hãy nhìn Hình 20-6. Các pullup resistor giữ mọi input của các cổng AND ở mức high, nên output ở dưới cùng sẽ high—trừ khi một nút ở trên cùng được ấn. Việc đó sẽ khiến output xuống low. Xem lại Hình 20-3 nếu bạn cần làm rõ.
 
@@ -178,7 +178,7 @@ Resistor 100K và capacitor 10µF gắn với 555 timer sẽ cấp một xung th
 
 Hãy cẩn thận giữ nguồn 9V tách biệt với nguồn 5V đến từ voltage regulator. Tôi có thể đảm bảo rằng chip logic 5V sẽ không thích nếu bạn cố cấp nguồn 9V cho chúng. Tuy nhiên, đồng thời, nguồn 9V của bạn phải dùng chung negative ground với nguồn 5V—nếu không, transistor sẽ không hoạt động. Điều bạn có thể làm là chạy một dây dài từ input 9VDC ở đầu board, xuống tận đầu phải của coil relay mà tôi đã ghi nhãn phù hợp.
 
-Có thể bạn để ý rằng tôi đã thêm một diode bên dưới coil relay, quay ngược chiều dòng điện quy ước. Nó đôi khi được gọi là *freewheeling diode* (diode dập). Khi current được cấp vào một coil rồi bị ngắt, điều này gây ra một đợt tăng vọt ngắn từ năng lượng tích trữ trong coil, và nó có thể làm hỏng các linh kiện như transistor đang chuyển mạch relay trong mạch này. Diode chặn current thuận, nhưng cho phép đợt tăng vọt ngược đi qua nó thay vì đập vào transistor.
+Có thể bạn để ý rằng tôi đã thêm một diode bên dưới coil relay, quay ngược chiều dòng điện quy ước. Nó đôi khi được gọi là *freewheeling diode* (diode dập). Khi dòng điện được cấp vào một coil rồi bị ngắt, điều này gây ra một đợt tăng vọt ngắn từ năng lượng tích trữ trong coil, và nó có thể làm hỏng các linh kiện như transistor đang chuyển mạch relay trong mạch này. Diode chặn dòng điện thuận, nhưng cho phép đợt tăng vọt ngược đi qua nó thay vì đập vào transistor.
 
 - Khi các linh kiện điện tử nhạy cảm dùng chung mạch với một thiết bị chứa coil, freewheeling diode là một biện pháp phòng ngừa cần thiết.
 
@@ -190,13 +190,13 @@ Trước tiên, hãy chắc chắn bạn đã đấu dây mạch khoá số đú
 
 Giờ hãy xem xét máy tính của bạn bình thường hoạt động thế nào khi bạn muốn bật nó.
 
-Máy tính đời cũ từng có một switch lớn ở mặt sau, gắn với chiếc hộp kim loại nặng bên trong máy tính, thứ biến đổi điện lưới thành các voltage DC đã ổn áp mà máy tính cần. Máy tính hiện đại không được thiết kế như vậy; bạn để máy tính cắm điện, và bạn chạm vào một nút nhỏ trên thùng máy (nếu là máy Windows) hoặc bàn phím (nếu là máy Mac), nút này được nối bằng một dây bên trong tới bo mạch chủ.
+Máy tính đời cũ từng có một switch lớn ở mặt sau, gắn với chiếc hộp kim loại nặng bên trong máy tính, thứ biến đổi điện lưới thành các điện áp DC đã ổn áp mà máy tính cần. Máy tính hiện đại không được thiết kế như vậy; bạn để máy tính cắm điện, và bạn chạm vào một nút nhỏ trên thùng máy (nếu là máy Windows) hoặc bàn phím (nếu là máy Mac), nút này được nối bằng một dây bên trong tới bo mạch chủ.
 
 Điều này lý tưởng theo quan điểm của chúng ta, vì ta không phải đụng đến điện áp cao. Bên trong máy tính, đừng hề nghĩ đến việc mở chiếc hộp kim loại có gắn quạt, chứa bộ nguồn máy tính. Chỉ cần tìm sợi dây (thường chứa hai dây dẫn, trên máy Windows) chạy từ nút “power up” tới bo mạch chủ.
 
 Trước tiên, *hãy chắc chắn máy tính đã được rút phích*. Thứ hai, hãy tự nối đất nếu có thể. Giờ tìm sợi dây. Rất cẩn thận cắt chỉ một trong hai dây dẫn trong sợi dây. Giờ cắm điện máy tính và thử dùng nút “power up”. Nếu không có gì xảy ra, có lẽ bạn đã cắt đúng dây. (Ngay cả nếu bạn cắt sai dây, nó vẫn ngăn máy tính khởi động, đúng như điều bạn muốn, nên bạn vẫn có thể dùng nó.)
 
-Hãy nhớ, bạn sẽ không đưa bất kỳ voltage nào vào sợi dây này. Bạn chỉ dùng relay như một switch để nối lại dây dẫn bạn đã cắt. Bạn sẽ không gặp vấn đề gì nếu giữ thái độ bình tĩnh, điềm đạm, làm việc có phương pháp, và tìm đúng sợi dây duy nhất khởi động mọi thứ.
+Hãy nhớ, bạn sẽ không đưa bất kỳ điện áp nào vào sợi dây này. Bạn chỉ dùng relay như một switch để nối lại dây dẫn bạn đã cắt. Bạn sẽ không gặp vấn đề gì nếu giữ thái độ bình tĩnh, điềm đạm, làm việc có phương pháp, và tìm đúng sợi dây duy nhất khởi động mọi thứ.
 
 Sau khi tìm thấy sợi dây và cắt chỉ một dây dẫn của nó, hãy để máy tính rút phích trong các bước tiếp theo.
 

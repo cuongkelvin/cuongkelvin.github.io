@@ -2,7 +2,7 @@
 
 Sau khi lắp một mạch trên breadboard, bạn có muốn có lựa chọn làm một phiên bản cố định không? Việc này có nghĩa là di dời các linh kiện và nối các lead của chúng với nhau bằng những giọt hợp kim kim loại nóng nhỏ gọi là *thiếc hàn* (solder). Quá trình này được gọi là *hàn* (soldering), dễ hơn nhiều so với nghe có vẻ, vì dù thiếc hàn khá nóng, nó có thể được dùng an toàn với lượng rất nhỏ.
 
-Tôi sẽ đưa bạn qua từng bước của quá trình hàn, và sẽ chỉ bạn cách làm một phiên bản cố định của mạch nhấp nháy mà tôi đã mô tả trong Thí nghiệm 11. Tôi cũng sẽ gợi ý một nguồn điện mà bạn có thể dùng để khỏi cần pin trong suốt phần còn lại của cuốn sách. Điều này sẽ hữu ích cho một số mạch dùng nhiều current hơn những mạch bạn đã lắp đến giờ.
+Tôi sẽ đưa bạn qua từng bước của quá trình hàn, và sẽ chỉ bạn cách làm một phiên bản cố định của mạch nhấp nháy mà tôi đã mô tả trong Thí nghiệm 11. Tôi cũng sẽ gợi ý một nguồn điện mà bạn có thể dùng để khỏi cần pin trong suốt phần còn lại của cuốn sách. Điều này sẽ hữu ích cho một số mạch dùng nhiều dòng điện hơn những mạch bạn đã lắp đến giờ.
 
 - Xem Phụ lục A để biết thông tin mua linh kiện, dụng cụ và vật tư.
 
@@ -228,17 +228,17 @@ Cũng có meter lead kết thúc bằng kẹp cá sấu nhỏ, như những chi�
 
 Tôi để món quan trọng nhất đến cuối. Một *AC adapter* cắm vào ổ điện và cấp DC (dòng điện một chiều) qua một sợi dây mà bạn có thể đưa tới breadboard. Hình 12-22 cho thấy một adapter 9V.
 
-Nếu bạn định tiếp tục lắp mạch, mua một adapter về lâu dài sẽ tiết kiệm tiền so với chi phí dùng pin. Hơn nữa, hầu như mọi adapter 9V đều có thể cấp nhiều current hơn pin 9V.
+Nếu bạn định tiếp tục lắp mạch, mua một adapter về lâu dài sẽ tiết kiệm tiền so với chi phí dùng pin. Hơn nữa, hầu như mọi adapter 9V đều có thể cấp nhiều dòng điện hơn pin 9V.
 
-Bạn có thể mua adapter cấp một voltage cố định duy nhất, hoặc một *universal adapter* có switch chọn (selector-switch) cho phép bạn chọn trong một dải voltage. Nghe thì hay—nhưng nó đắt hơn một chút, và có thể không cung cấp output ổn áp tốt (well-regulated) bằng.
+Bạn có thể mua adapter cấp một điện áp cố định duy nhất, hoặc một *universal adapter* có switch chọn (selector-switch) cho phép bạn chọn trong một dải điện áp. Nghe thì hay—nhưng nó đắt hơn một chút, và có thể không cung cấp output ổn áp tốt (well-regulated) bằng.
 
 ![](images/fig239.png)
 
 *Hình 12-22. Một AC adapter điển hình.*
 
-“Well-regulated” có nghĩa là voltage DC từ adapter nên cố định bất kể bạn đang tiêu thụ bao nhiêu current, và nên mượt và ổn định. Điều này quan trọng, vì ở Phần 4 các mạch sẽ dùng chip logic nhạy với spike voltage. Do đó tôi đề nghị một adapter chỉ cấp 9VDC, và có thể bạn nên mua từ một nhà cung cấp chuyên về linh kiện điện tử. Ở Mỹ, đó sẽ là một nguồn trên mạng như All Electronics, Electronics Goldmine, Jameco Electronics hoặc protechtrader.com.
+“Well-regulated” có nghĩa là điện áp DC từ adapter nên cố định bất kể bạn đang tiêu thụ bao nhiêu dòng điện, và nên mượt và ổn định. Điều này quan trọng, vì ở Phần 4 các mạch sẽ dùng chip logic nhạy với xung nhọn điện áp. Do đó tôi đề nghị một adapter chỉ cấp 9VDC, và có thể bạn nên mua từ một nhà cung cấp chuyên về linh kiện điện tử. Ở Mỹ, đó sẽ là một nguồn trên mạng như All Electronics, Electronics Goldmine, Jameco Electronics hoặc protechtrader.com.
 
-Hình 12-23 cho thấy voltage tôi đo được từ một adapter tốt. Bạn có thể thấy những gợn nhỏ trên đường vẽ, nhưng chúng chỉ trong khoảng 0.02V. Voltage trung bình gần 8.6V hơn là 9.0V, nhưng đường vẽ được ghi khi adapter này đang cấp 300mA qua 25 ohm, và tôi nghĩ 8.6V là thoả đáng cho các dự án trong cuốn sách này.
+Hình 12-23 cho thấy điện áp tôi đo được từ một adapter tốt. Bạn có thể thấy những gợn nhỏ trên đường vẽ, nhưng chúng chỉ trong khoảng 0.02V. Điện áp trung bình gần 8.6V hơn là 9.0V, nhưng đường vẽ được ghi khi adapter này đang cấp 300mA qua 25 ohm, và tôi nghĩ 8.6V là thoả đáng cho các dự án trong cuốn sách này.
 
 ![](images/fig240.png)
 

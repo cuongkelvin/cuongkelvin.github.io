@@ -40,7 +40,7 @@ Speaker đã gỡ nón được cho trong Hình 26-3. Lớp vải dệt màu và
 
 Cắt quanh mép ngoài của lớp vải dệt vàng, và bạn sẽ có thể kéo lên một ống giấy hình trụ ẩn, có một coil đồng quấn quanh, như trong Hình 26-4. Trong ảnh, tôi đã lật nó lại để dễ nhìn thấy.
 
-Hai đầu của coil đồng này bình thường nhận điện qua các dây dẻo từ hai cực ở mặt sau speaker. Khi coil nằm trong rãnh thấy được trên nam châm, coil phản ứng với các dao động voltage bằng cách tạo ra một lực lên xuống (up-and-down) đáp lại từ trường. Việc này làm rung nón speaker và tạo ra sóng âm.
+Hai đầu của coil đồng này bình thường nhận điện qua các dây dẻo từ hai cực ở mặt sau speaker. Khi coil nằm trong rãnh thấy được trên nam châm, coil phản ứng với các dao động điện áp bằng cách tạo ra một lực lên xuống (up-and-down) đáp lại từ trường. Việc này làm rung nón speaker và tạo ra sóng âm.
 
 Speaker lớn trong một dàn stereo hoạt động y hệt như vậy. Chúng chỉ có nam châm to hơn và coil có thể chịu nhiều công suất hơn (thường, tới 100 watt).
 
@@ -62,7 +62,7 @@ Khi Alexander Graham Bell được cấp bằng sáng chế điện thoại năm
 
 *Hình 26-6. Đánh một chiếc cồng làm bề mặt phẳng của nó rung. Các rung động tạo ra sóng áp suất trong không khí.*
 
-Trên mạng bạn có thể tìm thấy ảnh của những chiếc loa thời kỳ đầu rất đẹp dùng thiết kế kèn (horn) để tối đa hoá hiệu suất, như trong Hình 26-5 ở trang trước. Một màng rung được lắp trong ngăn kim loại ở đáy kèn, và được làm rung bởi current chạy qua các coil đồng.
+Trên mạng bạn có thể tìm thấy ảnh của những chiếc loa thời kỳ đầu rất đẹp dùng thiết kế kèn (horn) để tối đa hoá hiệu suất, như trong Hình 26-5 ở trang trước. Một màng rung được lắp trong ngăn kim loại ở đáy kèn, và được làm rung bởi dòng điện chạy qua các coil đồng.
 
 Khi amplifier âm thanh trở nên mạnh hơn, hiệu suất speaker trở nên kém quan trọng hơn so với chất lượng tái tạo và chi phí sản xuất thấp. Speaker ngày nay chỉ chuyển khoảng 1% năng lượng điện thành năng lượng âm thanh.
 
@@ -82,13 +82,13 @@ Tần số của âm thanh là số sóng mỗi giây, thường được biểu
 
 *Hình 26-8. Tín hiệu nhỏ xíu từ micro đi qua một amplifier, amplifier phóng to biên độ của chúng trong khi giữ nguyên tần số và hình dạng dạng sóng.*
 
-Giả sử ta đặt một màng nhựa mỏng rất nhạy trên đường đi của sóng áp suất. Nhựa sẽ rung rinh đáp lại các sóng, như chiếc lá rung rinh trong gió. Giả sử ta gắn một coil nhỏ xíu bằng dây rất mảnh vào mặt sau màng để nó chuyển động cùng màng. Và hãy đặt một nam châm cố định bên trong cuộn dây. Cấu hình này giống một speaker nhỏ xíu, siêu nhạy (ultra-sensitive), chỉ khác là thay vì điện tạo ra âm thanh, âm thanh sẽ tạo ra điện. Sóng áp suất làm màng dao động dọc theo trục của nam châm, và từ trường tạo ra một voltage dao động trong dây. Nguyên lý được minh họa trong Hình 26-7.
+Giả sử ta đặt một màng nhựa mỏng rất nhạy trên đường đi của sóng áp suất. Nhựa sẽ rung rinh đáp lại các sóng, như chiếc lá rung rinh trong gió. Giả sử ta gắn một coil nhỏ xíu bằng dây rất mảnh vào mặt sau màng để nó chuyển động cùng màng. Và hãy đặt một nam châm cố định bên trong cuộn dây. Cấu hình này giống một speaker nhỏ xíu, siêu nhạy (ultra-sensitive), chỉ khác là thay vì điện tạo ra âm thanh, âm thanh sẽ tạo ra điện. Sóng áp suất làm màng dao động dọc theo trục của nam châm, và từ trường tạo ra một điện áp dao động trong dây. Nguyên lý được minh họa trong Hình 26-7.
 
-Đây được gọi là micro *moving-coil* (cuộn dây động). Có những cách khác để chế tạo micro, nhưng đây là cấu hình dễ hiểu nhất. Dĩ nhiên, voltage nó tạo ra rất nhỏ, nhưng ta có thể khuếch đại nó bằng một transistor, hoặc một chuỗi transistor, như gợi ý trong Hình 26-8.
+Đây được gọi là micro *moving-coil* (cuộn dây động). Có những cách khác để chế tạo micro, nhưng đây là cấu hình dễ hiểu nhất. Dĩ nhiên, điện áp nó tạo ra rất nhỏ, nhưng ta có thể khuếch đại nó bằng một transistor, hoặc một chuỗi transistor, như gợi ý trong Hình 26-8.
 
 ![](images/fig473.png)
 
-*Hình 26-9. Tín hiệu điện đã khuếch đại được đưa qua một coil quanh cổ nón speaker. Từ trường do current cảm ứng ra khiến nón rung, tái tạo âm thanh gốc.*
+*Hình 26-9. Tín hiệu điện đã khuếch đại được đưa qua một coil quanh cổ nón speaker. Từ trường do dòng điện cảm ứng ra khiến nón rung, tái tạo âm thanh gốc.*
 
 Rồi ta có thể đưa output qua coil quanh cổ một speaker, và speaker sẽ tái tạo sóng áp suất trong không khí, như trong Hình 26-9.
 

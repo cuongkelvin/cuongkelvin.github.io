@@ -1,6 +1,6 @@
 # Thí nghiệm 13: Nướng một LED
 
-Trong Thí nghiệm 2, tôi đã chỉ bạn cách làm cháy một LED. Điều thực sự xảy ra trong chuyến phiêu lưu nhỏ đó là current quá mức chạy qua LED tạo ra nhiệt quá mức, và chính nhiệt đã giết linh kiện.
+Trong Thí nghiệm 2, tôi đã chỉ bạn cách làm cháy một LED. Điều thực sự xảy ra trong chuyến phiêu lưu nhỏ đó là dòng điện quá mức chạy qua LED tạo ra nhiệt quá mức, và chính nhiệt đã giết linh kiện.
 
 Nếu nhiệt do điện gây ra có thể phá huỷ một LED, bạn có nghĩ nhiệt từ mỏ hàn cũng có thể làm điều tương tự không? Nghe có vẻ hợp lý, nhưng chỉ có một cách để chắc chắn tuyệt đối.
 

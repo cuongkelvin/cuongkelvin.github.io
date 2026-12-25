@@ -12,7 +12,7 @@ Thế thôi!
 
 ## Cẩn thận: Không quá 9 Volt
 
-Một viên pin alkaline 9V sẽ không làm hại bạn. Nhưng *đừng* thử thí nghiệm này với pin điện áp cao hơn (higher-voltage), và *đừng* dùng pin lớn hơn có thể cấp nhiều current hơn. Tuyệt đối, chắc chắn không được thử dùng ắc quy ô tô hay pin hệ thống báo động! Ngoài ra, nếu bạn đeo niềng răng kim loại, hãy cẩn thận đừng để pin chạm vào chúng.
+Một viên pin alkaline 9V sẽ không làm hại bạn. Nhưng *đừng* thử thí nghiệm này với pin điện áp cao hơn (higher-voltage), và *đừng* dùng pin lớn hơn có thể cấp nhiều dòng điện hơn. Tuyệt đối, chắc chắn không được thử dùng ắc quy ô tô hay pin hệ thống báo động! Ngoài ra, nếu bạn đeo niềng răng kim loại, hãy cẩn thận đừng để pin chạm vào chúng.
 
 ## Thử lưỡi của bạn
 
@@ -34,7 +34,7 @@ Nếu bạn có một multimeter mới, nó đã được lắp pin sẵn chưa?
 
 Meter được cung cấp kèm hai lead, một đỏ và một đen. Tôi sẽ gọi chúng là *meter lead* để phân biệt với các test lead mà bạn cũng sẽ dùng. Thật ra, từ “lead” có thể chỉ hầu như bất kỳ đoạn dây nào nối với một thiết bị hay một linh kiện.
 
-Mỗi meter lead có một phích cắm ở một đầu và một probe bằng thép ở đầu kia, như trong Hình 1-17. Bạn cắm phích vào meter, rồi chạm probe vào những vị trí mà bạn muốn biết chuyện gì đang diễn ra. Probe có thể đo dòng điện, hoặc có thể phát hiện voltage. Các dự án trong cuốn sách này dùng voltage và current thấp đến mức probe không thể làm hại bạn (trừ khi bạn tự chọc vào mình bằng đầu nhọn của chúng).
+Mỗi meter lead có một phích cắm ở một đầu và một probe bằng thép ở đầu kia, như trong Hình 1-17. Bạn cắm phích vào meter, rồi chạm probe vào những vị trí mà bạn muốn biết chuyện gì đang diễn ra. Probe có thể đo dòng điện, hoặc có thể phát hiện điện áp. Các dự án trong cuốn sách này dùng điện áp và dòng điện thấp đến mức probe không thể làm hại bạn (trừ khi bạn tự chọc vào mình bằng đầu nhọn của chúng).
 
 Bạn có thể mua các loại meter lead khác làm phụ kiện. Một số rất ngắn, một số kết thúc bằng kẹp cá sấu hoặc những móc có lò xo (spring-loaded) nhỏ gọi là *mini-grab-bers*. Bản thân tôi thích lead ngắn và mini-grabbers, nhưng mặc định meter được cung cấp kèm probe.
 
@@ -46,7 +46,7 @@ Giờ thì bạn nên cắm lead vào chỗ nào trên meter? Việc này không
 
 Trước tiên tôi sẽ nói về lead đen, vì nó dễ. Phích của nó nên cắm vào ổ trên meter có nhãn **COM**, là ổ *chung* (common) cho mọi phép đo của bạn. Sau khi cắm lead đen, bạn sẽ không bao giờ phải rút nó ra nữa.
 
-Một ổ khác sẽ có chữ **V** bên cạnh, và cả một ký hiệu Hy Lạp tên là *omega*, trông như mẫu trong Hình 1-18 và biểu thị điện trở. Ổ này có thể còn có vài ký hiệu khác bên cạnh, nhưng V và ký hiệu omega sẽ luôn có mặt, cho biết ổ này có thể đo điện trở hoặc voltage. Cắm lead đỏ vào đó. Xem Hình 1-19 và 1-20.
+Một ổ khác sẽ có chữ **V** bên cạnh, và cả một ký hiệu Hy Lạp tên là *omega*, trông như mẫu trong Hình 1-18 và biểu thị điện trở. Ổ này có thể còn có vài ký hiệu khác bên cạnh, nhưng V và ký hiệu omega sẽ luôn có mặt, cho biết ổ này có thể đo điện trở hoặc điện áp. Cắm lead đỏ vào đó. Xem Hình 1-19 và 1-20.
 
 ![](images/fig018.png)
 
@@ -113,7 +113,7 @@ Giờ hãy để probe sang một bên, thè lưỡi ra và dùng khăn giấy l
 
 - Khi bạn dùng meter, độ ẩm nhiều hơn dường như tạo ra điện trở thấp hơn.
 
-Tôi dùng cụm từ “dường như”, vì chúng ta chưa chứng minh được gì. Tất cả những gì ta có đến giờ là một giả thuyết. Ngay cả khi điện trở thấp hơn đúng là cho phép nhiều current chạy qua hơn, tôi muốn biết là nhiều bao nhiêu. Và rốt cuộc “current” chính xác là gì? Trong vài thí nghiệm tới, bạn sẽ khám phá câu trả lời cho những câu hỏi này. Đến cuối Thí nghiệm 4, mọi bí ẩn sẽ được giải đáp.
+Tôi dùng cụm từ “dường như”, vì chúng ta chưa chứng minh được gì. Tất cả những gì ta có đến giờ là một giả thuyết. Ngay cả khi điện trở thấp hơn đúng là cho phép nhiều dòng điện chạy qua hơn, tôi muốn biết là nhiều bao nhiêu. Và rốt cuộc “dòng điện” chính xác là gì? Trong vài thí nghiệm tới, bạn sẽ khám phá câu trả lời cho những câu hỏi này. Đến cuối Thí nghiệm 4, mọi bí ẩn sẽ được giải đáp.
 
 Nếu bạn không đo được giá trị điện trở nào cho lưỡi mình, và chỉ thấy thông báo lỗi **OL** thì sao? Hãy thử làm sạch probe, trước tiên bằng chất tẩy rửa như nước rửa chén, rồi bằng thứ gì đó hơi mài mòn rất nhẹ, như kem đánh răng. Đừng dùng chất tẩy mài mòn mạnh, như chất tẩy rửa nhà tắm; nó sẽ làm hỏng lớp mạ trên probe. Rửa và lau khô probe sau khi làm sạch.
 
@@ -151,13 +151,13 @@ Còn một biến nữa mà tôi chưa bàn, đó là lực ép giữa mỗi pro
 
 Nếu bạn chán đo điện trở da, bạn có thể thử nhúng probe vào một cốc nước. Rồi hoà ít muối vào nước, và thử lại. Hẳn bạn đã nghe nói nước dẫn điện, nhưng toàn bộ câu chuyện không đơn giản như vậy. Nước tinh khiết có điện trở tương đối cao, như bạn có thể tự tìm ra nếu kiếm được ít nước cất, thứ thường được bán rẻ ở siêu thị. Muối, hoặc một số tạp chất khác, sẽ làm giảm điện trở.
 
-Để hiểu rõ hơn điều gì đang xảy ra trong các thí nghiệm này, bạn cần biết thêm về dòng chảy của điện, được gọi là *current* (dòng điện). (Đôi khi nó được gọi là *amperage*.) Tôi sẽ chỉ bạn cách đo nó trong Thí nghiệm 2.
+Để hiểu rõ hơn điều gì đang xảy ra trong các thí nghiệm này, bạn cần biết thêm về dòng chảy của điện, được gọi là *dòng điện* (current). (Đôi khi nó được gọi là *amperage*.) Tôi sẽ chỉ bạn cách đo nó trong Thí nghiệm 2.
 
 ## Người đã khám phá ra điện trở
 
 Georg Simon Ohm, trong ảnh ở Hình 1-26, sinh ra ở Bavaria năm 1787 và làm việc trong âm thầm suốt phần lớn cuộc đời, nghiên cứu bản chất của điện bằng dây kim loại mà ông phải tự làm lấy (hồi đầu những năm 1800, bạn không thể lái xe xuống Home Depot mua 100 feet dây chuông cửa).
 
-Dù nguồn lực hạn chế và khả năng toán học còn yếu, năm 1827 Ohm đã chứng minh được rằng điện trở của một chất dẫn như đồng thay đổi tỉ lệ nghịch với diện tích tiết diện (cross-section) của nó, và current chạy qua nó tỉ lệ với voltage đặt vào nó, miễn là nhiệt độ được giữ không đổi. Mười bốn năm sau, Royal Society ở London cuối cùng cũng công nhận tầm quan trọng của đóng góp của ông và trao cho ông Huy chương Copley. Ngày nay, khám phá của ông được gọi là *Định luật Ohm* (Ohm’s Law). Khi đến Thí nghiệm 4, bạn sẽ có thể tự khám phá Định luật Ohm (mặc dù thực ra là bạn sẽ khám phá lại nó).
+Dù nguồn lực hạn chế và khả năng toán học còn yếu, năm 1827 Ohm đã chứng minh được rằng điện trở của một chất dẫn như đồng thay đổi tỉ lệ nghịch với diện tích tiết diện (cross-section) của nó, và dòng điện chạy qua nó tỉ lệ với điện áp đặt vào nó, miễn là nhiệt độ được giữ không đổi. Mười bốn năm sau, Royal Society ở London cuối cùng cũng công nhận tầm quan trọng của đóng góp của ông và trao cho ông Huy chương Copley. Ngày nay, khám phá của ông được gọi là *Định luật Ohm* (Ohm’s Law). Khi đến Thí nghiệm 4, bạn sẽ có thể tự khám phá Định luật Ohm (mặc dù thực ra là bạn sẽ khám phá lại nó).
 
 ![](images/fig026.png)
 

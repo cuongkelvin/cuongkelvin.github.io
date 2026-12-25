@@ -286,7 +286,7 @@ Cho cuốn sách này, tôi luôn cố dùng các linh kiện phổ biến nhấ
 
 - Khi bạn không có mã linh kiện, luôn kiểm tra datasheet.
 
-Ban đầu tôi không có mã linh kiện cho chip này, và tôi chưa có kinh nghiệm dùng nó, nên tôi click link datasheet để chắc chắn nó sẽ làm điều tôi muốn. Một chip 14-pin cấp output current liên tục tối đa cộng trừ (plus-or-minus) 4mA với nguồn danh định 5-volt—vân vân và vân vân—ồ, nhưng khoan! Chip này thực ra chứa hai counter 4-bit, và tôi chỉ cần một. Chà, tôi sẽ không bắt bẻ chuyện đó, và thực ra tôi nhận ra mình có thể tận dụng counter thứ hai trong chip nếu mở rộng phạm vi dự án.
+Ban đầu tôi không có mã linh kiện cho chip này, và tôi chưa có kinh nghiệm dùng nó, nên tôi click link datasheet để chắc chắn nó sẽ làm điều tôi muốn. Một chip 14-pin cấp dòng output liên tục tối đa cộng trừ (plus-or-minus) 4mA với nguồn danh định 5-volt—vân vân và vân vân—ồ, nhưng khoan! Chip này thực ra chứa hai counter 4-bit, và tôi chỉ cần một. Chà, tôi sẽ không bắt bẻ chuyện đó, và thực ra tôi nhận ra mình có thể tận dụng counter thứ hai trong chip nếu mở rộng phạm vi dự án.
 
 `SN74HC393N` sẽ tốn của tôi khoảng 50 cent. Cứ cho sáu chiếc vào giỏ hàng. Chỉ $3, nên có lẽ tôi nên tìm thứ gì đó khác, tương đối nhỏ và nhẹ, để có thể thêm vào mà không phải trả thêm phí vận chuyển. Tuy nhiên, trước tiên, tôi in datasheet của chip và thêm nó vào hệ thống bìa hồ sơ (file-folder) bằng giấy (paper-based) của mình.
 
@@ -310,7 +310,7 @@ Lẽ ra tôi còn có thể dùng một cách tiếp cận khác nữa, tìm tr�
 
 ### Lần tìm kiếm thứ ba: Bực mình
 
-Giờ giả sử bạn muốn mua một slide switch để dùng trong Thí nghiệm 6. Bạn đã đọc hướng dẫn của tôi, và chúng bảo bạn đừng lo về khả năng chịu voltage hay current, vì bạn chỉ dùng nó cho mục đích minh họa với current nhỏ xíu và voltage nhỏ. Nhưng nó phải là switch SPDT (có thể bạn chưa biết điều đó nghĩa là gì, nhưng dù vậy, bạn phải đưa nó vào từ khoá tìm kiếm), và nó phải là loại ON-ON, và các cực nên cách nhau 0.3” hoặc 7mm để bạn có thể kẹp chúng dễ dàng bằng test lead kẹp cá sấu. Việc đó hẳn là khá đơn giản, phải không?
+Giờ giả sử bạn muốn mua một slide switch để dùng trong Thí nghiệm 6. Bạn đã đọc hướng dẫn của tôi, và chúng bảo bạn đừng lo về khả năng chịu điện áp hay dòng điện, vì bạn chỉ dùng nó cho mục đích minh họa với dòng điện nhỏ xíu và điện áp nhỏ. Nhưng nó phải là switch SPDT (có thể bạn chưa biết điều đó nghĩa là gì, nhưng dù vậy, bạn phải đưa nó vào từ khoá tìm kiếm), và nó phải là loại ON-ON, và các cực nên cách nhau 0.3” hoặc 7mm để bạn có thể kẹp chúng dễ dàng bằng test lead kẹp cá sấu. Việc đó hẳn là khá đơn giản, phải không?
 
 Vấn đề là với một linh kiện như switch, sẽ có hàng chục nghìn loại có sẵn từ ba nhà cung cấp lớn. Việc này sẽ đòi hỏi lọc tìm kiếm rất nhiều, nên tôi sẽ bắt đầu bằng một lần tìm trên Google:
 

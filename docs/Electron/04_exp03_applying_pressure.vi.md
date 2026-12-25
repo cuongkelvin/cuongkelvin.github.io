@@ -1,6 +1,6 @@
 # Thí nghiệm 3: Tạo áp lực
 
-Trong thí nghiệm này, bạn sẽ học mọi điều về voltage.
+Trong thí nghiệm này, bạn sẽ học mọi điều về điện áp.
 
 **Bạn sẽ cần:**
 
@@ -26,7 +26,7 @@ Trong thí nghiệm này, bạn sẽ học mọi điều về voltage.
 
 Vì giờ meter của bạn sẽ đo volt, nó sẽ không được đưa vào trong mạch nữa. Mạch của bạn sẽ trông như Hình 3-1, và schematic được cho trong Hình 3-2.
 
-Bạn sẽ đo voltage, nên hãy rút meter lead đỏ khỏi ổ **mA** và cắm lại vào ổ **volts-**
+Bạn sẽ đo điện áp, nên hãy rút meter lead đỏ khỏi ổ **mA** và cắm lại vào ổ **volts-**
 
 **ohms.**
 
@@ -34,9 +34,9 @@ Bạn sẽ đo voltage, nên hãy rút meter lead đỏ khỏi ổ **mA** và c�
 
 Đặt núm xoay meter để đo tới 20VDC, hoặc chỉ cần chọn volt DC nếu meter của bạn có auto-ranging. Xem hình 3-3 và 3-4.
 
-Giờ bạn có thể dùng meter để kiểm tra voltage giữa hai điểm bất kỳ trong mạch. Meter có điện trở rất cao khi được đặt để đo volt, nên hầu như không có current nào chạy qua nó. Bạn thậm chí có thể kiểm tra voltage giữa hai cực của pin, như trong Hình 3-5, ở trang sau, và meter sẽ không bị hỏng. Hãy ghi lại voltage bạn đo được.
+Giờ bạn có thể dùng meter để kiểm tra điện áp giữa hai điểm bất kỳ trong mạch. Meter có điện trở rất cao khi được đặt để đo volt, nên hầu như không có dòng điện nào chạy qua nó. Bạn thậm chí có thể kiểm tra điện áp giữa hai cực của pin, như trong Hình 3-5, ở trang sau, và meter sẽ không bị hỏng. Hãy ghi lại điện áp bạn đo được.
 
-- Khi bạn đo voltage, meter *không được* đưa vào trong mạch. Nó nằm bên ngoài mạch, giống như một người quan sát ở một trận đấu thể thao, ghi điểm số.
+- Khi bạn đo điện áp, meter *không được* đưa vào trong mạch. Nó nằm bên ngoài mạch, giống như một người quan sát ở một trận đấu thể thao, ghi điểm số.
 
 ![](images/fig042.png)
 
@@ -48,7 +48,7 @@ Giờ bạn có thể dùng meter để kiểm tra voltage giữa hai điểm b�
 
 ![](images/fig044.png)
 
-*Hình 3-3. Đặt dải voltage phù hợp trên meter manual-ranging.*
+*Hình 3-3. Đặt dải điện áp phù hợp trên meter manual-ranging.*
 
 ![](images/fig045.png)
 
@@ -56,23 +56,23 @@ Giờ bạn có thể dùng meter để kiểm tra voltage giữa hai điểm b�
 
 ![](images/fig046.png)
 
-*Hình 3-5. Kiểm tra voltage pin trong mạch.*
+*Hình 3-5. Kiểm tra điện áp pin trong mạch.*
 
 ![](images/fig047.png)
 
-*Hình 3-6. Tìm voltage drop trên resistor.*
+*Hình 3-6. Tìm độ sụt áp trên resistor.*
 
-Nếu bạn đặt hai meter probe vào hai đầu resistor, như trong Hình 3-6, lúc này bạn đang tìm xem resistor gây ra bao nhiêu voltage drop (sụt áp) trong mạch. Hãy ghi lại.
+Nếu bạn đặt hai meter probe vào hai đầu resistor, như trong Hình 3-6, lúc này bạn đang tìm xem resistor gây ra bao nhiêu sụt áp (voltage drop) trong mạch. Hãy ghi lại.
 
 Bạn có thể làm điều tương tự với LED.
 
-Schematic trong Hình 3-7 cho thấy các con số tôi đo được khi thử, làm tròn đến một chữ số thập phân. Các con số của bạn sẽ không giống hệt của tôi, vì meter, resistor và pin của tôi sẽ không giống hệt của bạn. Tuy vậy, chúng sẽ tương tự. Hãy để ý rằng khi bạn cộng các voltage drop trên các linh kiện, tổng gần bằng voltage mà pin cung cấp. Các linh kiện lấy đúng bằng lượng mà pin cung cấp, vì voltage không còn chỗ nào khác để mất đi—ngoại trừ qua meter, vốn chỉ lấy một lượng rất nhỏ khi đang đo voltage.
+Schematic trong Hình 3-7 cho thấy các con số tôi đo được khi thử, làm tròn đến một chữ số thập phân. Các con số của bạn sẽ không giống hệt của tôi, vì meter, resistor và pin của tôi sẽ không giống hệt của bạn. Tuy vậy, chúng sẽ tương tự. Hãy để ý rằng khi bạn cộng các độ sụt áp trên các linh kiện, tổng gần bằng điện áp mà pin cung cấp. Các linh kiện lấy đúng bằng lượng mà pin cung cấp, vì điện áp không còn chỗ nào khác để mất đi—ngoại trừ qua meter, vốn chỉ lấy một lượng rất nhỏ khi đang đo điện áp.
 
 ![](images/fig048.png)
 
-*Hình 3-7. Kiểm tra voltage quanh mạch.*
+*Hình 3-7. Kiểm tra điện áp quanh mạch.*
 
-Đây là vài điều cần nhớ khi đo voltage:
+Đây là vài điều cần nhớ khi đo điện áp:
 
 - Mạch phải được cấp điện.
 
@@ -80,11 +80,11 @@ Schematic trong Hình 3-7 cho thấy các con số tôi đo được khi thử, 
 
 - Meter nằm ngoài mạch.
 
-- Vì voltage giống như áp suất, bạn luôn đo nó giữa hai điểm, một điểm có voltage cao hơn so với điểm kia. Điều này thường được gọi là *hiệu điện thế* (potential difference) giữa chúng.
+- Vì điện áp giống như áp suất, bạn luôn đo nó giữa hai điểm, một điểm có điện áp cao hơn so với điểm kia. Điều này thường được gọi là *hiệu điện thế* (potential difference) giữa chúng.
 
 - Nếu bạn nối meter ngược chiều, nó vẫn đo, nhưng bạn thấy dấu trừ trên màn hình.
 
-Voltage trên LED được gọi là *forward voltage* của nó, và datasheet trong Hình 2-13 gợi ý một giá trị điển hình từ 2.1 volt đến 2.6 volt. Vậy mạch này hơi thấp hơn đầu dưới của dải.
+Điện áp trên LED được gọi là *điện áp thuận* (forward voltage) của nó, và datasheet trong Hình 2-13 gợi ý một giá trị điển hình từ 2.1 volt đến 2.6 volt. Vậy mạch này hơi thấp hơn đầu dưới của dải.
 
 Với một LED, điều datasheet thực sự muốn nói là *nếu* bạn đặt áp lực từ 2.1 đến 2.6 volt, *thì* LED sẽ đáp ứng thông số của nhà sản xuất, đặc biệt về lượng ánh sáng nó phát ra.
 
@@ -100,7 +100,7 @@ Các giá trị trung gian được cho trong Hình 3-8. Kilovolt thường ch�
 
 ![](images/fig049.png)
 
-*Hình 3.8. Bảng quy đổi voltage.*
+*Hình 3.8. Bảng quy đổi điện áp.*
 
 ## Người phát minh ra pin
 
@@ -114,9 +114,9 @@ Dùng một ly rượu vang đầy nước muối, Volta đã chứng minh rằn
 
 Hãy tưởng tượng sống vào thời mà bạn có thể thực hiện một khám phá lớn về điện chỉ với vài tấm kim loại, nước muối và bìa các-tông.
 
-## Voltage và amperage
+## Điện áp và amperage
 
-Bạn đã thấy rằng nếu giảm điện trở, sẽ có nhiều current chạy qua hơn. Nếu bạn tăng voltage mà giữ nguyên điện trở thì sao? Bạn có nghĩ đây là một cách khác để đẩy nhiều current qua hơn không?
+Bạn đã thấy rằng nếu giảm điện trở, sẽ có nhiều dòng điện chạy qua hơn. Nếu bạn tăng điện áp mà giữ nguyên điện trở thì sao? Bạn có nghĩ đây là một cách khác để đẩy nhiều dòng điện qua hơn không?
 
 Đúng vậy, đó là điều xảy ra, và cách tốt nhất để hình dung là nghĩ rằng điện hoạt động giống như nước. Thực tế, trong giai đoạn đầu của lịch sử khoa học, một số nhà nghiên cứu đã thực sự nghĩ điện là một loại chất lỏng, vì dòng electron hoạt động như vậy.
 
@@ -128,9 +128,9 @@ Trong Hình 3-10, chiều cao của nước trong bình trụ, so với lỗ th�
 
 Khi bạn đổ thêm nước vào bình, bạn tạo ra áp suất lớn hơn, như trong Hình 3-11. Nếu lỗ trên bình trụ vẫn giữ nguyên kích thước, việc tăng áp suất sẽ làm tăng dòng chảy.
 
-- Hãy nghĩ về voltage như áp suất. Nó được đo giữa hai điểm.
+- Hãy nghĩ về điện áp như áp suất. Nó được đo giữa hai điểm.
 
-- Hãy nghĩ về ampere, hay amp, như tốc độ dòng chảy, gọi đúng tên là current.
+- Hãy nghĩ về ampere, hay amp, như tốc độ dòng chảy, gọi đúng tên là dòng điện.
 
 - Hãy nghĩ về điện trở như thứ hạn chế dòng chảy.
 
@@ -140,7 +140,7 @@ Trong Hình 3-12, bạn có thể thấy một cách nhìn khác về tình hu�
 
 *Hình 3-11. Khi áp suất tăng, dòng chảy tăng, nếu điện trở giữ nguyên.*
 
-Giờ tôi muốn tìm hiểu *chính xác* voltage, current và điện trở liên hệ với nhau thế nào—và may mắn là điều này có thể khám phá khá dễ dàng.
+Giờ tôi muốn tìm hiểu *chính xác* điện áp, dòng điện và điện trở liên hệ với nhau thế nào—và may mắn là điều này có thể khám phá khá dễ dàng.
 
 ## Dấu sao và dấu ngoặc đơn
 
@@ -179,7 +179,7 @@ A = 13 * 3
 
 Vậy đáp số là `A = 39`.
 
-Các quy tắc tương tự áp dụng nếu bạn làm việc với các chữ cái biểu diễn giá trị như voltage hoặc current. Luôn bắt đầu với cặp ngoặc đơn nằm sâu nhất, rồi làm dần ra ngoài.
+Các quy tắc tương tự áp dụng nếu bạn làm việc với các chữ cái biểu diễn giá trị như điện áp hoặc dòng điện. Luôn bắt đầu với cặp ngoặc đơn nằm sâu nhất, rồi làm dần ra ngoài.
 
 ## Đó là định luật!
 
@@ -187,7 +187,7 @@ Mục đích của thí nghiệm này là thực hiện bốn phép đo, rồi r
 
 Tháo các linh kiện ra và để LED sang một bên. Bây giờ bạn chưa cần nó. Bạn sẽ cần bốn resistor có giá trị 1K, 1.5K, 2.2K và 3.3K.
 
-Kiểm tra voltage của pin như trong Hình 3-13. Làm việc này khi meter đang đặt để đo voltage thì không sao, vì meter có điện trở rất cao, điều này bảo vệ nó khỏi current quá lớn. Đừng bao giờ làm việc này khi meter đang đặt để đo mA; bạn có thể làm đứt fuse trong meter. Ghi lại giá trị bạn đo được.
+Kiểm tra điện áp của pin như trong Hình 3-13. Làm việc này khi meter đang đặt để đo điện áp thì không sao, vì meter có điện trở rất cao, điều này bảo vệ nó khỏi dòng điện quá lớn. Đừng bao giờ làm việc này khi meter đang đặt để đo mA; bạn có thể làm đứt fuse trong meter. Ghi lại giá trị bạn đo được.
 
 ![](images/fig054.png)
 
@@ -195,15 +195,15 @@ Kiểm tra voltage của pin như trong Hình 3-13. Làm việc này khi meter �
 
 Giờ hãy chuyển meter lead đỏ sang ổ mA, nếu meter của bạn có ổ này, và đặt meter đo tới 20mA (hoặc 200mA nếu dải không xuống thấp tới 20mA). Tôi muốn bạn thực hiện bốn phép đo như gợi ý trong Hình 3-14, hình cho thấy các giá trị tôi đo được, làm tròn đến hai chữ số.
 
-Hãy để ý rằng tôi đã ghi cả voltage thực tế của pin 9V của tôi. Nó là 9.6V, vì đó là pin mới tinh (brand-new).
+Hãy để ý rằng tôi đã ghi cả điện áp thực tế của pin 9V của tôi. Nó là 9.6V, vì đó là pin mới tinh (brand-new).
 
 Tiếp theo, tôi chép các giá trị vào một bảng, như trong Hình 3-15. Với cột cuối của bảng, tôi dùng máy tính để nhân các số mA và K đứng trước. Bạn có thể làm tương tự với các giá trị của mình. Một lần nữa, tôi làm tròn các số của mình đến một chữ số thập phân.
 
 ![](images/fig055.png)
 
-*Hình 3-14. Bốn phép đo current thu được với bốn resistor khác nhau.*
+*Hình 3-14. Bốn phép đo dòng điện thu được với bốn resistor khác nhau.*
 
-Bạn có để ý điều gì lạ trong bảng này không? Các giá trị ở cột cuối đều rất giống nhau. Và tất cả đều gần với voltage của pin.
+Bạn có để ý điều gì lạ trong bảng này không? Các giá trị ở cột cuối đều rất giống nhau. Và tất cả đều gần với điện áp của pin.
 
 Bất cứ khi nào thấy một sự trùng hợp như thế này, bạn phải tự hỏi liệu có một quy luật nào không. Nếu đang nghiên cứu nghiêm túc, bạn sẽ thử thí nghiệm này nhiều lần với nhiều resistor khác và các nguồn điện khác nhau, để chắc chắn. Bạn cũng sẽ dùng một hệ thống đo rất chính xác. Nhưng tôi có thể nói với bạn rằng kết quả lần nào cũng sẽ như nhau. Nó sẽ trông như thế này:
 
@@ -234,7 +234,7 @@ Nhưng các thừa số nghìn triệt tiêu nhau. Vậy:
 volts = amps * ohms
 ```
 
-Giả sử tôi dùng chữ `V` cho volt, chữ `R` cho điện trở tính bằng ohm, và chữ `I` cho amp. Tại sao lại là chữ `I`? Vì trước đây current được đo qua các hiệu ứng mà nó *cảm ứng* (induced). Đây là một chủ đề phức tạp, nhưng trong bất kỳ công thức điện tử nào, khi bạn thấy `I`, nó có nghĩa là current. Vậy:
+Giả sử tôi dùng chữ `V` cho volt, chữ `R` cho điện trở tính bằng ohm, và chữ `I` cho amp. Tại sao lại là chữ `I`? Vì trước đây dòng điện được đo qua các hiệu ứng mà nó *cảm ứng* (induced). Đây là một chủ đề phức tạp, nhưng trong bất kỳ công thức điện tử nào, khi bạn thấy `I`, nó có nghĩa là dòng điện. Vậy:
 
 ```
 V = I * R
@@ -258,13 +258,13 @@ Nếu muốn biết điện trở, bạn dùng dạng công thức này:
 R = V / I
 ```
 
-Nếu muốn biết current, bạn dùng dạng công thức này:
+Nếu muốn biết dòng điện, bạn dùng dạng công thức này:
 
 ```
 I = V / R
 ```
 
-Nếu muốn biết voltage, bạn dùng công thức gốc:
+Nếu muốn biết điện áp, bạn dùng công thức gốc:
 
 ```
 V = I * R

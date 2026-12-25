@@ -32,7 +32,7 @@ Xin chúc mừng: bạn vừa làm một nam châm điện. Schematic cho mạch
 
 Điện có thể tạo ra từ: Khi dòng điện chạy qua một dây dẫn, điện tạo ra một từ trường quanh dây. Nguyên lý này được dùng trong hầu như mọi motor điện trên thế giới.
 
-Ngược lại, từ có thể tạo ra điện: Khi một dây dẫn chuyển động trong từ trường, từ trường tạo ra sức điện động trong dây, khiến current chạy, giả sử dây tạo thành một mạch kín.
+Ngược lại, từ có thể tạo ra điện: Khi một dây dẫn chuyển động trong từ trường, từ trường tạo ra sức điện động trong dây, khiến dòng điện chạy, giả sử dây tạo thành một mạch kín.
 
 Nguyên lý này được dùng trong phát điện. Một động cơ diesel, hoặc một tuabin chạy bằng sức nước (water-powered), hoặc một tuabin gió, hoặc một nguồn năng lượng nào khác có thể làm các cuộn dây chuyển động trong một từ trường mạnh, từ trường này cảm ứng ra điện trong các cuộn dây.
 
@@ -80,7 +80,7 @@ Hãy xem các ký hiệu schematic cho coil trong Hình 24-19. Một trong hai k
 
 Giả sử bạn đặt nguồn DC dương vào một đầu coil và negative ground vào đầu kia, từ trường sẽ đảo chiều nếu bạn đảo cực tính của nguồn. Bạn sẽ không nhận thấy khác biệt gì nếu đang nhấc một chiếc kẹp giấy, vì từ trường thực ra hoạt động bằng cách cảm ứng ra một cực từ ngược lại trong vật.
 
-Có lẽ ứng dụng rộng rãi nhất của coil là trong biến áp (transformer), nơi dòng điện xoay chiều trong một coil cảm ứng ra một từ trường xoay chiều, từ trường này lại cảm ứng ra dòng điện xoay chiều trong một coil khác. Nếu coil *sơ cấp* (primary, input) có số vòng bằng một nửa coil *thứ cấp* (secondary, output), voltage sẽ tăng gấp đôi, với current giảm một nửa—giả định lý thuyết rằng biến áp hiệu suất 100%.
+Có lẽ ứng dụng rộng rãi nhất của coil là trong biến áp (transformer), nơi dòng điện xoay chiều trong một coil cảm ứng ra một từ trường xoay chiều, từ trường này lại cảm ứng ra dòng điện xoay chiều trong một coil khác. Nếu coil *sơ cấp* (primary, input) có số vòng bằng một nửa coil *thứ cấp* (secondary, output), điện áp sẽ tăng gấp đôi, với dòng điện giảm một nửa—giả định lý thuyết rằng biến áp hiệu suất 100%.
 
 ![](images/fig453.png)
 
@@ -88,7 +88,7 @@ Có lẽ ứng dụng rộng rãi nhất của coil là trong biến áp (transf
 
 ## Joseph Henry
 
-Sinh năm 1797, Joseph Henry là người đầu tiên phát triển và trình diễn nam châm điện mạnh. Ông cũng khởi xướng khái niệm “self-inductance” (tự cảm), nghĩa là một kiểu “quán tính điện” mà coil sở hữu, khi nó cản lại một xung current.
+Sinh năm 1797, Joseph Henry là người đầu tiên phát triển và trình diễn nam châm điện mạnh. Ông cũng khởi xướng khái niệm “self-inductance” (tự cảm), nghĩa là một kiểu “quán tính điện” mà coil sở hữu, khi nó cản lại một xung dòng điện.
 
 Henry khởi đầu là con trai của một người lao động làm thuê theo ngày ở Albany, New York. Ông làm việc trong một cửa hàng tạp hoá trước khi học việc ở chỗ một thợ đồng hồ, và từng muốn trở thành diễn viên. Bạn bè thuyết phục ông ghi danh vào Albany Academy, nơi hoá ra ông có năng khiếu khoa học.
 

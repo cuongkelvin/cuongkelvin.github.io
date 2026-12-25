@@ -42,7 +42,7 @@ Hãy thử dùng cụm tìm kiếm này trên mạng:
 transistor astable multivibrator
 ```
 
-Lướt qua các hình ảnh, và bạn sẽ thấy hơn 100 phiên bản của mạch trong Hình 11-1. Đi kèm các schematic trên mạng, bạn sẽ thấy mô tả cách mạch hoạt động—nhưng có một điều kỳ lạ. Ít người nhắc đến displacement current, vốn là điều cơ bản, như bạn sẽ sớm thấy. (May mắn là bạn đã có cơ hội quan sát nó trong Thí nghiệm 9.)
+Lướt qua các hình ảnh, và bạn sẽ thấy hơn 100 phiên bản của mạch trong Hình 11-1. Đi kèm các schematic trên mạng, bạn sẽ thấy mô tả cách mạch hoạt động—nhưng có một điều kỳ lạ. Ít người nhắc đến dòng điện dịch, vốn là điều cơ bản, như bạn sẽ sớm thấy. (May mắn là bạn đã có cơ hội quan sát nó trong Thí nghiệm 9.)
 
 ![](images/fig201.png)
 
@@ -94,13 +94,13 @@ nheo mắt nhìn các vạch trên resistor, bạn có thể dùng phải một 
 
 Đọc kỹ số nhận diện trên transistor, và cũng dùng meter để kiểm tra chúng. Có thể bạn đã làm hỏng một transistor mà không nhận ra.
 
-**7. Kiểm tra mức tiêu thụ current. Đặt meter**
+**7. Kiểm tra mức tiêu thụ dòng điện. Đặt meter**
 
 đo mA và mắc nó giữa phía dương của pin và bus dương trên breadboard. Nếu một lỗi đi dây đã tạo ra ngắn mạch, bạn sẽ thấy số đọc cao trên meter. Mạch này nên dùng dưới 50mA.
 
-**8. Kiểm tra voltage quanh board. Kẹp cố định lead**
+**8. Kiểm tra điện áp quanh board. Kẹp cố định lead**
 
-đen của meter vào phía âm của nguồn, bằng một test lead kẹp cá sấu. Rồi đặt meter đo voltage DC và chạm probe đỏ khắp board trong khi mạch đang được cấp nguồn. Bất kỳ vị trí nào có voltage gần bằng không (near-zero) đều có thể cho thấy một kết nối kém. Khi dùng pin, nhớ kiểm tra xem nó còn tốt không.
+đen của meter vào phía âm của nguồn, bằng một test lead kẹp cá sấu. Rồi đặt meter đo điện áp DC và chạm probe đỏ khắp board trong khi mạch đang được cấp nguồn. Bất kỳ vị trí nào có điện áp gần bằng không (near-zero) đều có thể cho thấy một kết nối kém. Khi dùng pin, nhớ kiểm tra xem nó còn tốt không.
 
 **9. Đừng nhất thiết tin breadboard của bạn. Một chiếc rẻ tiền**
 
@@ -114,11 +114,11 @@ Có lẽ tất cả những lời khuyên này có vẻ hơi hiển nhiên—nh�
 
 ## Bên trong các dây dẫn
 
-Để bắt đầu tìm hiểu điều gì đang xảy ra trong mạch này, hãy quay lại schematic trong Hình 11-1 và bắt đầu bằng việc tự hỏi, trong hoàn cảnh nào thì D1 sẽ sáng? Current phải chạy qua nó rồi tìm đường xuống negative ground. Nó sẽ đi qua D1, rồi resistor r1, và rồi phải đi qua transistor Q1.
+Để bắt đầu tìm hiểu điều gì đang xảy ra trong mạch này, hãy quay lại schematic trong Hình 11-1 và bắt đầu bằng việc tự hỏi, trong hoàn cảnh nào thì D1 sẽ sáng? Dòng điện phải chạy qua nó rồi tìm đường xuống negative ground. Nó sẽ đi qua D1, rồi resistor r1, và rồi phải đi qua transistor Q1.
 
-Trong hoàn cảnh nào thì Q1 sẽ dẫn current? Khi base của nó lên cao hơn 0.7V so với emitter, vốn được nối với negative ground.
+Trong hoàn cảnh nào thì Q1 sẽ dẫn dòng điện? Khi base của nó lên cao hơn 0.7V so với emitter, vốn được nối với negative ground.
 
-Base của Q1 lấy voltage từ đâu? Nó được cấp qua R2, nhưng có một vướng mắc: Đầu dưới của R2 cũng được nối với C2, và khi bạn mới bật nguồn, C2 chưa có điện tích nào. Vậy, current sẽ ùa vào C2 trước, cho đến khi voltage tăng lên 0.7V, mức mà base của Q1 cần. Rồi Q1 sẽ bắt đầu dẫn, và D1 sẽ sáng.
+Base của Q1 lấy điện áp từ đâu? Nó được cấp qua R2, nhưng có một vướng mắc: Đầu dưới của R2 cũng được nối với C2, và khi bạn mới bật nguồn, C2 chưa có điện tích nào. Vậy, dòng điện sẽ ùa vào C2 trước, cho đến khi điện áp tăng lên 0.7V, mức mà base của Q1 cần. Rồi Q1 sẽ bắt đầu dẫn, và D1 sẽ sáng.
 
 Giờ, vì đây là một mạch đối xứng, điều tương tự cũng đang xảy ra ở phía bên kia. Vì các linh kiện ở hai bên mạch có giá trị giống hệt nhau, tại sao cả hai LED không sáng cùng lúc?
 
@@ -126,7 +126,7 @@ Và—còn một câu hỏi khác. Cái gì làm chúng tắt?
 
 Điều này đòi hỏi xem xét chi tiết hơn, nên tôi sẽ minh họa hoạt động qua năm bước đơn giản hoá, bắt đầu với Bước 0 ở trang sau. Tôi gọi nó là Bước 0 vì đây là cách tôi hình dung mạch ở khoảnh khắc sau khi bạn cấp nguồn nhưng trước khi nó thực sự bắt đầu nhấp nháy các LED luân phiên.
 
-Tôi đã dùng màu sắc để biểu thị voltage theo một cách không theo quy ước, vì tôi hy vọng điều này sẽ làm rõ tình hình. Ngoài ra tôi tô màu xanh lá cho mỗi transistor khi nó đang cho current đi qua, để trong suốt (màu nền) khi nó ở trạng thái “off”.
+Tôi đã dùng màu sắc để biểu thị điện áp theo một cách không theo quy ước, vì tôi hy vọng điều này sẽ làm rõ tình hình. Ngoài ra tôi tô màu xanh lá cho mỗi transistor khi nó đang cho dòng điện đi qua, để trong suốt (màu nền) khi nó ở trạng thái “off”.
 
 Tôi đã đặt nhãn cho các bản cực bên trong capacitor vì tôi sẽ cần nhắc đến chúng. C1L là bản cực trái trong capacitor C1, C1R là bản cực phải bên trong C1, v.v.
 
@@ -134,25 +134,25 @@ Tôi đã đặt nhãn cho các bản cực bên trong capacitor vì tôi sẽ c
 
 *Hình 11-4. Trạng thái của mạch khi được bật.*
 
-Ở Bước 0, C1R và C2L đã có một lát để bắt đầu nạp qua R1 và R2, nên voltage trên chúng gần bằng nhau—khoảng 0.7V. Nhưng, vì những sai khác nhỏ trong quá trình sản xuất, không có hai linh kiện nào giống hệt nhau. Một resistor sẽ có giá trị thấp hơn chiếc kia một chút xíu, một capacitor sẽ nạp nhanh hơn chiếc kia một chút xíu, và lần này tôi hình dung rằng C2L đã đạt mức ổn định 0.7V sớm hơn C1R một khoảnh khắc. Đây là lý do kết nối với C2L giờ “ổn định” trong khi voltage của C1R đang “tăng”. Kết quả là Q1 đã bắt đầu cho current đi qua trong khi Q2 vẫn đang chặn current. Giờ bạn thấy tại sao một LED bật trước LED kia.
+Ở Bước 0, C1R và C2L đã có một lát để bắt đầu nạp qua R1 và R2, nên điện áp trên chúng gần bằng nhau—khoảng 0.7V. Nhưng, vì những sai khác nhỏ trong quá trình sản xuất, không có hai linh kiện nào giống hệt nhau. Một resistor sẽ có giá trị thấp hơn chiếc kia một chút xíu, một capacitor sẽ nạp nhanh hơn chiếc kia một chút xíu, và lần này tôi hình dung rằng C2L đã đạt mức ổn định 0.7V sớm hơn C1R một khoảnh khắc. Đây là lý do kết nối với C2L giờ “ổn định” trong khi điện áp của C1R đang “tăng”. Kết quả là Q1 đã bắt đầu cho dòng điện đi qua trong khi Q2 vẫn đang chặn dòng điện. Giờ bạn thấy tại sao một LED bật trước LED kia.
 
-Vì Q1 đang dẫn, voltage trên collector của nó gần thấp bằng voltage trên emitter. Do đó mọi voltage trên C1L đã thoát qua Q1. D1 đang sáng vì current đi qua nó và r1, xuống qua Q1 tới negative ground. Đây là một tình huống ổn định.
+Vì Q1 đang dẫn, điện áp trên collector của nó gần thấp bằng điện áp trên emitter. Do đó mọi điện áp trên C1L đã thoát qua Q1. D1 đang sáng vì dòng điện đi qua nó và r1, xuống qua Q1 tới negative ground. Đây là một tình huống ổn định.
 
-Ở nửa right-hand của mạch, Q2 chưa bắt đầu dẫn. Vì voltage ở hai phía của D2 xấp xỉ bằng nhau, diode vẫn tối.
+Ở nửa right-hand của mạch, Q2 chưa bắt đầu dẫn. Vì điện áp ở hai phía của D2 xấp xỉ bằng nhau, diode vẫn tối.
 
-Phần chuẩn bị là vậy. Giờ hãy nhìn Bước 1 trong Hình 11- 5. Voltage trên base của Q2 cuối cùng đã đạt 0.7V, nên transistor này bắt đầu dẫn. Do đó D2 giờ đang sáng, nhưng toàn bộ voltage trên C2R đã bị đổ qua Q2. Khi bạn thay đổi voltage rất nhanh ở một phía của capacitor, phía kia thay đổi một lượng gần bằng như vậy—do displacement current. Điều này đúng dù voltage tăng đột ngột (như bạn đã thấy trong Thí nghiệm 9) hay khi nó giảm đột ngột. Ở đây, C2R giảm từ khoảng 9V xuống gần 0V. Điều này khiến C2L giảm một lượng bằng như vậy, từ khoảng 0.7V xuống *âm* 8V.
+Phần chuẩn bị là vậy. Giờ hãy nhìn Bước 1 trong Hình 11- 5. Điện áp trên base của Q2 cuối cùng đã đạt 0.7V, nên transistor này bắt đầu dẫn. Do đó D2 giờ đang sáng, nhưng toàn bộ điện áp trên C2R đã bị đổ qua Q2. Khi bạn thay đổi điện áp rất nhanh ở một phía của capacitor, phía kia thay đổi một lượng gần bằng như vậy—do dòng điện dịch. Điều này đúng dù điện áp tăng đột ngột (như bạn đã thấy trong Thí nghiệm 9) hay khi nó giảm đột ngột. Ở đây, C2R giảm từ khoảng 9V xuống gần 0V. Điều này khiến C2L giảm một lượng bằng như vậy, từ khoảng 0.7V xuống *âm* 8V.
 
-Nhưng—làm sao ta có thể có voltage dưới không?
+Nhưng—làm sao ta có thể có điện áp dưới không?
 
 Dễ thôi! Trong pin của bạn, 9V là *hiệu* giữa hai phía, bị giới hạn bởi các phản ứng hoá học. Gọi phía dương là 9V và phía âm là 0V cho tiện, nhưng điều này chỉ có nghĩa là có nhiều electron hơn ở phía 0V. Đó là một *hiệu điện thế*. Nó không có nghĩa phía 0V của pin là “âm nhất” mà nó có thể có.
 
-Vì C2L được đấu với base của Q1, voltage thấp đột ngột trên C2L ảnh hưởng đến transistor, và tắt nó. Voltage dương nhanh chóng tích tụ trên C1L, vì giờ nó không còn chỗ nào khác để đi. Khi quá trình đó hoàn tất, D1 có voltage dương ở cả hai lead, nên nó tối.
+Vì C2L được đấu với base của Q1, điện áp thấp đột ngột trên C2L ảnh hưởng đến transistor, và tắt nó. Điện áp dương nhanh chóng tích tụ trên C1L, vì giờ nó không còn chỗ nào khác để đi. Khi quá trình đó hoàn tất, D1 có điện áp dương ở cả hai lead, nên nó tối.
 
 Đến đây hoàn tất Bước 1 của chuỗi.
 
-Ở Bước 2, khoảng một phần tư giây (quarter-second) sau, mọi thứ vẫn như cũ ở phía trái của mạch, nhưng ở phía phải, C2 đang hồi phục sau trải nghiệm voltage âm (negative voltage) đau thương. Current đã chạy vào C2L qua R2, nên C2L đã tăng từ khoảng -8V lên khoảng 0V, và voltage này vẫn đang tăng, dù chưa đủ cao để bật Q1.
+Ở Bước 2, khoảng một phần tư giây (quarter-second) sau, mọi thứ vẫn như cũ ở phía trái của mạch, nhưng ở phía phải, C2 đang hồi phục sau trải nghiệm điện áp âm (negative voltage) đau thương. Dòng điện đã chạy vào C2L qua R2, nên C2L đã tăng từ khoảng -8V lên khoảng 0V, và điện áp này vẫn đang tăng, dù chưa đủ cao để bật Q1.
 
-Ở Bước 3, C2L cuối cùng đã leo trở lại 0.7V, và việc này bật Q1. Việc này đổ toàn bộ điện tích dương từ C1L xuống ground, nên giờ đến lượt C1 chịu sự sụt giảm voltage nghiêm trọng. Điều này ép C1R xuống khoảng -8V, làm tắt Q2, và bạn có thể thấy tình huống ở Bước 3 là hình ảnh phản chiếu của Bước 1.
+Ở Bước 3, C2L cuối cùng đã leo trở lại 0.7V, và việc này bật Q1. Việc này đổ toàn bộ điện tích dương từ C1L xuống ground, nên giờ đến lượt C1 chịu sự sụt giảm điện áp nghiêm trọng. Điều này ép C1R xuống khoảng -8V, làm tắt Q2, và bạn có thể thấy tình huống ở Bước 3 là hình ảnh phản chiếu của Bước 1.
 
 Ở Bước 4, C1R hồi phục và tăng lên 0V, chưa đủ cao để kích hoạt lại Q2, nhưng chẳng bao lâu nó sẽ đạt 0.7V—và toàn bộ chuỗi sẽ quay vòng lại Bước 1.
 
@@ -164,23 +164,23 @@ Vì C2L được đấu với base của Q1, voltage thấp đột ngột trên 
 
 *Hình 11-9. Ảnh chụp màn hình oscilloscope trong lúc mạch nhấp nháy hoạt động.*
 
-Bạn có thể thấy khái niệm displacement current là thiết yếu ở đây. Vì hầu hết các lời giải thích không nhắc đến nó, đó là lý do tôi coi đây là Mạch Bị Hiểu Sai Nhiều Nhất.
+Bạn có thể thấy khái niệm dòng điện dịch là thiết yếu ở đây. Vì hầu hết các lời giải thích không nhắc đến nó, đó là lý do tôi coi đây là Mạch Bị Hiểu Sai Nhiều Nhất.
 
 Tôi chỉ nên thêm một lưu ý. Tôi đã đơn giản hoá tình huống khi mô tả cách mạch bắt đầu nhấp nháy. Trước lần nhấp nháy đầu tiên nhìn thấy được, oscilloscope cho thấy có những dao động rất nhỏ xảy ra quá nhanh để bạn thấy trên các LED. Các capacitor thay phiên nhau cho đến khi cuối cùng một chiếc đạt 9V. Dù vậy, nguyên lý cơ bản của mạch là như tôi đã mô tả.
 
 ## Các con số
 
-Hiểu điện tử sẽ dễ hơn biết bao nếu dây dẫn trong suốt và electron hiện ra như những chấm xanh nhỏ chạy khắp nơi. Tiếc là điều này không thể xảy ra, nhưng oscilloscope giúp tiết lộ điều gì đang diễn ra. Multimeter của bạn mất khoảng một giây để lấy mẫu và hiển thị một voltage, nhưng oscilloscope cho thấy điều gì đang xảy ra bằng cách lấy mẫu mạch hàng nghìn lần mỗi giây (hoặc hơn).
+Hiểu điện tử sẽ dễ hơn biết bao nếu dây dẫn trong suốt và electron hiện ra như những chấm xanh nhỏ chạy khắp nơi. Tiếc là điều này không thể xảy ra, nhưng oscilloscope giúp tiết lộ điều gì đang diễn ra. Multimeter của bạn mất khoảng một giây để lấy mẫu và hiển thị một điện áp, nhưng oscilloscope cho thấy điều gì đang xảy ra bằng cách lấy mẫu mạch hàng nghìn lần mỗi giây (hoặc hơn).
 
 Chiếc tôi dùng chỉ có hai probe, nhưng tôi kẹp cố định một probe vào C1L rồi di chuyển probe kia sang C1R, rồi C2L, rồi C2R, lưu một loạt ảnh chụp màn hình. Tôi xếp chồng các ảnh trong Photoshop để tạo Hình 11-9.
 
-Mỗi đường cong trong hình này cho thấy voltage trên một bản cực của capacitor, và bạn có thể thấy các bước tôi đánh số 1 đến 4 ở trang trước khớp với các mũi tên đánh số và đường nét đứt tôi đã thêm vào ảnh chụp oscilloscope trong Hình 11-9.
+Mỗi đường cong trong hình này cho thấy điện áp trên một bản cực của capacitor, và bạn có thể thấy các bước tôi đánh số 1 đến 4 ở trang trước khớp với các mũi tên đánh số và đường nét đứt tôi đã thêm vào ảnh chụp oscilloscope trong Hình 11-9.
 
-Ở Bước 3, hãy để ý cách sự sụt đột ngột từ gần 9V xuống gần 0V trên đường cong xanh dương ép voltage trên C1R xuống minus-8V, đúng như tôi đã mô tả. Điều tương tự xảy ra giữa C2R và C2L.
+Ở Bước 3, hãy để ý cách sự sụt đột ngột từ gần 9V xuống gần 0V trên đường cong xanh dương ép điện áp trên C1R xuống minus-8V, đúng như tôi đã mô tả. Điều tương tự xảy ra giữa C2R và C2L.
 
-Những voltage âm này dẫn đến vài hệ quả thú vị.
+Những điện áp âm này dẫn đến vài hệ quả thú vị.
 
-Thứ nhất, bạn có thể thắc mắc làm sao electrolytic capacitor có thể được dùng—nhưng hãy nhớ, capacitor có cực tính chỉ đòi hỏi voltage trên một bản cực cao hơn *tương đối* so với bản cực kia. Trong các đường vẽ của scope, bạn có thể thấy đường cong xanh dương hầu như luôn ở voltage cao hơn so với đường cong vàng, ngoại trừ một chỗ chồng lấn nhỏ khoảng 0.7V kéo dài một phần nhỏ của giây. Electrolytic capacitor sẽ chịu được điều này, miễn là sự đảo ngược không kéo dài lâu và current thấp. Nói chung, tôi cố tránh ngược đãi bất kỳ capacitor có cực tính nào, nhưng trong mạch này, tôi nghĩ là ổn.
+Thứ nhất, bạn có thể thắc mắc làm sao electrolytic capacitor có thể được dùng—nhưng hãy nhớ, capacitor có cực tính chỉ đòi hỏi điện áp trên một bản cực cao hơn *tương đối* so với bản cực kia. Trong các đường vẽ của scope, bạn có thể thấy đường cong xanh dương hầu như luôn ở điện áp cao hơn so với đường cong vàng, ngoại trừ một chỗ chồng lấn nhỏ khoảng 0.7V kéo dài một phần nhỏ của giây. Electrolytic capacitor sẽ chịu được điều này, miễn là sự đảo ngược không kéo dài lâu và dòng điện thấp. Nói chung, tôi cố tránh ngược đãi bất kỳ capacitor có cực tính nào, nhưng trong mạch này, tôi nghĩ là ổn.
 
 Cũng có một lập luận thực tế: Mạch này phổ biến đến vậy, và đã tồn tại lâu đến vậy, nếu nó làm hỏng capacitor thì chúng ta đã thấy người ta phàn nàn. Người ta quả thật hay phàn nàn trên mạng khi chuyện như vậy xảy ra!
 
@@ -206,9 +206,9 @@ Hầu hết speaker không có cực tính, nên bạn có thể nối nó theo 
 
 Ấn nút, và bạn sẽ nghe một âm thanh rít mỏng từ speaker. Nghe không thú vị lắm, nhưng tôi hứa sẽ làm nó thú vị hơn sớm nhất có thể.
 
-Vì speaker có điện trở hiệu dụng rất thấp, tôi đã mắc nó nối tiếp với một resistor 100-ohm. Nó vẫn cần nhiều công suất hơn LED nhiều, nên tôi đã thêm một transistor nữa ở cuối mạch để điều khiển nó. Collector của transistor này được nối với nguồn cấp qua một jumper vàng dài uốn lượn xuống từ pushbutton, còn base của transistor được nối qua một resistor 10K, qua một jumper xanh lá, tới lead trái của capacitor 10nF. Vậy, Q5 lấy một chút current từ capacitor, khuếch đại các xung, và chuyển chúng tới speaker.
+Vì speaker có điện trở hiệu dụng rất thấp, tôi đã mắc nó nối tiếp với một resistor 100-ohm. Nó vẫn cần nhiều công suất hơn LED nhiều, nên tôi đã thêm một transistor nữa ở cuối mạch để điều khiển nó. Collector của transistor này được nối với nguồn cấp qua một jumper vàng dài uốn lượn xuống từ pushbutton, còn base của transistor được nối qua một resistor 10K, qua một jumper xanh lá, tới lead trái của capacitor 10nF. Vậy, Q5 lấy một chút dòng điện từ capacitor, khuếch đại các xung, và chuyển chúng tới speaker.
 
-Một amplifier âm thanh thực thụ sẽ phức tạp hơn nhiều, nhưng trong ứng dụng này transistor chỉ phải khuếch đại một chuỗi xung mà không cần quan tâm chính xác chúng nghe thế nào. Tôi đã dùng oscilloscope để kiểm tra rằng transistor không cần thêm resistor để hạn chế current hay điều chỉnh mức voltage.
+Một amplifier âm thanh thực thụ sẽ phức tạp hơn nhiều, nhưng trong ứng dụng này transistor chỉ phải khuếch đại một chuỗi xung mà không cần quan tâm chính xác chúng nghe thế nào. Tôi đã dùng oscilloscope để kiểm tra rằng transistor không cần thêm resistor để hạn chế dòng điện hay điều chỉnh mức điện áp.
 
 Speaker chứa một nam châm và một coil làm *màng loa* (diaphragm) rung. Việc này phát ra các sóng áp suất không khí mà tai bạn hiểu là âm thanh. Các rung động sẽ nhanh đến mức nào? Trong mạch nhấp nháy, C1 và C2 là 1µF còn R1 và R2 là 470K. Các lần nhấp nháy khi đó lặp lại sau mỗi khoảng chỉ ngắn hơn một giây một chút. Trong phiên bản âm thanh của mạch, tôi dùng resistor 47K thay vì 470K, và capacitor 10nF thay vì capacitor 1µF. Do đó các resistor bằng 1/10 giá trị trước, còn các capacitor bằng 1/100. Vì 10 x 100 = 1,000, mạch giờ dao động nhanh hơn khoảng 1,000 lần. Meter của tôi đo được 1,700 xung mỗi giây, tạo ra tiếng rè rè qua speaker của bạn.
 
@@ -244,7 +244,7 @@ Tôi đã hứa cho bạn một âm thanh như còi báo động ô tô, vậy h
 
 Ấn nút dưới—không thay đổi gì. Ấn nút trên—không thay đổi gì. Giữ cả hai nút cùng lúc—thật bất ngờ!
 
-Jumper vàng bạn đã thêm cấp nguồn cho transistor mới, và base của nó được cấp qua jumper xanh lá mới, dây mà bạn có thể lần theo ngược về một capacitor 1µF. Tín hiệu trên dây này tăng dần lên khoảng 0.7V rồi giảm đột ngột xuống minus-8V do displacement current. Vậy, transistor mới đang được điều khiển bởi dao động voltage kỳ lạ này, nhưng emitter của nó nối với một capacitor 10nF đang trải qua một chu trình tương tự, chỉ nhanh hơn 1,000 lần. Xem trên scope của tôi, theo những gì tôi thấy, transistor nối nửa trên của mạch với nửa dưới có vẻ không phải chịu hình phạt tàn nhẫn và bất thường nào.
+Jumper vàng bạn đã thêm cấp nguồn cho transistor mới, và base của nó được cấp qua jumper xanh lá mới, dây mà bạn có thể lần theo ngược về một capacitor 1µF. Tín hiệu trên dây này tăng dần lên khoảng 0.7V rồi giảm đột ngột xuống minus-8V do dòng điện dịch. Vậy, transistor mới đang được điều khiển bởi dao động điện áp kỳ lạ này, nhưng emitter của nó nối với một capacitor 10nF đang trải qua một chu trình tương tự, chỉ nhanh hơn 1,000 lần. Xem trên scope của tôi, theo những gì tôi thấy, transistor nối nửa trên của mạch với nửa dưới có vẻ không phải chịu hình phạt tàn nhẫn và bất thường nào.
 
 Mục đích của nó là *điều chế* (modulate) tần số 1.7kHz của mạch âm thanh. Điều này có nghĩa là nó chồng một tần số chậm lên tần số cao.
 
@@ -288,11 +288,11 @@ Trong mạch đến giờ, tôi đã dùng phương án common-collector. Nguồ
 
 *Hình 11-17. Hình nhìn chỉ có linh kiện (components-only) này sẽ giúp bạn chọn và đặt các linh kiện trước khi đi dây nối chúng.*
 
-Hãy thử sửa mạch để trông như Hình 11-18. Giờ current chạy qua resistor 100-ohm, rồi qua speaker, để tới collector của transistor, còn emitter được nối trực tiếp với negative ground. Base và collector dùng chung emitter, nên giờ chúng có emitter là điểm chung, và đây trở thành mạch *common-emitter*.
+Hãy thử sửa mạch để trông như Hình 11-18. Giờ dòng điện chạy qua resistor 100-ohm, rồi qua speaker, để tới collector của transistor, còn emitter được nối trực tiếp với negative ground. Base và collector dùng chung emitter, nên giờ chúng có emitter là điểm chung, và đây trở thành mạch *common-emitter*.
 
 Điều bạn sẽ để ý khi thử là âm thanh to gấp đôi. Chà, chuyện gì đã xảy ra?
 
-Hình 11-19 đơn giản hoá mạch. Transistor và tải mắc nối tiếp, trong cả hai trường hợp, nhưng trong cấu hình common-emitter, voltage điều khiển đi thẳng qua transistor xuống negative ground, còn trong cấu hình common-collector, voltage điều khiển bị tải ngăn cách với ground. Điều này tạo ra khác biệt đáng kể.
+Hình 11-19 đơn giản hoá mạch. Transistor và tải mắc nối tiếp, trong cả hai trường hợp, nhưng trong cấu hình common-emitter, điện áp điều khiển đi thẳng qua transistor xuống negative ground, còn trong cấu hình common-collector, điện áp điều khiển bị tải ngăn cách với ground. Điều này tạo ra khác biệt đáng kể.
 
 ![](images/fig214.png)
 
@@ -308,19 +308,19 @@ Trong Hình 11-20 bạn có thể thấy các giá trị tôi thực sự đo đ
 
 *Hình 11-20. Số đo hiệu điện thế trên speaker và resistor trong mạch multivibrator.*
 
-Đo các voltage này rất khó, vì chúng dao động hơn 1,000 lần mỗi giây. Tuy nhiên, dễ dàng bố trí một mạch có voltage không đổi, như trong Hình 11-21.
+Đo các điện áp này rất khó, vì chúng dao động hơn 1,000 lần mỗi giây. Tuy nhiên, dễ dàng bố trí một mạch có điện áp không đổi, như trong Hình 11-21.
 
-Trong mạch này một voltage 9VDC ổn định được đặt vào transistor, giờ chỉ dùng một resistor 100-ohm làm tải, vì cho DC chạy qua speaker không phải là ý hay.
+Trong mạch này một điện áp 9VDC ổn định được đặt vào transistor, giờ chỉ dùng một resistor 100-ohm làm tải, vì cho DC chạy qua speaker không phải là ý hay.
 
 ![](images/fig217.png)
 
-*Hình 11-21. Một mạch thử đo voltage DC ở hai cấu hình.*
+*Hình 11-21. Một mạch thử đo điện áp DC ở hai cấu hình.*
 
 Dù các điện trở như nhau trong mỗi trường hợp, hiệu điện thế trên tải là 5.9V trong mạch common-collector nhưng 7.8V trong mạch common-emitter, mạch này cũng dùng công suất nhiều hơn khoảng 50%.
 
-Current đi qua cùng các linh kiện trong mỗi trường hợp. Chúng chỉ được sắp theo thứ tự khác. Tại sao điều đó lại tạo ra khác biệt lớn như vậy?
+Dòng điện đi qua cùng các linh kiện trong mỗi trường hợp. Chúng chỉ được sắp theo thứ tự khác. Tại sao điều đó lại tạo ra khác biệt lớn như vậy?
 
-Tôi có thể bàn rất nhiều về điều này, nhưng cốt lõi của vấn đề là hành vi của chất bán dẫn thay đổi nhiều tuỳ vào voltage đặt vào chúng. Điện trở hiệu dụng của một transistor bipolar NPN thay đổi rất mạnh tuỳ vào hiệu điện thế giữa base và emitter.
+Tôi có thể bàn rất nhiều về điều này, nhưng cốt lõi của vấn đề là hành vi của chất bán dẫn thay đổi nhiều tuỳ vào điện áp đặt vào chúng. Điện trở hiệu dụng của một transistor bipolar NPN thay đổi rất mạnh tuỳ vào hiệu điện thế giữa base và emitter.
 
 Có thể tôi đang đi vào những lĩnh vực chuyên sâu hơn mức bạn muốn lúc này, nhưng thông điệp rút ra (take-home) là quan trọng.
 

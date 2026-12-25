@@ -116,7 +116,7 @@ types of switch
 
 để hiểu ý tôi.)
 
-Ký hiệu switch phổ quát phổ biến hơn ký hiệu slide-switch. Tôi đã dùng nó trong Hình 6-40, để thể hiện cùng mạch như trong Hình 6-38. Mạch vẫn hoạt động như cũ, vì các kết nối vẫn như cũ. Hai dây chạy ngang mắc song song, nhưng current từ meter đi qua các switch theo kiểu nối tiếp.
+Ký hiệu switch phổ quát phổ biến hơn ký hiệu slide-switch. Tôi đã dùng nó trong Hình 6-40, để thể hiện cùng mạch như trong Hình 6-38. Mạch vẫn hoạt động như cũ, vì các kết nối vẫn như cũ. Hai dây chạy ngang mắc song song, nhưng dòng điện từ meter đi qua các switch theo kiểu nối tiếp.
 
 Nếu nhà bạn có cầu thang, rất có thể bạn sẽ thấy ít nhất một bóng đèn được đấu theo cách này. Bạn dùng một switch ở chân cầu thang để bật đèn nếu nó đang tắt, hoặc tắt nếu nó đang bật—và bạn có thể dùng switch ở đầu cầu thang theo cùng cách. Hình 6-41 cho thấy ý tôi. Một thợ điện sẽ nói rằng bạn có *chuyển mạch three-way*, vì mỗi switch có ba chân. Thực tế, bạn đã thấy rằng thực ra có bốn tổ hợp vị trí switch, nhưng khi tôi thử bàn vấn đề này với một thợ điện, anh ta không mấy quan tâm.
 
@@ -188,9 +188,9 @@ Còn nhiều loại switch nữa mà tôi chưa nhắc đến—như rotary swit
 
 ## Đánh lửa
 
-Khi bạn tạo một kết nối điện, nó có xu hướng tạo ra tia lửa vì current nhảy qua giữa các tiếp điểm ngay trước khi chúng đóng. Khi bạn ngắt một kết nối, một tia lửa khác có xu hướng xảy ra, và điều này không tốt cho switch. Đánh lửa ăn mòn tiếp điểm cho đến khi chúng không còn tạo được kết nối đáng tin cậy nữa.
+Khi bạn tạo một kết nối điện, nó có xu hướng tạo ra tia lửa vì dòng điện nhảy qua giữa các tiếp điểm ngay trước khi chúng đóng. Khi bạn ngắt một kết nối, một tia lửa khác có xu hướng xảy ra, và điều này không tốt cho switch. Đánh lửa ăn mòn tiếp điểm cho đến khi chúng không còn tạo được kết nối đáng tin cậy nữa.
 
-Vấn đề này ít nghiêm trọng hơn khi bạn chỉ lấy một lượng current nhỏ ở voltage thấp, như trong các mạch của cuốn sách này. Tuy nhiên, nếu bạn bật tắt một motor, bạn phải cẩn thận dùng switch đủ lớn, vì motor hút một dòng khởi động ban đầu ít nhất gấp đôi lượng nó dùng khi đã ổn định và chạy liên tục. Do đó, nếu bạn có motor 2A, có lẽ bạn nên dùng switch định mức 4A để bật tắt nó.
+Vấn đề này ít nghiêm trọng hơn khi bạn chỉ lấy một lượng dòng điện nhỏ ở điện áp thấp, như trong các mạch của cuốn sách này. Tuy nhiên, nếu bạn bật tắt một motor, bạn phải cẩn thận dùng switch đủ lớn, vì motor hút một dòng khởi động ban đầu ít nhất gấp đôi lượng nó dùng khi đã ổn định và chạy liên tục. Do đó, nếu bạn có motor 2A, có lẽ bạn nên dùng switch định mức 4A để bật tắt nó.
 
 Ngay cả trong hệ thống điện nhà ở, định mức cũng có thể quan trọng. Tôi có hệ thống đèn trần rất mạnh trong xưởng, tiêu thụ khoảng 8A, và các đèn hút một dòng khởi động ban đầu còn cao hơn. Người thợ điện đi dây chỗ đó không nhận ra rằng tôi sẽ dùng đèn mạnh như vậy, nên anh ta chỉ lắp cho tôi một công tắc đèn thông dụng bình thường. Khi thấy vậy, tôi tự nghĩ: “Không biết nó sẽ dùng được bao lâu.” Khoảng ba năm sau, các tiếp điểm cuối cùng bị cháy do đánh lửa, nên tôi thay bằng một switch định mức 15A.
 
@@ -212,11 +212,11 @@ Các connector âm thanh trên đàn guitar và amplifier vẫn dùng đúng h�
 
 Tôi đã cho bạn xem nhiều ký hiệu được dùng để biểu diễn switch single-throw. Giờ tôi sẽ cho xem vài phương án thay thế cho các ký hiệu bạn đã gặp, như pin. Bạn cần thấy các phương án này phòng khi gặp một trong số chúng trong một schematic nào đó.
 
-Hình 6-50 cho thấy nhiều cách biểu thị nguồn điện trong mạch. Dọc theo hàng trên cùng là ba phương án biểu diễn pin. Theo truyền thống, một cặp vạch đơn biểu diễn một viên pin 1.5-volt, còn hai cặp biểu thị hai viên pin cộng lại thành 3V, v.v. Nhưng khi các mạch dùng voltage cao hơn, người vẽ schematic thường vẽ một đường nét đứt giữa các viên pin thay vì vẽ hàng chục viên liền nhau. Có lẽ hầu hết mọi người không còn buồn vẽ nhiều viên pin nữa, nhưng nếu bạn tình cờ thấy chúng, các ký hiệu có nghĩa như vậy.
+Hình 6-50 cho thấy nhiều cách biểu thị nguồn điện trong mạch. Dọc theo hàng trên cùng là ba phương án biểu diễn pin. Theo truyền thống, một cặp vạch đơn biểu diễn một viên pin 1.5-volt, còn hai cặp biểu thị hai viên pin cộng lại thành 3V, v.v. Nhưng khi các mạch dùng điện áp cao hơn, người vẽ schematic thường vẽ một đường nét đứt giữa các viên pin thay vì vẽ hàng chục viên liền nhau. Có lẽ hầu hết mọi người không còn buồn vẽ nhiều viên pin nữa, nhưng nếu bạn tình cờ thấy chúng, các ký hiệu có nghĩa như vậy.
 
-Làm sao bạn biết tổng voltage của pin khi thấy một đường nét đứt? Bạn không biết được, nhưng người vẽ schematic có lẽ cũng đã ghi voltage bằng số.
+Làm sao bạn biết tổng điện áp của pin khi thấy một đường nét đứt? Bạn không biết được, nhưng người vẽ schematic có lẽ cũng đã ghi điện áp bằng số.
 
-Ký hiệu pin không còn được dùng thường xuyên nữa. Thay vào đó, bạn có thể thấy một từ viết tắt như `Vcc`, `V+`, `+V`, hoặc `V` kèm theo một con số. Ký hiệu này cho biết nơi đặt nguồn dương trong mạch. Ban đầu thuật ngữ `Vc` chỉ voltage tại collector của transistor, còn `Vcc` nghĩa là voltage cấp cho mọi collector—nhưng giờ `Vcc` được dùng ngay cả khi mạch không có transistor nào. Nhiều người nói “vee cee cee” mà không biết nó bắt nguồn từ đâu.
+Ký hiệu pin không còn được dùng thường xuyên nữa. Thay vào đó, bạn có thể thấy một từ viết tắt như `Vcc`, `V+`, `+V`, hoặc `V` kèm theo một con số. Ký hiệu này cho biết nơi đặt nguồn dương trong mạch. Ban đầu thuật ngữ `Vc` chỉ điện áp tại collector của transistor, còn `Vcc` nghĩa là điện áp cấp cho mọi collector—nhưng giờ `Vcc` được dùng ngay cả khi mạch không có transistor nào. Nhiều người nói “vee cee cee” mà không biết nó bắt nguồn từ đâu.
 
 ![](images/fig123.png)
 
@@ -272,7 +272,7 @@ Hình 6-54 cho thấy một schematic điển hình loại này. Nó có vài k�
 
 Mỗi linh kiện được đánh dấu bằng một mã như D1 hoặc R1 để bạn có thể dễ dàng nhắc đến chúng nếu viết gì đó giải thích mạch. Các LED được vẽ với mũi tên light-emitting chỉ xuống thay vì chỉ lên, điều mà tôi thấy kỳ cục, nhưng đó chỉ là cách phần mềm vẽ mạch (circuit-drawing) tình cờ đặt chúng. Tóm lại, mọi thông tin đều có đủ, dù mạch trông không đẹp lắm.
 
-Người ta thường đặt nguồn dương ở trên cùng của schematic và negative ground ở dưới cùng, vì bạn có thể hình dung dòng điện quy ước chảy xuống qua các linh kiện như nước. Nhược điểm của cách bố trí này là nếu bạn muốn lắp mạch trên breadboard, current sẽ di chuyển theo chiều ngang giữa các bus dọc. Sách điện tử thường giả định rằng bạn sẽ thực hiện một mẹo tưởng tượng nào đó để chuyển bố trí schematic sang bố trí breadboard, nhưng việc này không dễ lắm, và có thể dẫn đến sai sót. Vì vậy, hầu hết các schematic trong cuốn sách này được sắp xếp để trông giống breadboard nhất có thể.
+Người ta thường đặt nguồn dương ở trên cùng của schematic và negative ground ở dưới cùng, vì bạn có thể hình dung dòng điện quy ước chảy xuống qua các linh kiện như nước. Nhược điểm của cách bố trí này là nếu bạn muốn lắp mạch trên breadboard, dòng điện sẽ di chuyển theo chiều ngang giữa các bus dọc. Sách điện tử thường giả định rằng bạn sẽ thực hiện một mẹo tưởng tượng nào đó để chuyển bố trí schematic sang bố trí breadboard, nhưng việc này không dễ lắm, và có thể dẫn đến sai sót. Vì vậy, hầu hết các schematic trong cuốn sách này được sắp xếp để trông giống breadboard nhất có thể.
 
 ## Chỗ dây bắt chéo
 

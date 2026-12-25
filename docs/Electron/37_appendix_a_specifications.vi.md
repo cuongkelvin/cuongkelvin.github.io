@@ -20,7 +20,7 @@ Breadboard sẽ là thiết yếu từ Phần Hai của cuốn sách trở đi, 
 
 **Multimeter**
 
-Nên dùng loại chỉnh thang đo tay (Manual-ranging), có thể đo voltage, current, điện trở và tần số, có kiểm tra thông mạch, kiểm tra transistor và kiểm tra diode. Khả năng đo điện dung là một điểm cộng. Để xem thảo luận đầy đủ về meter, xem từ trang 2 trở đi.
+Nên dùng loại chỉnh thang đo tay (Manual-ranging), có thể đo điện áp, dòng điện, điện trở và tần số, có kiểm tra thông mạch, kiểm tra transistor và kiểm tra diode. Khả năng đo điện dung là một điểm cộng. Để xem thảo luận đầy đủ về meter, xem từ trang 2 trở đi.
 
 **Kính bảo hộ**
 
@@ -44,13 +44,13 @@ Ví dụ: Eagle Plastic Devices `121-0426/O-GR`, hoặc Keystone Electronics `23
 
 **Fuse**
 
-Loại ống thuỷ tinh, cỡ 2AG (đường kính xấp xỉ 5mm), loại đứt nhanh (fast-blowing), giá trị 1A và 3A, định mức voltage bất kỳ. Bạn có thể thay bằng fuse ô tô từ cửa hàng phụ tùng ô tô.
+Loại ống thuỷ tinh, cỡ 2AG (đường kính xấp xỉ 5mm), loại đứt nhanh (fast-blowing), giá trị 1A và 3A, định mức điện áp bất kỳ. Bạn có thể thay bằng fuse ô tô từ cửa hàng phụ tùng ô tô.
 
 Ví dụ fuse thuỷ tinh: Littelfuse `0225001.MXP` hoặc `0225003.MXP`. Số lượng: Ít nhất 1 cho mỗi giá trị.
 
 **Light-Emitting Diode: Đỏ thông dụng**
 
-Nhà sản xuất bất kỳ. Cho phần một và hai của cuốn sách, nên dùng đường kính 5mm, vì dễ cầm nắm hơn (cũng được bán dưới cỡ `T1-3/4`). Cho phần ba, bốn và năm, nên dùng loại 3mm để vừa bố trí mạch. Ưu tiên màu đỏ vì bước sóng này cần forward voltage và current thấp hơn một số màu khác, đó là một thuộc tính hữu ích trong các mạch mà LED được điều khiển trực tiếp từ chip logic.
+Nhà sản xuất bất kỳ. Cho phần một và hai của cuốn sách, nên dùng đường kính 5mm, vì dễ cầm nắm hơn (cũng được bán dưới cỡ `T1-3/4`). Cho phần ba, bốn và năm, nên dùng loại 3mm để vừa bố trí mạch. Ưu tiên màu đỏ vì bước sóng này cần điện áp thuận và dòng điện thấp hơn một số màu khác, đó là một thuộc tính hữu ích trong các mạch mà LED được điều khiển trực tiếp từ chip logic.
 
 Hãy tìm LED có lượng ánh sáng phát ra cao, đo bằng *millicandela*, viết tắt *mcd*. Giá trị `400` mcd là tốt. LED *Diffuse* (tán xạ) có thể dễ nhìn hơn loại bọc nhựa *water-clear* (trong suốt). Ví dụ: Kingbright `WP710A10SRD/D` hoặc `/E` hoặc `/F` (3mm), Kingbright `WP7113SRD/D` hoặc `/E` hoặc `/F` (5mm), hoặc Lite-On `LTL-4263` (5mm).
 
@@ -116,13 +116,13 @@ Ví dụ: Elegoo `MB-102` tại Amazon, hoặc `PRT-00112` tại Sparkfun, hoặ
 
 **Hookup wire**
 
-Đôi khi được gọi là *bulk wire*. Nhà sản xuất bất kỳ, 22 gauge (còn gọi là 22 AWG), đồng hoặc đồng mạ thiếc, lõi đặc, định mức voltage bất kỳ, tối thiểu mỗi màu đỏ, xanh dương, vàng và xanh lá 10 feet. Có thể thay bằng các màu khác nhưng sẽ không khớp với các sơ đồ trong sách.
+Đôi khi được gọi là *bulk wire*. Nhà sản xuất bất kỳ, 22 gauge (còn gọi là 22 AWG), đồng hoặc đồng mạ thiếc, lõi đặc, định mức điện áp bất kỳ, tối thiểu mỗi màu đỏ, xanh dương, vàng và xanh lá 10 feet. Có thể thay bằng các màu khác nhưng sẽ không khớp với các sơ đồ trong sách.
 
 Ví dụ: Adafruit Hook-up Wire Set, mã hàng `1311`.
 
 **Dây nhiều sợi (Stranded Wire) (tuỳ chọn)**
 
-Nhà sản xuất bất kỳ, 22 gauge (còn gọi là 22 AWG), đồng hoặc đồng mạ thiếc, định mức voltage bất kỳ, tối thiểu 25 feet, màu bất kỳ.
+Nhà sản xuất bất kỳ, 22 gauge (còn gọi là 22 AWG), đồng hoặc đồng mạ thiếc, định mức điện áp bất kỳ, tối thiểu 25 feet, màu bất kỳ.
 
 **Jumper (tuỳ chọn)**
 
@@ -134,15 +134,15 @@ Bạn có thể mua jumper làm sẵn (pre-made) thay vì tự làm từ hookup 
 
 **Slide switch**
 
-Cho Thí nghiệm 6, dùng với jumper kẹp cá sấu: Single pole, double throw (SPDT), ON-ON, định mức voltage bất kỳ, định mức current bất kỳ, loại tiếp điểm bất kỳ, loại cực bất kỳ, **khoảng cách cực lý tưởng 5mm hoặc 0 .2” .**
+Cho Thí nghiệm 6, dùng với jumper kẹp cá sấu: Single pole, double throw (SPDT), ON-ON, định mức điện áp bất kỳ, định mức dòng điện bất kỳ, loại tiếp điểm bất kỳ, loại cực bất kỳ, **khoảng cách cực lý tưởng 5mm hoặc 0 .2” .**
 
 Ví dụ: E-Switch `EG1201` hoặc `EG1201A`. Số lượng: 2.
 
-Cho mọi thí nghiệm khác: Single pole, double throw (SPDT), ON-ON, định mức voltage bất kỳ, định mức current bất kỳ, loại tiếp điểm bất kỳ, cực solder-pin hoặc through-hole với **khoảng cách 0 .1” hoặc 2 .5mm để vừa bread-**
+Cho mọi thí nghiệm khác: Single pole, double throw (SPDT), ON-ON, định mức điện áp bất kỳ, định mức dòng điện bất kỳ, loại tiếp điểm bất kỳ, cực solder-pin hoặc through-hole với **khoảng cách 0 .1” hoặc 2 .5mm để vừa bread-**
 
 **board. Số lượng: 3. Tactile switch**
 
-Pushbutton tròn thu nhỏ có hai chân hàn cách nhau 0.2”. Voltage bất kỳ, current bất kỳ.
+Pushbutton tròn thu nhỏ có hai chân hàn cách nhau 0.2”. Điện áp bất kỳ, dòng điện bất kỳ.
 
 Ví dụ: Alps `SKRGAED-010`, hoặc TE Connectivity `FSM2JART`, hoặc Panasonic `EVQ-PV205K`, hoặc Eagle/ Mountain Switch `TS7311T1601-EV`.
 
@@ -186,7 +186,7 @@ Ví dụ: On Semiconductor `2N3904BU`. Số lượng: 10.
 
 **Capacitor**
 
-Nên dùng ceramic capacitor cho các giá trị đến và bao gồm 1µF, electrolytic trên 1µF. Bạn có thể thay electrolytic bằng ceramic capacitor, nhưng tránh dùng electrolytic capacitor thay cho ceramic, trừ khi bạn chắc chắn chiều current sẽ không đảo ngược. Loại ceramic capacitor cụ thể không quan trọng, nhưng hãy tìm loại có working voltage 25VDC. Với electrolytic, hãy tìm working voltage 12VDC (định mức cao hơn cũng được, nhưng linh kiện sẽ to hơn và có thể đắt hơn). Xem hình A-1, A-2, A-4, A-5 và A6 về giá trị và số lượng.
+Nên dùng ceramic capacitor cho các giá trị đến và bao gồm 1µF, electrolytic trên 1µF. Bạn có thể thay electrolytic bằng ceramic capacitor, nhưng tránh dùng electrolytic capacitor thay cho ceramic, trừ khi bạn chắc chắn chiều dòng điện sẽ không đảo ngược. Loại ceramic capacitor cụ thể không quan trọng, nhưng hãy tìm loại có điện áp làm việc 25VDC. Với electrolytic, hãy tìm điện áp làm việc 12VDC (định mức cao hơn cũng được, nhưng linh kiện sẽ to hơn và có thể đắt hơn). Xem hình A-1, A-2, A-4, A-5 và A6 về giá trị và số lượng.
 
 **Loa**
 
@@ -300,7 +300,7 @@ Ví dụ: Mill-Max `800-10-064-10001000` và `801-93-050-10-001000` từ các nh
 
 **Chip mạch tích hợp (Integrated Circuit)**
 
-Xem các trang đầu của Phần Bốn để đọc phần thảo luận về chip. Dù mọi chip bạn cần được liệt kê trong Hình A-5, nên mua thêm một chip dự phòng cho mỗi loại, vì chúng có thể bị hỏng do voltage sai, ngược cực tính, output quá tải, hoặc tĩnh điện.
+Xem các trang đầu của Phần Bốn để đọc phần thảo luận về chip. Dù mọi chip bạn cần được liệt kê trong Hình A-5, nên mua thêm một chip dự phòng cho mỗi loại, vì chúng có thể bị hỏng do điện áp sai, ngược cực tính, output quá tải, hoặc tĩnh điện.
 
 Nhà sản xuất nào cũng được. *Package* của chip chỉ kích thước vật lý của nó, và cũng có thể được gọi là *form factor*. Thuộc tính này nên được kiểm tra kỹ khi đặt hàng, để tránh mua nhầm chip surface-mount. Mọi chip logic phải ở package *through-hole DIP* (nghĩa là dual-inline package với hai hàng chân có khoảng cách 0.1”). Nó cũng có thể được gọi là *PDIP* (nghĩa là plastic dual-inline package). Các ký hiệu DIP và PDIP có thể được thêm số chân phía sau, như DIP-14 hay PDIP-16.
 
@@ -320,7 +320,7 @@ Nếu còn nghi ngờ, hãy xem datasheet. Phiên bản CMOS luôn ghi “CMOS�
 
 **Màn hình Seven-Segment**
 
-Màn hình dùng trong Thí nghiệm 18 phải là thiết bị LED, cao 0.56”, ưu tiên màu đỏ dòng thấp (low-current), common cathode, có thể hoạt động ở forward voltage 2.2V và forward current 5mA.
+Màn hình dùng trong Thí nghiệm 18 phải là thiết bị LED, cao 0.56”, ưu tiên màu đỏ dòng thấp (low-current), common cathode, có thể hoạt động ở điện áp thuận 2.2V và dòng điện thuận 5mA.
 
 Ví dụ gồm Broadcom/Avago `HDSP-` `513E`, hoặc Lite-On `LTS-547AHR`, hoặc Inolux `INND-TS56RCB`, hoặc Kingbright `SC56-` `21EWA`. Xem Hình 18-1 về kích thước và khoảng cách chân.
 

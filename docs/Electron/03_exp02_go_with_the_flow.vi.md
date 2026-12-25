@@ -144,7 +144,7 @@ Khi làm việc với một nguồn điện như pin, hãy nhớ:
 
 Khi thông tin từ nhà sản xuất hoặc từ sách cho bạn biết một linh kiện như LED có cực tính, hãy chắc chắn nối nó đúng chiều.
 
-Nếu bạn nối voltage dương vào lead ngắn của LED thay vì lead dài, bạn đang đặt *cực tính ngược* (reverse polarity), và LED sẽ không hoạt động. Bạn cũng có thể làm giảm tuổi thọ của nó.
+Nếu bạn nối điện áp dương vào lead ngắn của LED thay vì lead dài, bạn đang đặt *cực tính ngược* (reverse polarity), và LED sẽ không hoạt động. Bạn cũng có thể làm giảm tuổi thọ của nó.
 
 Nếu bạn cắt ngắn lead của LED để lắp vừa vào mạch đang làm, rồi không còn nhớ lead nào là lead dài thì sao? Không vấn đề gì! LED loại bạn đang dùng có một chỗ phẳng trên đế tròn, đánh dấu lead *ngắn hơn* (lead more-negative).
 
@@ -180,9 +180,9 @@ Một số LED hỏng một cách ngoạn mục hơn những chiếc khác. Tôi
 
 Dù sao—giờ bạn thấy việc phá huỷ linh kiện điện tử dễ dàng thế nào. Hãy vứt LED đã bị quá tải đi, vì nó sẽ không bao giờ hoạt động đúng nữa. Nó đã hy sinh để mang lại cho bạn một trải nghiệm học tập. May mắn là dù LED là một thành tựu đáng kinh ngạc của điện tử, chúng không đắt.
 
-Câu hỏi là, chính xác thì tại sao LED bị cháy? Bạn có thể đoán là có quá nhiều dòng điện chạy qua nó—nhưng một lần nữa, tôi không thích đoán. Tôi nghĩ bạn cần một cách đo current, và meter của bạn sẽ làm được. Nhưng trước hết, tôi sẽ cho bạn một định nghĩa.
+Câu hỏi là, chính xác thì tại sao LED bị cháy? Bạn có thể đoán là có quá nhiều dòng điện chạy qua nó—nhưng một lần nữa, tôi không thích đoán. Tôi nghĩ bạn cần một cách đo dòng điện, và meter của bạn sẽ làm được. Nhưng trước hết, tôi sẽ cho bạn một định nghĩa.
 
-## Định nghĩa current
+## Định nghĩa dòng điện
 
 Dòng điện (electric current) là lượng điện chạy qua mỗi giây, thường được đo bằng *ampere*, viết tắt là *amp*. Dòng chảy này gồm các *electron*, mỗi electron là một hạt rất nhỏ mang điện tích. Nếu giác quan con người của bạn đủ nhanh để đếm các electron khi chúng lao vút qua dây dẫn, bạn có thể đo được 1 amp là 6.25 quintillion electron mỗi giây, theo cách tính quintillion của Mỹ.
 
@@ -199,13 +199,13 @@ Trong Hình 2-9, bạn sẽ thấy một bảng cho các giá trị trung gian.
 
 ![](images/fig035.png)
 
-*Hình 2-9. Bảng quy đổi các đơn vị current.*
+*Hình 2-9. Bảng quy đổi các đơn vị dòng điện.*
 
-## Đo current
+## Đo dòng điện
 
-Mọi meter tôi từng thấy đều có một ổ để đo current có nhãn **10A** hoặc **20A**, cho bạn biết số amp lớn nhất mà nó chịu được. Lúc này bạn sẽ không đo current lớn như vậy.
+Mọi meter tôi từng thấy đều có một ổ để đo dòng điện có nhãn **10A** hoặc **20A**, cho bạn biết số amp lớn nhất mà nó chịu được. Lúc này bạn sẽ không đo dòng điện lớn như vậy.
 
-Meter của bạn cũng sẽ có một ổ nhãn **mA**, nghĩa là milliamp, để đo current nhỏ hơn. Mức tối đa cho ổ này thường được in bên cạnh nó. Thường là 200mA, nhưng đôi khi 400mA. Hãy nhìn kỹ meter của bạn và ghi nhớ nó chịu được bao nhiêu mA.
+Meter của bạn cũng sẽ có một ổ nhãn **mA**, nghĩa là milliamp, để đo dòng điện nhỏ hơn. Mức tối đa cho ổ này thường được in bên cạnh nó. Thường là 200mA, nhưng đôi khi 400mA. Hãy nhìn kỹ meter của bạn và ghi nhớ nó chịu được bao nhiêu mA.
 
 Ổ **mA** thường tách riêng khỏi tất cả các ổ khác—nhưng không phải luôn luôn! Một số meter gộp việc đo volt, ohm và mA vào cùng một ổ. Một ví dụ được cho trong Hình 2-10. Meter này khác thường ở chỗ đặt ổ **COM** ở giữa, nhưng nó vẫn hoạt động theo cùng cách, và ổ right-hand được ghi nhãn rõ ràng cho volt, ohm, microamp và milliamp.
 
@@ -215,25 +215,25 @@ Meter của bạn cũng sẽ có một ổ nhãn **mA**, nghĩa là milliamp, đ
 
 Đây là một tính năng hay, vì bạn có thể để lead đỏ cắm ở cùng một ổ gần như mọi lúc. Nhưng meter của bạn có thể có một ổ riêng cho mA, như nhiều meter khác. Các meter tôi cho xem trong Hình 1-19 và 1-20, ở thí nghiệm trước, có cách bố trí này.
 
-Để đo current, nó phải chạy qua meter của bạn. Việc này cần chút thận trọng, vì current quá lớn có thể làm đứt fuse bên trong meter, khi đó bạn phải mở meter để tháo fuse, rồi bạn phải tìm mua trên mạng một fuse thay thế đúng chính xác loại, và trong lúc chờ nó gửi qua bưu điện, bạn không thể đo current bằng meter. Ở meter rẻ tiền, fuse có thể không lắp trên đế, khiến nó khó tháo, và—vâng, bạn hiểu rồi đấy, thật phiền phức! Vì vậy, đừng đẩy quá nhiều current qua meter. Nếu bạn chỉ cần thực hiện vài biện pháp phòng ngừa đơn giản, điều đó sẽ không xảy ra. Bản thân tôi đã khoảng năm năm rồi chưa làm đứt fuse trong meter, và hồi đó tôi đã mua vài fuse dự phòng, phòng khi tôi lại bất cẩn.
+Để đo dòng điện, nó phải chạy qua meter của bạn. Việc này cần chút thận trọng, vì dòng điện quá lớn có thể làm đứt fuse bên trong meter, khi đó bạn phải mở meter để tháo fuse, rồi bạn phải tìm mua trên mạng một fuse thay thế đúng chính xác loại, và trong lúc chờ nó gửi qua bưu điện, bạn không thể đo dòng điện bằng meter. Ở meter rẻ tiền, fuse có thể không lắp trên đế, khiến nó khó tháo, và—vâng, bạn hiểu rồi đấy, thật phiền phức! Vì vậy, đừng đẩy quá nhiều dòng điện qua meter. Nếu bạn chỉ cần thực hiện vài biện pháp phòng ngừa đơn giản, điều đó sẽ không xảy ra. Bản thân tôi đã khoảng năm năm rồi chưa làm đứt fuse trong meter, và hồi đó tôi đã mua vài fuse dự phòng, phòng khi tôi lại bất cẩn.
 
 Với mạch bạn dùng trong thí nghiệm này, bạn có thể dùng ổ **mA** trên bất kỳ meter nào một cách an toàn, vì tôi tình cờ biết rằng bạn sẽ không đo quá 25mA. Xoay núm sang giá trị cao kế tiếp (next-highest) trong dải, thường là 200mA.
 
-Nếu không có tôi cho biết bạn sẽ đo bao nhiêu current thì sao? Bạn có thể tính toán, cách mà tôi sẽ giải thích trong Chương 4, hoặc bạn có thể bắt đầu bằng ổ có nhãn **10A** (hoặc **20A**) rồi hạ dần xuống.
+Nếu không có tôi cho biết bạn sẽ đo bao nhiêu dòng điện thì sao? Bạn có thể tính toán, cách mà tôi sẽ giải thích trong Chương 4, hoặc bạn có thể bắt đầu bằng ổ có nhãn **10A** (hoặc **20A**) rồi hạ dần xuống.
 
 ![](images/fig037.png)
 
-*Hình 2-11. Đo current bằng meter.*
+*Hình 2-11. Đo dòng điện bằng meter.*
 
-## Current trong mạch LED
+## Dòng điện trong mạch LED
 
 Tôi muốn bạn lắp lại mạch với một LED mới. Lần này nhớ dùng resistor 1.5K—không phải resistor 150ohm, và chắc chắn không phải resistor 15-ohm. Bạn không muốn ngược đãi nhiều LED hơn mức cần thiết.
 
 Đưa meter vào mạch, như trong Hình 2-11, và chắc chắn rằng lead đỏ cắm ở ổ **mA**, không phải ổ volts-ohms (giả sử meter của bạn có ổ riêng cho mA).
 
-- Hãy nhớ, khi bạn đo current, meter được đưa vào trong mạch, và current chạy qua nó.
+- Hãy nhớ, khi bạn đo dòng điện, meter được đưa vào trong mạch, và dòng điện chạy qua nó.
 
-Từ cực dương của pin, current đi qua meter, qua LED, qua resistor, và trở về cực âm của pin.
+Từ cực dương của pin, dòng điện đi qua meter, qua LED, qua resistor, và trở về cực âm của pin.
 
 Có thể bạn lo rằng lead đen của meter nối với lead dài của LED. Nhưng điều này hoàn toàn ổn. Lập luận như sau:
 
@@ -247,15 +247,15 @@ Bạn thấy giá trị nào trên meter? Dù là gì, hãy ghi lại. Tôi đo 
 
 - Khi bạn bỏ 1, 2, 3 hoặc 4, bạn không phải thay đổi giá trị của chữ số đứng trước. Việc này được gọi là *làm tròn xuống* (rounding down).
 
-Giờ hãy tháo meter khỏi phía trái của mạch, và đưa nó vào phía phải. Hai vị trí đặt meter được gợi ý trong Hình 2-12. Hãy chắc rằng lead đen của meter nối với cực âm của pin. Khi tôi làm vậy, số đọc trên meter y hệt như trước. Bạn có thấy như vậy trong mạch của mình không? Tôi hy vọng là có, vì trong một mạch đơn giản như thế này, current không còn chỗ nào khác để chạy. Do đó, nó phải như nhau trên suốt đường đi.
+Giờ hãy tháo meter khỏi phía trái của mạch, và đưa nó vào phía phải. Hai vị trí đặt meter được gợi ý trong Hình 2-12. Hãy chắc rằng lead đen của meter nối với cực âm của pin. Khi tôi làm vậy, số đọc trên meter y hệt như trước. Bạn có thấy như vậy trong mạch của mình không? Tôi hy vọng là có, vì trong một mạch đơn giản như thế này, dòng điện không còn chỗ nào khác để chạy. Do đó, nó phải như nhau trên suốt đường đi.
 
-- Current như nhau tại mọi điểm trong một mạch đơn giản.
+- Dòng điện như nhau tại mọi điểm trong một mạch đơn giản.
 
-5.1mA có phải là current chấp nhận được cho LED không? Ừm—có vẻ ổn. LED không bị cháy. Nhưng liệu vẫn ổn không nếu bạn cho 5.1mA chạy qua nó một hai ngày? Ờ—tôi đoán là có.
+5.1mA có phải là dòng điện chấp nhận được cho LED không? Ừm—có vẻ ổn. LED không bị cháy. Nhưng liệu vẫn ổn không nếu bạn cho 5.1mA chạy qua nó một hai ngày? Ờ—tôi đoán là có.
 
 ![](images/fig038.png)
 
-*Hình 2-12. Hai cách đo current qua một mạch.*
+*Hình 2-12. Hai cách đo dòng điện qua một mạch.*
 
 Hoặc, bạn có nghĩ có lẽ mình có thể lấy thêm chút ánh sáng từ LED mà không làm hỏng nó, nếu giảm điện trở đi một tí xíu? Có một cách dễ để khỏi phải phỏng đoán. Bạn hỏi nhà sản xuất.
 
@@ -273,7 +273,7 @@ Một lát sau, mọi thông tin tôi có thể muốn đều hiện trên màn 
 
 Khi nhìn vào datasheet và thấy cụm “Absolute Maximum Ratings”, hãy coi nó như tấm biển báo chiều cao tĩnh không dưới một cây cầu thấp. Những con số đó là nghiêm túc! Chúng có ý như vậy thật! Nếu bạn vượt quá các giới hạn này, linh kiện sẽ bị hỏng. Luôn giữ ở mức *thấp hơn nhiều* so với mức tối đa.
 
-Với LED này, bạn có thể thấy 50 mA là mức tối đa tuyệt đối, nên giá trị 5.1mA của tôi chỉ là một phần nhỏ của nó. Nhân tiện, *forward current* nghĩa là current đang chạy theo đúng chiều qua linh kiện. Còn *peak* forward current thì chỉ xảy ra trong một phần nhỏ của giây, nếu nguồn điện của bạn dao động vì lý do nào đó. Bình thường điều đó không nên xảy ra.
+Với LED này, bạn có thể thấy 50 mA là mức tối đa tuyệt đối, nên giá trị 5.1mA của tôi chỉ là một phần nhỏ của nó. Nhân tiện, *dòng điện thuận* (forward current) nghĩa là dòng điện đang chạy theo đúng chiều qua linh kiện. Còn dòng điện thuận *peak* (đỉnh) thì chỉ xảy ra trong một phần nhỏ của giây, nếu nguồn điện của bạn dao động vì lý do nào đó. Bình thường điều đó không nên xảy ra.
 
 ![](images/fig039.png)
 
@@ -281,7 +281,7 @@ Với LED này, bạn có thể thấy 50 mA là mức tối đa tuyệt đối,
 
 Giờ hãy xem phần “Typical Characteristics” trong datasheet. Từ “Typical” đôi khi được viết tắt là “Typ.” Đây là những giá trị thực tế mà bạn nên dùng thường ngày. Hãy để ý trong cột “Condition” có ghi “IF = 20mA.” Tôi sẽ giải thích thuật ngữ kỳ lạ “IF” đó sau, khi tôi bàn kỹ hơn về datasheet, nhưng ngay lúc này, 20mA là điều bạn cần biết. Đó là mức bạn thực sự nên dùng như mức “điển hình”.
 
-Vậy là đặt resistor 1.5K vào mạch là một lựa chọn rất an toàn. Bạn có thể thử thay bằng các resistor trị số thấp hơn (lower-value) và đo current cho đến khi nó gần 20mA hơn, nhưng tôi sẽ cho bạn câu trả lời nhanh: 470 ohm sẽ là lựa chọn thận trọng với pin 9V, cho một LED đỏ thông dụng. Bạn có thể tự kiểm tra điều này.
+Vậy là đặt resistor 1.5K vào mạch là một lựa chọn rất an toàn. Bạn có thể thử thay bằng các resistor trị số thấp hơn (lower-value) và đo dòng điện cho đến khi nó gần 20mA hơn, nhưng tôi sẽ cho bạn câu trả lời nhanh: 470 ohm sẽ là lựa chọn thận trọng với pin 9V, cho một LED đỏ thông dụng. Bạn có thể tự kiểm tra điều này.
 
 Dĩ nhiên, nếu vì lý do nào đó bạn muốn LED mờ hơn—có lẽ để kéo dài tuổi thọ pin—không có gì ngăn bạn dùng resistor trị số cao hơn (higher-value).
 
@@ -305,7 +305,7 @@ Dòng điện bạn lấy từ pin được gọi là *dòng điện một chi�
 
 Dòng điện bạn lấy từ ổ cắm điện trong nhà là *dòng điện xoay chiều* (alternating current), viết tắt là *AC*. Phía *live* (dây nóng) của ổ cắm tường đổi từ dương sang âm, so với phía *neutral* (trung tính), với tốc độ 60 lần mỗi giây (ở nhiều nước khác, kể cả châu Âu, là 50 lần mỗi giây). Từ “live” được phát âm như trong “live music,” không như trong “the place where I live.” Phía live của ổ cắm đôi khi được gọi là phía “hot”.
 
-AC hữu ích vì công ty điện lực dùng biến áp (transformer) để hạ voltage cao trên đường dây điện xuống mức an toàn cho nhà bạn, và vì những lý do tôi sẽ nói sau, transformer chỉ hoạt động với dòng điện xoay chiều. AC cũng hữu ích trong motor và đồ gia dụng.
+AC hữu ích vì công ty điện lực dùng biến áp (transformer) để hạ điện áp cao trên đường dây điện xuống mức an toàn cho nhà bạn, và vì những lý do tôi sẽ nói sau, transformer chỉ hoạt động với dòng điện xoay chiều. AC cũng hữu ích trong motor và đồ gia dụng.
 
 Các bộ phận của một ổ cắm điện được cho trong Hình 2-15. Kiểu ổ cắm này có ở Bắc Mỹ, Nam Mỹ, Nhật Bản và một số nước khác. Ổ cắm châu Âu trông khác, nhưng nguyên lý vẫn như vậy.
 
@@ -313,7 +313,7 @@ Các bộ phận của một ổ cắm điện được cho trong Hình 2-15. Ki
 
 *Hình 2-15. Các lỗ cắm trong một ổ cắm điện.*
 
-Nếu một thiết bị gặp sự cố, như một sợi dây bên trong bị lỏng, nó sẽ bảo vệ bạn bằng cách dẫn voltage xuống qua *lỗ ground* (ground socket). Ở Anh và một số nước khác, lỗ này có thể được gọi là *earth socket*.
+Nếu một thiết bị gặp sự cố, như một sợi dây bên trong bị lỏng, nó sẽ bảo vệ bạn bằng cách dẫn điện áp xuống qua *lỗ ground* (ground socket). Ở Anh và một số nước khác, lỗ này có thể được gọi là *earth socket*.
 
 Trong phần lớn cuốn sách này tôi sẽ không làm việc với AC, vì hai lý do: Hầu hết các mạch điện tử đơn giản được cấp nguồn bằng DC, và cách DC hoạt động dễ hiểu hơn nhiều.
 

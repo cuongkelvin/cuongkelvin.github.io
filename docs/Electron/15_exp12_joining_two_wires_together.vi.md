@@ -228,7 +228,7 @@ Nếu bạn dùng heat gun có đầu là ống kim loại, nó vẫn đủ nón
 
 ## Đi dây cho nguồn điện
 
-Giả sử bạn đã có AC adapter, bạn sẽ đưa current của nó vào breadboard thế nào? Bạn có thể làm theo cách dễ, không cần hàn, hoặc cách tốt hơn, sẽ dùng kỹ năng hàn mà tôi đã mô tả ở trên.
+Giả sử bạn đã có AC adapter, bạn sẽ đưa dòng điện của nó vào breadboard thế nào? Bạn có thể làm theo cách dễ, không cần hàn, hoặc cách tốt hơn, sẽ dùng kỹ năng hàn mà tôi đã mô tả ở trên.
 
 Tôi sẽ mô tả cả hai cách, nhưng trong mỗi trường hợp, bước đầu tiên là cắt phích cắm ở đầu dây của adapter, như trong Hình 12-42. Khỏi phải nói, *đừng* làm việc này khi AC adapter đang được cắm vào ổ tường.
 
@@ -244,7 +244,7 @@ Giờ, dây dẫn nào trong hai dây từ adapter sẽ là dương, và dây n�
 
 Tách hai dây dẫn bằng cách cắt giữa chúng bằng dao rọc giấy, như trong Hình 12-44. Kéo chúng ra xa nhau, và tuốt nửa inch lớp cách điện ở mỗi dây, như trong Hình 12-45.
 
-Hãy cẩn thận giữ các dây tách rời nhau. Bạn *không* muốn chúng chạm nhau trong bước tiếp theo, vì bạn phải cắm điện adapter, và dù các dây chỉ mang voltage thấp, nếu chúng chạm nhau sẽ có một tia lửa lớn khiến mọi người không vui. Một biện pháp phòng ngừa tốt là giữ các dây bằng kẹp cá sấu như trong Hình 12-46.
+Hãy cẩn thận giữ các dây tách rời nhau. Bạn *không* muốn chúng chạm nhau trong bước tiếp theo, vì bạn phải cắm điện adapter, và dù các dây chỉ mang điện áp thấp, nếu chúng chạm nhau sẽ có một tia lửa lớn khiến mọi người không vui. Một biện pháp phòng ngừa tốt là giữ các dây bằng kẹp cá sấu như trong Hình 12-46.
 
 ![](images/fig261.png)
 
@@ -258,7 +258,7 @@ Hãy cẩn thận giữ các dây tách rời nhau. Bạn *không* muốn chúng
 
 *Hình 12-46. Trước khi cắm AC adapter, hãy tách các dây và giữ chúng cách xa nhau.*
 
-Giờ hãy cắm adapter, đặt meter đo volt, và đo voltage từ AC adapter. Bạn chỉ muốn biết dây nào là dương, và dây nào là âm. Nếu có dấu trừ trên màn hình meter, hãy đổi chỗ hai probe và thử lại.
+Giờ hãy cắm adapter, đặt meter đo volt, và đo điện áp từ AC adapter. Bạn chỉ muốn biết dây nào là dương, và dây nào là âm. Nếu có dấu trừ trên màn hình meter, hãy đổi chỗ hai probe và thử lại.
 
 ![](images/fig264.png)
 

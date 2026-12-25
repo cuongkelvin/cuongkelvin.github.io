@@ -136,13 +136,13 @@ Một chỗ lý tưởng hơn hoá ra là một chiếc bàn làm việc văn ph
 
 Câu hỏi thực sự là bạn quyết định giữ những dụng cụ và vật tư nào trên mặt bàn làm việc. May mắn là bạn không cần diện tích lớn khi lắp các dự án điện tử, nên bạn có thể bày các món hay dùng (frequently-used) quanh nó.
 
-Một *bộ nguồn* (power supply) cho các dự án sẽ cấp current đã làm mượt ở một dải voltage đã ổn áp và hiệu chuẩn, giữ gần như không đổi, bất kể bạn lấy bao nhiêu current. AC adapter cắm tường (wall-plug) nhỏ của bạn không làm được điều này. Mặt khác, như bạn đã thấy, một AC adapter 9V rẻ tiền là đủ cho các thí nghiệm cơ bản—và khi làm việc với chip logic, dù sao bạn cũng cần gắn một regulator 5-volt trên breadboard. Cân nhắc các yếu tố này, tôi coi một bộ nguồn tốt là đáng có nhưng tuỳ chọn. Một ví dụ tương đối rẻ (low-priced) được cho trong Hình 24-9.
+Một *bộ nguồn* (power supply) cho các dự án sẽ cấp dòng điện đã làm mượt ở một dải điện áp đã ổn áp và hiệu chuẩn, giữ gần như không đổi, bất kể bạn lấy bao nhiêu dòng điện. AC adapter cắm tường (wall-plug) nhỏ của bạn không làm được điều này. Mặt khác, như bạn đã thấy, một AC adapter 9V rẻ tiền là đủ cho các thí nghiệm cơ bản—và khi làm việc với chip logic, dù sao bạn cũng cần gắn một regulator 5-volt trên breadboard. Cân nhắc các yếu tố này, tôi coi một bộ nguồn tốt là đáng có nhưng tuỳ chọn. Một ví dụ tương đối rẻ (low-priced) được cho trong Hình 24-9.
 
 ![](images/fig444.png)
 
 *Hình 24-10. Picoscope 2204A cắm vào cổng USB trên máy tính.*
 
-Một món tuỳ chọn khác là *oscilloscope*. Nó sẽ cho bạn thấy, theo thời gian thực, các dao động điện bên trong dây dẫn và linh kiện, và sẽ giải đáp những bí ẩn mà nếu không có nó có thể vẫn còn khó hiểu. Lấy một ví dụ, tôi đã học được về displacement current nhiều hơn hẳn nhờ tự nghiên cứu nó bằng oscilloscope so với mọi thứ tôi từng học qua sách.
+Một món tuỳ chọn khác là *oscilloscope*. Nó sẽ cho bạn thấy, theo thời gian thực, các dao động điện bên trong dây dẫn và linh kiện, và sẽ giải đáp những bí ẩn mà nếu không có nó có thể vẫn còn khó hiểu. Lấy một ví dụ, tôi đã học được về dòng điện dịch nhiều hơn hẳn nhờ tự nghiên cứu nó bằng oscilloscope so với mọi thứ tôi từng học qua sách.
 
 Scope bây giờ rẻ hơn nhiều so với khi tôi bắt đầu quan tâm đến điện tử nhiều năm trước. Thực ra chiếc Picoscope 2204A tôi đang có chỉ có giá bằng một phần mười (one-tenth) chiếc oscilloscope cũ, to với ống cathode-ray mà tôi mua hồi năm 1999. Picoscope cũng có hiệu năng tốt hơn, độ phân giải cao hơn, và phần điện tử của nó được chứa trong một hộp nhỏ khoảng 3” x 5”, như trong Hình 24-10. Nó cắm vào cổng USB của bất kỳ máy tính nào, và máy tính khi đó làm việc hiển thị đường vẽ trên màn hình. Một chiếc laptop cũ (second-hand) rẻ tiền và một Picoscope sẽ cho bạn hiệu năng mà trước đây tốn hàng nghìn đô la, và hình ảnh dễ dàng được chụp và lưu vào ổ cứng.
 
@@ -280,7 +280,7 @@ Bạn có cần sách khác, ngoài cuốn này không? Chà, tôi chắc chắn
 
 *Practical Electronics for Inventors* của Paul Scherz là cuốn sách tôi luôn giới thiệu nếu bạn muốn một tập tham khảo tổng quát vững chắc. Bất chấp tựa đề, bạn sẽ thấy nó hữu ích ngay cả khi bạn chưa bao giờ phát minh ra thứ gì.
 
-*CMOS Sourcebook* của Newton C. Braga hoàn toàn dành cho dòng chip CMOS 4000, không phải dòng 74HCxx mà tôi chủ yếu dùng trong cuốn sách này. Dòng 4000 cũ hơn và dễ bị tổn thương bởi tĩnh điện hơn một chút, nhưng các chip vẫn có sẵn rộng rãi, và chịu được dải voltage rộng, thường từ 5V đến 15V. Điều này có nghĩa là bạn có thể bố trí một mạch 9V điều khiển 555 timer, và dùng output từ timer đi thẳng vào chip CMOS—hoặc ngược lại (vice-versa).
+*CMOS Sourcebook* của Newton C. Braga hoàn toàn dành cho dòng chip CMOS 4000, không phải dòng 74HCxx mà tôi chủ yếu dùng trong cuốn sách này. Dòng 4000 cũ hơn và dễ bị tổn thương bởi tĩnh điện hơn một chút, nhưng các chip vẫn có sẵn rộng rãi, và chịu được dải điện áp rộng, thường từ 5V đến 15V. Điều này có nghĩa là bạn có thể bố trí một mạch 9V điều khiển 555 timer, và dùng output từ timer đi thẳng vào chip CMOS—hoặc ngược lại (vice-versa).
 
 *The Encyclopedia of Electronic Circuits* của Rudolf F. Graf là một tuyển tập schematic hoàn toàn linh tinh, nhóm theo chức năng, với phần giải thích tối thiểu. Đây là một cuốn sách hữu ích để có bên mình nếu bạn có một ý tưởng và muốn xem người khác đã tiếp cận vấn đề thế nào. Nhiều tập bổ sung trong bộ này đã được xuất bản, nhưng hãy bắt đầu với tập này, và có thể bạn sẽ thấy nó có mọi thứ bạn cần.
 

@@ -32,9 +32,9 @@ Lưu ý quan trọng: Đừng thử việc này với pin lớn hơn. Chắc ch�
 
 *Hình 4-2. Đây là lý do nghịch dại với pin lithium là một ý tồi.*
 
-Nghịch với ắc quy lead-acid cũng là một ý tồi. Hãy nhớ rằng ắc quy ô tô có thể cấp đủ current để hàn dính hai miếng kim loại vào nhau. Bất kỳ ai từng làm rơi cờ lê ngang qua hai cực ắc quy ô tô đều biết điều này—giả sử họ sống sót sau trải nghiệm đó. Đây là lý do ắc quy ô tô được bán kèm một nắp nhựa đậy cực dương. Xem Hình 4-3.
+Nghịch với ắc quy lead-acid cũng là một ý tồi. Hãy nhớ rằng ắc quy ô tô có thể cấp đủ dòng điện để hàn dính hai miếng kim loại vào nhau. Bất kỳ ai từng làm rơi cờ lê ngang qua hai cực ắc quy ô tô đều biết điều này—giả sử họ sống sót sau trải nghiệm đó. Đây là lý do ắc quy ô tô được bán kèm một nắp nhựa đậy cực dương. Xem Hình 4-3.
 
-Pin alkaline 9V trong thí nghiệm này không thể cấp nhiều current, nên nghịch với nó sẽ an toàn.
+Pin alkaline 9V trong thí nghiệm này không thể cấp nhiều dòng điện, nên nghịch với nó sẽ an toàn.
 
 Giờ bạn đã xác lập được rằng các electron đi qua một điện trở quả thật tạo ra nhiệt, tôi muốn tính xem bao nhiêu. Việc này đòi hỏi làm việc với watt.
 
@@ -102,7 +102,7 @@ Việc James Watt phát triển động lực hơi nước đã tạo điều ki
 
 Giờ bạn đã biết “what’s watt,” bạn có thể tính truyền nhiệt rất dễ. Có lẽ bạn nghĩ rằng khi chạm pin vào lưỡi, lưỡi bạn không nóng lên—nhưng thực ra là có, chỉ một tí xíu thôi.
 
-“Tí xíu” là bao nhiêu? Vì `watts` = `volts` * `amps`, ta phải bắt đầu bằng việc tính xem bao nhiêu amp đã chạy qua lưỡi bạn. Tôi sẽ dùng Định luật Ohm cho việc đó. Bạn có thể xem lại sổ tay để biết mình thực sự đã đo được bao nhiêu, nhưng hãy giả sử lưỡi bạn có điện trở 50,000 ohm khi bạn đặt 9 volt lên nó. Bạn không biết current, nhưng muốn biết nó, nên bạn dùng dạng này của Định luật Ohm:
+“Tí xíu” là bao nhiêu? Vì `watts` = `volts` * `amps`, ta phải bắt đầu bằng việc tính xem bao nhiêu amp đã chạy qua lưỡi bạn. Tôi sẽ dùng Định luật Ohm cho việc đó. Bạn có thể xem lại sổ tay để biết mình thực sự đã đo được bao nhiêu, nhưng hãy giả sử lưỡi bạn có điện trở 50,000 ohm khi bạn đặt 9 volt lên nó. Bạn không biết dòng điện, nhưng muốn biết nó, nên bạn dùng dạng này của Định luật Ohm:
 
 ```
 I = V / R
@@ -114,7 +114,7 @@ Và do đó:
 I = 9 / 50,000 = 0.00018 amps
 ```
 
-Giờ bạn có thể tìm watt bằng cách nhân hiệu điện thế với current:
+Giờ bạn có thể tìm watt bằng cách nhân hiệu điện thế với dòng điện:
 
 ```
 W = V * I
@@ -130,7 +130,7 @@ Các resistor bạn đang dùng được định mức chịu tối đa một ph
 
 Tôi tự hỏi—thí nghiệm vừa rồi với resistor 15-ohm có đẩy nó đi quá xa một chút không?
 
-Một lần nữa, hãy bắt đầu bằng việc dùng Định luật Ohm để tính current. Bạn đặt một resistor 15-ohm lên hai cực pin 9V, vậy:
+Một lần nữa, hãy bắt đầu bằng việc dùng Định luật Ohm để tính dòng điện. Bạn đặt một resistor 15-ohm lên hai cực pin 9V, vậy:
 
 ```
 I = V / R
@@ -138,7 +138,7 @@ I = V / R
 
 Do đó, `I = 9` / `15 = 0.6 amps`.
 
-Giờ bạn đã biết current, bạn có thể tính watt:
+Giờ bạn đã biết dòng điện, bạn có thể tính watt:
 
 ```
 W = V * I = 9 * 0.6 = 5.4 watts.
@@ -150,11 +150,11 @@ Trời đất! Một phần tư (One-quarter) watt là 0.25 watt, vậy bạn đ
 
 Các công thức tôi đưa ra đơn giản tuyệt vời, nhưng chúng có giới hạn. Giả sử bạn đặt một đoạn dây thẳng ngang qua hai cực pin 9V, và dây có điện trở rất nhỏ, có lẽ 0.01 ohm. Về lý thuyết, Định luật Ohm nói rằng pin sẽ đẩy 900 amp qua nó, và khi nhân với 9 volt, công suất sẽ là 8,100 watt. Gần đủ để cấp điện cho cả một ngôi nhà. Bạn có thể ngắt nhà mình khỏi lưới điện và chỉ cần đấu một viên pin 9V vào tủ cầu dao không?
 
-Ờ, chắc là không. Có một giới hạn cho lượng current mà pin có thể cấp, vì các phản ứng hoá học bên trong nó, vốn tạo ra điện, không thể xảy ra đủ nhanh. Định luật Ohm chỉ đúng khi nguồn current của bạn ổn định.
+Ờ, chắc là không. Có một giới hạn cho lượng dòng điện mà pin có thể cấp, vì các phản ứng hoá học bên trong nó, vốn tạo ra điện, không thể xảy ra đủ nhanh. Định luật Ohm chỉ đúng khi nguồn dòng điện của bạn ổn định.
 
 Vậy bạn có thể lấy được bao nhiêu công suất từ một viên pin 9V? Bạn có thể đơn giản đặt meter đo amp và nối nó vào pin, nhưng làm vậy có thể không tốt cho meter. Tôi có một kế hoạch khác: Bạn có thể dùng fuse.
 
-Tôi đã đưa ảnh một fuse ở Hình 1-12. Hãy xem lại nếu cần nhớ lại. Đây là *fuse ống* (cartridge fuse), gồm một ống thuỷ tinh nhỏ có nắp kim loại ở mỗi đầu và một sợi dây mảnh chạy dọc ở giữa. Sợi dây được làm từ một hợp kim đặc biệt rất dễ nóng chảy khi có quá nhiều current chạy qua. Mục đích của fuse là bảo vệ các linh kiện khác trong mạch bằng cách tự cháy trước khi chúng kịp cháy. Việc này được gọi là *đứt fuse* (blowing a fuse).
+Tôi đã đưa ảnh một fuse ở Hình 1-12. Hãy xem lại nếu cần nhớ lại. Đây là *fuse ống* (cartridge fuse), gồm một ống thuỷ tinh nhỏ có nắp kim loại ở mỗi đầu và một sợi dây mảnh chạy dọc ở giữa. Sợi dây được làm từ một hợp kim đặc biệt rất dễ nóng chảy khi có quá nhiều dòng điện chạy qua. Mục đích của fuse là bảo vệ các linh kiện khác trong mạch bằng cách tự cháy trước khi chúng kịp cháy. Việc này được gọi là *đứt fuse* (blowing a fuse).
 
 Các fuse bạn sẽ dùng nên có đường kính 5mm, để bạn có thể kẹp chúng bằng test lead. Hoặc bạn có thể dùng fuse ô tô có những chân nhỏ chìa ra.
 
@@ -168,7 +168,7 @@ Bắt đầu với fuse 1-amp. Gắn nó vào pin như trong Hình 4-6. Ấn k�
 
 Phiên bản schematic của Hình 4-6 được cho trong Hình 4-7, hình cho thấy nhiều ký hiệu khác nhau được dùng để biểu diễn fuse. Tại sao lại có nhiều như vậy? Tôi thực sự không biết. Thậm chí còn nhiều ký hiệu hơn mà tôi không đưa ra ở đây. Tôi chỉ chọn những ký hiệu có vẻ phổ biến nhất.
 
-Tháo fuse ra khỏi mạch, và nhìn kỹ. (Đừng ghé sát nhìn một fuse vẫn còn current chạy qua. Đó là một thói quen xấu. Nếu fuse bị quá tải nặng, nó có thể nổ một cách dữ dội hơn.)
+Tháo fuse ra khỏi mạch, và nhìn kỹ. (Đừng ghé sát nhìn một fuse vẫn còn dòng điện chạy qua. Đó là một thói quen xấu. Nếu fuse bị quá tải nặng, nó có thể nổ một cách dữ dội hơn.)
 
 ![](images/fig065.png)
 
@@ -184,33 +184,33 @@ Tháo fuse ra khỏi mạch, và nhìn kỹ. (Đừng ghé sát nhìn một fuse
 
 Bạn có thấy chỗ đứt trên phần tử không? Nó sẽ trông như Hình 4-8. Nếu không thấy chỗ đứt, hãy lặp lại thí nghiệm trong ba giây.
 
-- Fuse không được định mức chính xác. Một số fuse 1-amp có thể cần current lớn hơn những chiếc khác mới chảy.
+- Fuse không được định mức chính xác. Một số fuse 1-amp có thể cần dòng điện lớn hơn những chiếc khác mới chảy.
 
 Vì bạn đã làm chảy fuse 1-amp, bạn có thể chắc chắn rằng hơn 1 amp đã chạy qua nó—giả sử nó được định mức chính xác. Nhưng hơn bao nhiêu?
 
-Hãy thử fuse 3-amp. Lặp lại thí nghiệm, và lần này để fuse nối trong bốn giây. Tháo fuse ra và kiểm tra. Tôi hy vọng và dự đoán là fuse này không chảy. Nó không chảy, đúng không? Vậy giờ bạn biết current lớn hơn 1 amp, và nhỏ hơn 3 amp—giả sử các fuse được định mức chính xác. Ngay cả khi chúng không được định mức chính xác, fuse 3-amp chắc chắn phải dễ chảy hơn một fuse 10-amp. Do đó, sẽ an toàn khi đo current bằng meter, miễn là bạn dùng ổ có nhãn **10A** hoặc **20A**—dù tôi vẫn sẽ giữ fuse 3-amp trong mạch, phòng khi cần.
+Hãy thử fuse 3-amp. Lặp lại thí nghiệm, và lần này để fuse nối trong bốn giây. Tháo fuse ra và kiểm tra. Tôi hy vọng và dự đoán là fuse này không chảy. Nó không chảy, đúng không? Vậy giờ bạn biết dòng điện lớn hơn 1 amp, và nhỏ hơn 3 amp—giả sử các fuse được định mức chính xác. Ngay cả khi chúng không được định mức chính xác, fuse 3-amp chắc chắn phải dễ chảy hơn một fuse 10-amp. Do đó, sẽ an toàn khi đo dòng điện bằng meter, miễn là bạn dùng ổ có nhãn **10A** hoặc **20A**—dù tôi vẫn sẽ giữ fuse 3-amp trong mạch, phòng khi cần.
 
 Bố trí như trong Hình 4-9, ở trang sau. Lần này bạn phải tuyệt đối chắc chắn rằng lead đỏ cắm vào ổ đánh dấu **10A** hoặc **20A**. Xoay núm để đo amp (có lẽ sẽ có một nấc riêng cho 10A hoặc 20A), chạm nhanh meter probe vào fuse, chỉ đủ lâu để đọc màn hình, và bạn thấy gì? Tôi được 1.6A khi thử.
 
-Nhân tiện, meter không được thiết kế để cho current lớn chạy qua lâu, kể cả khi dùng ổ **10A** hoặc **20A**. Thông thường chúng có thể chịu current tối đa trong khoảng 15 giây, sau đó cần một khoảng để nguội (cooling-off) kéo dài nửa giờ (half-hour).
+Nhân tiện, meter không được thiết kế để cho dòng điện lớn chạy qua lâu, kể cả khi dùng ổ **10A** hoặc **20A**. Thông thường chúng có thể chịu dòng điện tối đa trong khoảng 15 giây, sau đó cần một khoảng để nguội (cooling-off) kéo dài nửa giờ (half-hour).
 
-Sau thí nghiệm này, hãy chuyển meter lead đỏ về ổ volts-ohms. Giờ bạn có thể nối meter trực tiếp vào pin để đo voltage của nó, như bạn đã làm ở Hình 3-13.
+Sau thí nghiệm này, hãy chuyển meter lead đỏ về ổ volts-ohms. Giờ bạn có thể nối meter trực tiếp vào pin để đo điện áp của nó, như bạn đã làm ở Hình 3-13.
 
-Voltage pin của tôi là 8.73. Trong sổ tay, bạn hẳn đã tích luỹ được cả một chuỗi số đo, nên bạn có thể thấy ảnh hưởng của các thí nghiệm đến voltage pin. Pin không bền lâu khi bị tải vượt quá giới hạn mà chúng được thiết kế.
+Điện áp pin của tôi là 8.73. Trong sổ tay, bạn hẳn đã tích luỹ được cả một chuỗi số đo, nên bạn có thể thấy ảnh hưởng của các thí nghiệm đến điện áp pin. Pin không bền lâu khi bị tải vượt quá giới hạn mà chúng được thiết kế.
 
 ![](images/fig068.png)
 
-*Hình 4-9. Tìm xem bạn có thể lấy bao nhiêu current từ một viên pin 9V.*
+*Hình 4-9. Tìm xem bạn có thể lấy bao nhiêu dòng điện từ một viên pin 9V.*
 
-## Kết luận về current
+## Kết luận về dòng điện
 
 Bạn có thể kết luận gì từ thí nghiệm này?
 
 - Ngay cả một viên pin 9V nhỏ cũng có thể cấp hơn 1 amp. Về lý thuyết, như vậy đủ để thắp sáng 50 LED, nếu chúng được đấu song song.
 
-- Nhưng, cấp current này trong vài giây sẽ làm cạn pin.
+- Nhưng, cấp dòng điện này trong vài giây sẽ làm cạn pin.
 
-Theo Định luật Ohm, pin *lẽ ra phải* cấp bao nhiêu current qua fuse? Điều đó phụ thuộc vào điện trở trong mạch. Có thể bạn nghĩ điện trở của meter và fuse gần như bằng không, nhưng thực ra fuse có điện trở lớn hơn một đoạn dây thông thường. Bạn có thể tháo nó ra khỏi mạch và đo bằng meter. Fuse của tôi có điện trở khoảng 0.5 ohm.
+Theo Định luật Ohm, pin *lẽ ra phải* cấp bao nhiêu dòng điện qua fuse? Điều đó phụ thuộc vào điện trở trong mạch. Có thể bạn nghĩ điện trở của meter và fuse gần như bằng không, nhưng thực ra fuse có điện trở lớn hơn một đoạn dây thông thường. Bạn có thể tháo nó ra khỏi mạch và đo bằng meter. Fuse của tôi có điện trở khoảng 0.5 ohm.
 
 Giờ, còn bản thân meter thì sao? Bạn không thể bảo nó đo điện trở của chính nó, nhưng bạn có thể tra trong thông số kỹ thuật. Điện trở trong của meter của tôi khoảng 0.5 ohm khi dùng ổ **10A**.
 
@@ -228,6 +228,6 @@ Vẫn còn một yếu tố nữa. Ngay cả bản thân pin cũng có điện t
 
 Bạn có thể vứt fuse đã đứt đi.
 
-Pin có thể vẫn dùng được, tuỳ vào bạn đã để nó nối với fuse bao lâu. Tôi sẽ cất nó để dùng sau nếu voltage của nó từ 8.7V trở lên, nhưng hãy kiểm tra lại trước khi dùng trong các thí nghiệm sau.
+Pin có thể vẫn dùng được, tuỳ vào bạn đã để nó nối với fuse bao lâu. Tôi sẽ cất nó để dùng sau nếu điện áp của nó từ 8.7V trở lên, nhưng hãy kiểm tra lại trước khi dùng trong các thí nghiệm sau.
 
 Ở hầu hết các nơi, pin có thể được tái chế. Ở một số nơi, luật có thể bắt buộc bạn tái chế pin.

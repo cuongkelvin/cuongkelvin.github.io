@@ -195,7 +195,7 @@ Với mọi thí nghiệm khác trong sách, bạn sẽ cần slide switch có c
 
 Nếu bạn đặt mua một bộ kit linh kiện cho cuốn sách này, nó sẽ có hai slide switch cỡ lớn hơn (larger-size). Nếu bạn không đặt kit, và khó tìm slide switch cỡ lớn, loại nhỏ hơn vẫn dùng được với test lead kẹp cá sấu nếu bạn bẻ các chân ra ngoài một chút (xem Hình 6-30).
 
-Vì các thí nghiệm trong cuốn sách này chuyển mạch voltage và current thấp, bạn không cần mua switch loại nặng (heavy-duty) hay đắt tiền.
+Vì các thí nghiệm trong cuốn sách này chuyển mạch điện áp và dòng điện thấp, bạn không cần mua switch loại nặng (heavy-duty) hay đắt tiền.
 
 ![](images/fig093.png)
 

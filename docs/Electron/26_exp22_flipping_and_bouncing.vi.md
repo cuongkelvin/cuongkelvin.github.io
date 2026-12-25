@@ -46,7 +46,7 @@ Khi bạn cấp nguồn, một trong các LED ở dưới cùng sẽ sáng. Khi 
 
 Schematic ở dạng breadboard rất phức tạp khi bạn đang cố hiểu mạch này, nên tôi đã tạo một chuỗi bốn bước (four-step) đơn giản hoá trong hình 22-4 để cho thấy các NOR ảnh hưởng lẫn nhau thế nào. Để bạn ôn lại, tôi đã thêm một bảng chân trị trong Hình 22-5 cho thấy output logic từ một cổng NOR với mỗi tổ hợp input.
 
-Trong Hình 22-4, Bước 1, switch đang cấp current dương vào phía left-hand của mạch, lấn át nguồn âm từ pulldown resistor, nên ta có thể chắc chắn rằng cổng NOR bên trái có một input logic dương. Vì bất kỳ input logic-high nào cũng sẽ làm NOR cho output logic-low (như trong bảng chân trị ở Hình 22-5), output âm vắt chéo sang NOR right-hand, để giờ nó có hai input âm, khiến nó cho output dương. Output này vắt chéo ngược lại cổng NOR left-hand. Vậy, trong cấu hình này mọi thứ đều ổn định.
+Trong Hình 22-4, Bước 1, switch đang cấp dòng điện dương vào phía left-hand của mạch, lấn át nguồn âm từ pulldown resistor, nên ta có thể chắc chắn rằng cổng NOR bên trái có một input logic dương. Vì bất kỳ input logic-high nào cũng sẽ làm NOR cho output logic-low (như trong bảng chân trị ở Hình 22-5), output âm vắt chéo sang NOR right-hand, để giờ nó có hai input âm, khiến nó cho output dương. Output này vắt chéo ngược lại cổng NOR left-hand. Vậy, trong cấu hình này mọi thứ đều ổn định.
 
 ![](images/fig410.png)
 
@@ -54,7 +54,7 @@ Trong Hình 22-4, Bước 1, switch đang cấp current dương vào phía left-
 
 Giờ đến phần thông minh. Ở Bước 2, giả sử bạn gạt switch sao cho nó không chạm vào tiếp điểm nào. Hoặc giả sử các tiếp điểm switch đang nảy, và không tiếp xúc tốt. Hoặc giả sử bạn ngắt hẳn switch. Không có nguồn dương từ switch, input left-hand của cổng NOR trái chuyển từ dương sang âm, do pulldown resistor. Nhưng input right-hand của cổng này vẫn dương, và chỉ một input dương là đủ để NOR giữ output âm, nên không có gì thay đổi. Nói cách khác, mạch đã “flop” (nằm yên) ở trạng thái này, bất kể switch có bị ngắt hay không.
 
-(Current dương đến từ đâu, ở Bước 2? Từ nguồn bên ngoài cấp cho chip. Hãy nhớ, cổng logic luôn cần nguồn.)
+(Dòng điện dương đến từ đâu, ở Bước 2? Từ nguồn bên ngoài cấp cho chip. Hãy nhớ, cổng logic luôn cần nguồn.)
 
 ![](images/fig411.png)
 
@@ -100,6 +100,6 @@ Một phiên bản tinh vi hơn là *clocked flip-flop* (flip-flop có xung cloc
 
 Nếu bạn muốn chống nảy cho một nút hoặc switch single-throw thì sao? Chà, bạn gặp vấn đề rồi! Một giải pháp là mua một chip chuyên dụng (special-purpose) như 4490 “bounce eliminator” (bộ loại bỏ nảy), chứa mạch trễ số. Một part number cụ thể là MC14490 của On Semiconductor. Chip này chứa sáu mạch cho sáu input riêng biệt, mỗi mạch có một pull-up resistor bên trong. Tuy nhiên, nó tương đối đắt—hơn 10 lần giá của một 74HC02 chứa cổng NOR.
 
-Dĩ nhiên, bạn luôn có thể dùng một 555 timer đấu dây ở chế độ flip-flop. Cách này chống nảy cho mọi loại input (từ pushbutton hay switch) vì bạn có thể bố trí nó với một pullup resistor trên Chân 2, và một voltage âm do switch cấp. Con 555 phản hồi ngay spike voltage đầu tiên, và bỏ qua mọi lần nảy có thể theo sau.
+Dĩ nhiên, bạn luôn có thể dùng một 555 timer đấu dây ở chế độ flip-flop. Cách này chống nảy cho mọi loại input (từ pushbutton hay switch) vì bạn có thể bố trí nó với một pullup resistor trên Chân 2, và một điện áp âm do switch cấp. Con 555 phản hồi ngay xung nhọn điện áp đầu tiên, và bỏ qua mọi lần nảy có thể theo sau.
 
 Giờ bạn có thể thấy tại sao tôi thích phương án này. Nó quá dễ.

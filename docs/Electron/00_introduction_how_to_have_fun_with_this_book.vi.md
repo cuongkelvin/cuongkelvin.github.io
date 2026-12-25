@@ -50,7 +50,7 @@ Tôi nghĩ có ba lý do:
 
 Một khía cạnh quan trọng của Học bằng Khám phá là bạn nên chờ đợi việc mắc lỗi. Một mạch có thể không chạy, hoặc bạn có thể làm cháy vài linh kiện.
 
-Tôi coi đây là một khía cạnh tích cực, vì sai lầm là một cách học đáng giá. Tôi muốn bạn làm cháy và làm hỏng mọi thứ, để tự mình thấy hành vi và giới hạn của các bộ phận mà bạn đang làm việc cùng. Các mức voltage rất thấp dùng trong suốt cuốn sách này có thể làm hỏng những linh kiện nhạy cảm, nhưng chúng sẽ không làm hại bạn.
+Tôi coi đây là một khía cạnh tích cực, vì sai lầm là một cách học đáng giá. Tôi muốn bạn làm cháy và làm hỏng mọi thứ, để tự mình thấy hành vi và giới hạn của các bộ phận mà bạn đang làm việc cùng. Các mức điện áp rất thấp dùng trong suốt cuốn sách này có thể làm hỏng những linh kiện nhạy cảm, nhưng chúng sẽ không làm hại bạn.
 
 Đừng bao giờ sợ mắc lỗi. Transistor và LED rẻ và dễ thay.
 
@@ -78,7 +78,7 @@ Tất cả các thí nghiệm đều đã được thử trên bàn thí nghiệ
 
 - Có thể bạn đã làm quá tải một linh kiện như transistor hay chip, khiến nó không hoạt động nữa. Hãy cố giữ vài linh kiện dự phòng, phòng khi cần.
 
-- Có thể có tiếp xúc kém giữa một linh kiện và breadboard. Hãy thử lắc nhẹ các linh kiện lỏng, đo voltage, và nếu cần, dời các linh kiện then chốt sang một vị trí hơi khác trên board.
+- Có thể có tiếp xúc kém giữa một linh kiện và breadboard. Hãy thử lắc nhẹ các linh kiện lỏng, đo điện áp, và nếu cần, dời các linh kiện then chốt sang một vị trí hơi khác trên board.
 
 Tôi sẽ có lời khuyên chi tiết hơn về dò lỗi (fault-tracing) ở phần sau của sách. Tôi nhắc đến chủ đề này ở đây vì tôi cần cho bạn biết giải pháp cuối cùng nếu bạn không thể làm cho mạch chạy: Không giống hầu hết các tác giả, tôi duy trì một địa chỉ email mà bạn có thể dùng để liên hệ trực tiếp với tôi. Tất cả những gì tôi yêu cầu là bạn tuân theo vài hướng dẫn.
 

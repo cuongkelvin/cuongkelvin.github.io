@@ -6,7 +6,7 @@ Các mạch điện tử mô phỏng việc tung một hoặc hai con xúc xắc
 
 - Breadboard, hookup wire, kìm cắt dây, kìm tuốt dây, multimeter.
 
-- Nguồn 9V (ưu tiên AC adapter, vì mạch này lấy nhiều current hơn mức pin có thể cấp lâu dài).
+- Nguồn 9V (ưu tiên AC adapter, vì mạch này lấy nhiều dòng điện hơn mức pin có thể cấp lâu dài).
 
 - 555 timer (1).
 
@@ -42,9 +42,9 @@ Chip này có vài chức năng rất đơn giản, mà bạn có thể quan sá
 
 Capacitor và các resistor mà tôi chỉ định cho timer sẽ chạy ở khoảng 0.5Hz, để bạn có thể thấy mẫu output do timer tạo ra. Nếu quan sát kỹ, bạn sẽ thấy *điểm kết thúc* xung dương trên LED nối với timer là *điểm bắt đầu* mỗi xung trên LED ở góc bottom-right. Đó là vì chip counter là loại *falling-edge triggered* (kích theo sườn xuống), nghĩa là nó phản hồi khi một xung input logic-high giảm xuống trạng thái low.
 
-Hãy để ý rằng tôi đã thêm một capacitor 0.1µF giữa nguồn và negative ground, ở gần Chân 8 của timer. Việc này để chặn những spike voltage nhỏ mà timer có xu hướng tạo ra, vượt quá giới hạn 5V của chip 74xx và có thể rút ngắn tuổi thọ của chúng.
+Hãy để ý rằng tôi đã thêm một capacitor 0.1µF giữa nguồn và negative ground, ở gần Chân 8 của timer. Việc này để chặn những xung nhọn điện áp nhỏ mà timer có xu hướng tạo ra, vượt quá giới hạn 5V của chip 74xx và có thể rút ngắn tuổi thọ của chúng.
 
-Đặt capacitor ở output của 555 timer, nếu đó là nơi có các spike voltage, chẳng phải hợp lý hơn sao? Đúng, nhưng nếu bạn thử vậy, counter sẽ hoạt động thất thường, vì capacitor cũng sẽ làm mượt điểm kết thúc của mỗi xung. Hãy nhớ, counter này cần một sườn xuống để kích nó—nhưng khi bạn thêm capacitor vào output timer, sườn xuống biến thành một dốc thoai thoải mà counter có thể không nhận ra đúng. Đặt capacitor trên chân power-supply của timer, và nó làm mượt đợt tăng vọt current mà timer cố lấy để tạo spike ở output.
+Đặt capacitor ở output của 555 timer, nếu đó là nơi có các xung nhọn điện áp, chẳng phải hợp lý hơn sao? Đúng, nhưng nếu bạn thử vậy, counter sẽ hoạt động thất thường, vì capacitor cũng sẽ làm mượt điểm kết thúc của mỗi xung. Hãy nhớ, counter này cần một sườn xuống để kích nó—nhưng khi bạn thêm capacitor vào output timer, sườn xuống biến thành một dốc thoai thoải mà counter có thể không nhận ra đúng. Đặt capacitor trên chân power-supply của timer, và nó làm mượt đợt tăng vọt dòng điện mà timer cố lấy để tạo spike ở output.
 
 Nếu các kết nối của bạn đúng, bốn LED sẽ chạy qua các bước đánh số từ 0 đến 15 trong Hình 23-4 ở trang sau nữa, nơi vòng tròn đen cho biết LED không sáng, và vòng tròn đỏ cho biết nó sáng. Các số 1 và 0 được thêm vào vì trạng thái high thường được gán giá trị 1 còn trạng thái low có giá trị 0 khi chip số làm số học. Các số 1 và 0 này được gọi đúng tên là *binary digit* (chữ số nhị phân) (đó là nguồn gốc của chữ viết tắt *bit*).
 
@@ -88,7 +88,7 @@ LED ngoài cùng bên phải ở mỗi dòng biểu diễn *bit có trọng số
 
 ## Sườn lên, sườn xuống
 
-Tôi đã nhắc rằng counter là loại falling-edge triggered: Nó đếm sang số tiếp theo khi voltage trên Clock Pin của nó giảm từ logic-high xuống logic-low. (Trong Thí nghiệm 18, bạn đã dùng một counter loại rising-edge triggered. Loại bạn dùng tuỳ vào ứng dụng, và vào counter nào có sẵn.
+Tôi đã nhắc rằng counter là loại falling-edge triggered: Nó đếm sang số tiếp theo khi điện áp trên Clock Pin của nó giảm từ logic-high xuống logic-low. (Trong Thí nghiệm 18, bạn đã dùng một counter loại rising-edge triggered. Loại bạn dùng tuỳ vào ứng dụng, và vào counter nào có sẵn.
 
 Counter 74HC393 cũng có Reset Pin (giống chip 4026B từ Thí nghiệm 18).
 
@@ -224,9 +224,9 @@ Lưu ý rằng bạn không thể dùng đúng bố trí linh kiện như trong 
 
 Đây là mạch phức tạp nhất trong cuốn sách, một phần vì xếp 14 LED lên breadboard là một thử thách. Tôi đề nghị bạn dùng LED 3mm thay vì loại 5mm mà tôi đã minh họa trong hầu hết các dự án, nhưng ngay cả chúng cũng sẽ khá chật chội.
 
-Bạn sẽ phải cực kỳ cẩn thận để đặt LED đúng. Hãy nhớ, ba cặp LED trong mỗi con xúc xắc được mắc nối tiếp, nên current phải đi theo một đường zig-zag ngang qua breadboard. Có thể bạn sẽ thấy làm việc theo schematic dễ hơn khi lắp mạch này. Dù thế nào, tôi rất khuyên bạn scan hoặc chụp ảnh các sơ đồ của tôi và in chúng ở cỡ lớn hơn, nếu có thể.
+Bạn sẽ phải cực kỳ cẩn thận để đặt LED đúng. Hãy nhớ, ba cặp LED trong mỗi con xúc xắc được mắc nối tiếp, nên dòng điện phải đi theo một đường zig-zag ngang qua breadboard. Có thể bạn sẽ thấy làm việc theo schematic dễ hơn khi lắp mạch này. Dù thế nào, tôi rất khuyên bạn scan hoặc chụp ảnh các sơ đồ của tôi và in chúng ở cỡ lớn hơn, nếu có thể.
 
-Lý tưởng nhất là current từ mỗi chân logic cấp cho LED không nên vượt quá 5mA, và bạn nên dùng meter để kiểm tra điều này. Giá trị tối ưu của các resistor nối tiếp có thể thay đổi tuỳ vào LED bạn dùng. Tôi thấy rằng với mỗi cặp LED mắc nối tiếp, một resistor 470-ohm giảm current xuống hơn 2mA một chút. Bạn có thể thử resistor 330-ohm để gần hơn với giá trị lý tưởng 5mA của tôi. Với LED ở giữa, không mắc nối tiếp với LED nào khác, một resistor 1K giữ current quanh mức 3mA. Dù đây là những giá trị thấp, tôi thấy các LED sáng ở mức chấp nhận được.
+Lý tưởng nhất là dòng điện từ mỗi chân logic cấp cho LED không nên vượt quá 5mA, và bạn nên dùng meter để kiểm tra điều này. Giá trị tối ưu của các resistor nối tiếp có thể thay đổi tuỳ vào LED bạn dùng. Tôi thấy rằng với mỗi cặp LED mắc nối tiếp, một resistor 470-ohm giảm dòng điện xuống hơn 2mA một chút. Bạn có thể thử resistor 330-ohm để gần hơn với giá trị lý tưởng 5mA của tôi. Với LED ở giữa, không mắc nối tiếp với LED nào khác, một resistor 1K giữ dòng điện quanh mức 3mA. Dù đây là những giá trị thấp, tôi thấy các LED sáng ở mức chấp nhận được.
 
 ![](images/fig428.png)
 
@@ -288,13 +288,13 @@ Khỏi phải nói, tôi luôn sẵn lòng được chứng minh là sai, và n�
 
 Trong ấn bản đầu tiên của *Make: Electronics*, tôi đã đưa vào một tính năng bổ sung trong mạch Xúc xắc xinh. Khi bạn nhấc ngón tay khỏi nút “run”, các mẫu xúc xắc dần chậm lại trước khi dừng. Điều này làm tăng sự hồi hộp khi chờ xem số cuối cùng sẽ là gì.
 
-Tôi đã kích hoạt tính năng này bằng cách tách nguồn cho 555 timer. Timer “luôn bật” nhưng voltage tới mạng RC của nó bị ngắt khi người chơi ngừng ấn nút “run”. Lúc đó, một capacitor lớn từ từ xả vào mạng RC, và timer chậm lại khi voltage tới timing capacitor của nó giảm dần.
+Tôi đã kích hoạt tính năng này bằng cách tách nguồn cho 555 timer. Timer “luôn bật” nhưng điện áp tới mạng RC của nó bị ngắt khi người chơi ngừng ấn nút “run”. Lúc đó, một capacitor lớn từ từ xả vào mạng RC, và timer chậm lại khi điện áp tới timing capacitor của nó giảm dần.
 
 Một độc giả tên Jasmin Patry đã gửi email cho tôi một tin xấu. Anh ấy đã tìm ra cách chạy mạch lặp đi lặp lại trong khi tự động ghi lại kết quả, và hiệu năng không ngẫu nhiên. Giá trị `1` xuất hiện thường xuyên hơn nhiều so với các giá trị xúc xắc khác, và anh ấy nghi rằng điều này có liên quan đến tính năng làm chậm dần (slow-down).
 
 Hoá ra Jasmin là một nhà thiết kế trò chơi điện tử hiểu về tính ngẫu nhiên hơn tôi nhiều. Anh ấy có phong cách lịch sự, kiên nhẫn của một người thực sự biết mình đang nói gì, và có vẻ quan tâm đến việc giúp sửa vấn đề mà anh đã phát hiện.
 
-Sau khi anh ấy gửi cho tôi các đồ thị cho thấy tần suất tương đối của mỗi số trong mô phỏng, tôi phải đồng ý rằng vấn đề có tồn tại. Tôi đưa ra nhiều lời giải thích khả dĩ, tất cả đều hoá ra không đúng. Cuối cùng Jasmin đã chứng minh thành công rằng mức tiêu thụ điện thấp hơn của một LED đơn lẻ, so với mức tiêu thụ điện cao hơn của sáu LED, cho phép timer tiếp tục chạy lâu hơn một chút khi voltage ở mức biên. Điều này khiến nó dễ dừng khi đang hiển thị mẫu xúc xắc `1` hơn là mẫu xúc xắc `6`.
+Sau khi anh ấy gửi cho tôi các đồ thị cho thấy tần suất tương đối của mỗi số trong mô phỏng, tôi phải đồng ý rằng vấn đề có tồn tại. Tôi đưa ra nhiều lời giải thích khả dĩ, tất cả đều hoá ra không đúng. Cuối cùng Jasmin đã chứng minh thành công rằng mức tiêu thụ điện thấp hơn của một LED đơn lẻ, so với mức tiêu thụ điện cao hơn của sáu LED, cho phép timer tiếp tục chạy lâu hơn một chút khi điện áp ở mức biên. Điều này khiến nó dễ dừng khi đang hiển thị mẫu xúc xắc `1` hơn là mẫu xúc xắc `6`.
 
 Cuối cùng Jasmin gợi ý một mạch thay thế, trong đó thêm một 555 timer thứ hai và các output từ hai timer được gộp qua một cổng XOR. Anh ấy đã chứng minh thành công rằng cách này loại bỏ được sự thiên lệch về bất kỳ số nào. Tôi rất vui vì một độc giả của mình đã có thể cải tiến mạch tôi thiết kế, nhưng mạch của anh ấy không vừa trên một breadboard duy nhất, vốn là quy tắc của tôi cho mọi dự án trong sách. Thực ra, ngay cả hai breadboard có lẽ cũng không đủ. Vậy, trong Ấn bản thứ Hai, tôi chỉ đơn giản bỏ đi capacitor làm chậm gây ra rắc rối. Dù vậy, tôi chưa hoàn toàn từ bỏ nó.
 
@@ -308,13 +308,13 @@ Tôi đã phát triển thêm một mạch xúc xắc nữa, dùng một microco
 
 Nhu cầu đơn giản về tính ngẫu nhiên thực sự không đơn giản chút nào. Tôi trở nên quan tâm đến nó đến mức sau những email trao đổi với Jasmin Patry, tôi đã khám phá nó kỹ lưỡng trong cuốn sách *Make: More Electronics*, và cũng viết một bài báo về nó trên tạp chí *Make* (số 45) cùng với Aaron Logue, người điều hành trang web nhỏ của riêng mình mô tả các dự án anh ấy lắp. Anh ấy giới thiệu cho tôi khái niệm dùng một transistor phân cực ngược (reverse-biased) để tạo nhiễu ngẫu nhiên, rồi được xử lý bằng một thuật toán thông minh được cho là của nhà khoa học máy tính vĩ đại John von Neumann. Tôi nghĩ đây là thứ gần nhất với một bộ tạo số ngẫu nhiên (random-number) hoàn hảo mà bạn có thể có—nhưng số lượng chip không hề nhỏ.
 
-Cộng sự của tôi Fredrik Jansson gợi ý sửa mạch làm chậm đơn giản của tôi bằng cách dùng hai nguồn, một nguồn dành riêng cho các LED, để current tiêu hao do các mẫu chấm khác nhau gây ra sẽ không ảnh hưởng đến timer khi nó đang chậm lại do một capacitor đang xả. Tôi nghĩ cách đó sẽ hiệu quả, dù tôi chưa thử, vì tôi cảm thấy không thể mong độc giả mua thêm một bộ nguồn thứ hai chỉ cho tính năng này.
+Cộng sự của tôi Fredrik Jansson gợi ý sửa mạch làm chậm đơn giản của tôi bằng cách dùng hai nguồn, một nguồn dành riêng cho các LED, để dòng điện tiêu hao do các mẫu chấm khác nhau gây ra sẽ không ảnh hưởng đến timer khi nó đang chậm lại do một capacitor đang xả. Tôi nghĩ cách đó sẽ hiệu quả, dù tôi chưa thử, vì tôi cảm thấy không thể mong độc giả mua thêm một bộ nguồn thứ hai chỉ cho tính năng này.
 
 Một khả năng khác là dùng một Darlington array gồm các transistor để khuếch đại output từ các cổng logic, để mức tiêu hao do LED gây ra giảm xuống giá trị không đáng kể. Nhưng—liệu nó có thực sự không đáng kể?
 
 ![](images/fig432.png)
 
-*Hình 23-17. Để cân bằng mức tiêu thụ điện mọi lúc, một LED ẩn bổ sung có thể hút current vào mỗi logic output.*
+*Hình 23-17. Để cân bằng mức tiêu thụ điện mọi lúc, một LED ẩn bổ sung có thể hút dòng điện vào mỗi logic output.*
 
 Cho ấn bản này của sách, tôi đã bị cám dỗ thử một thứ hoàn toàn khác: Dùng một rotational encoder (bộ mã hoá quay) thay cho 555 timer làm bộ tạo xung. Encoder chứa các switch nhỏ mở và đóng khi trục quay. Tôi hình dung điều khiển nó bằng một motor nhỏ, để khi motor tắt, nó sẽ dần quay chậm lại (nhất là nếu được gắn bánh đà), khiến các switch tạo xung chậm dần trước khi dừng. Tuy nhiên, tôi không muốn đưa vào một dự án đòi hỏi độc giả mua một motor và một encoder chỉ cho một dự án, và tôi cũng băn khoăn về tuổi thọ của encoder nếu các switch bên trong nó bị buộc đóng mở ở 1kHz hoặc hơn. Có thể mua rotational encoder quang học, nhưng sẽ đắt hơn.
 
@@ -326,16 +326,16 @@ Thêm một độc giả nữa, Frederick Wilson (người cũng giúp tôi ki�
 
 *Hình 23-18. Màn hình xúc xắc điện tử này có kích thước khoảng 3” x 6” và được điều khiển bằng microcontroller.*
 
-Ngay trước khi ấn bản này của *Make: Electronics* sẵn sàng đi in, tôi nhận được một ý tưởng từ thêm một độc giả nữa, Jolie de Miranda, người đã nghĩ ra một cách tiếp cận rất mới lạ: Có thể thêm một LED bổ sung cho mỗi LED giữa trong mỗi phần hiển thị. LED bổ sung sẽ được giấu sau một mẩu băng dính, và chức năng duy nhất của nó là cân bằng mức tiêu thụ current với các mẫu chấm khác.
+Ngay trước khi ấn bản này của *Make: Electronics* sẵn sàng đi in, tôi nhận được một ý tưởng từ thêm một độc giả nữa, Jolie de Miranda, người đã nghĩ ra một cách tiếp cận rất mới lạ: Có thể thêm một LED bổ sung cho mỗi LED giữa trong mỗi phần hiển thị. LED bổ sung sẽ được giấu sau một mẩu băng dính, và chức năng duy nhất của nó là cân bằng mức tiêu thụ dòng điện với các mẫu chấm khác.
 
 Tiếc là cách này không giải quyết được mức tiêu hao điện lớn hơn khi nhiều LED cùng sáng. Nhưng khi tôi nhắc khái niệm này với Fredrik Jansson, anh ấy gợi ý cân bằng mức tiêu thụ điện bằng cách thêm một bản sao ẩn của *mọi* LED (với resistor nối tiếp).
 
-Một schematic đơn giản hoá của khái niệm này được gợi ý trong Hình 23-17. Mỗi LED ẩn bổ sung được nối giữa nguồn dương và một output logic-gate, để LED sẽ hút current vào chip mỗi khi output xuống low, trong khi LED hiển thị sẽ lấy current từ chip mỗi khi output lên high.
+Một schematic đơn giản hoá của khái niệm này được gợi ý trong Hình 23-17. Mỗi LED ẩn bổ sung được nối giữa nguồn dương và một output logic-gate, để LED sẽ hút dòng điện vào chip mỗi khi output xuống low, trong khi LED hiển thị sẽ lấy dòng điện từ chip mỗi khi output lên high.
 
 ![](images/fig434.png)
 
 *Hình 23-19. Xúc xắc điện tử được thiết kế và lắp khoảng năm 1975, trong một hộp làm bằng Lucite 1/8” và gỗ dán sơn đen (black-painted).*
 
-Chip CMOS có output rất đối xứng: Chúng hút current khi ở trạng thái low, dễ dàng như khi chúng cấp current lúc ở trạng thái high, miễn là chúng không bị quá tải. Với phương án của Fredrik, mỗi logic output sẽ luôn cấp hoặc hút một lượng current bằng nhau, mọi lúc, và mức tiêu thụ điện của mỗi chip sẽ gần như không đổi. Dĩ nhiên đây là một giải pháp lãng phí cho vấn đề, nhưng có lẽ vài mA thêm là cái giá nhỏ để có được tính ngẫu nhiên.
+Chip CMOS có output rất đối xứng: Chúng hút dòng điện khi ở trạng thái low, dễ dàng như khi chúng cấp dòng điện lúc ở trạng thái high, miễn là chúng không bị quá tải. Với phương án của Fredrik, mỗi logic output sẽ luôn cấp hoặc hút một lượng dòng điện bằng nhau, mọi lúc, và mức tiêu thụ điện của mỗi chip sẽ gần như không đổi. Dĩ nhiên đây là một giải pháp lãng phí cho vấn đề, nhưng có lẽ vài mA thêm là cái giá nhỏ để có được tính ngẫu nhiên.
 
 Trong khi đó, tôi đưa vào vài bức ảnh các dự án xúc xắc điện tử (electronic-dice) đã hoàn thành. Chiếc trong Hình 23-18 được chế tạo từ polycarbonate dày nửa inch (half-inch), chà nhám để tạo hiệu ứng mờ đục, với các LED 10mm gắn chìm trong các hốc dưới nắp. Chiếc trong Hình 23-19 là một món đồ cổ mà tôi đã lắp bằng chip 74LSxx, sau khi biết về chúng nhờ đọc cuốn *TTL Cookbook* tuyệt vời của Don Lancaster. Gần 50 năm sau, các LED vẫn sáng ngẫu nhiên. (Ít nhất, tôi nghĩ chúng ngẫu nhiên.)

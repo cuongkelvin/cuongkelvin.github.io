@@ -48,7 +48,7 @@ Kẹp một đoạn hookup wire giữa các khấc có kích thước phù hợp
 
 Giờ bạn đã biết cách bóc lớp cách điện, tôi sẽ gợi ý cách dễ nhất để làm jumper có kích thước cụ thể. Các bước được cho trong Hình 8-2. Trước tiên, bóc vài inch lớp cách điện và vứt đi. Thứ hai, đo dọc theo phần cách điện còn lại một khoảng bằng chiều dài jumper bạn muốn làm. Hãy nhớ, các lỗ trên breadboard cách nhau 0.1”.
 
-Tôi tình cờ biết rằng bạn sẽ cần vài jumper đỏ và xanh dương dài 1/2”. Một cặp sẽ cấp current cho breadboard từ pin, và hai cặp nữa sẽ được dùng trên chính board. Với điều này, khoảng cách có nhãn “X” trong Hình 8-2 nên là 1/2”, và bạn sẽ cần ba jumper đỏ và ba jumper xanh dương.
+Tôi tình cờ biết rằng bạn sẽ cần vài jumper đỏ và xanh dương dài 1/2”. Một cặp sẽ cấp dòng điện cho breadboard từ pin, và hai cặp nữa sẽ được dùng trên chính board. Với điều này, khoảng cách có nhãn “X” trong Hình 8-2 nên là 1/2”, và bạn sẽ cần ba jumper đỏ và ba jumper xanh dương.
 
 ![](images/fig142.png)
 
@@ -130,9 +130,9 @@ Tôi hy vọng Hình 8-9 sẽ giúp giải thích cách mạch relay hoạt đ�
 
 Giờ hãy nhìn schematic của cùng mạch đó trong Hình 8-10. Tôi đã sắp xếp nó để giống breadboard nhất có thể. Dần dần tôi sẽ dựa nhiều hơn vào schematic, và sẽ chỉ đưa sơ đồ breadboard cho các mạch lớn hơn.
 
-Bạn có thể thấy current từ bus dương được nối với LED left-hand qua các tiếp điểm relay, dù tactile switch chưa cấp điện cho relay. Các tiếp điểm ở trạng thái nghỉ tại vị trí này.
+Bạn có thể thấy dòng điện từ bus dương được nối với LED left-hand qua các tiếp điểm relay, dù tactile switch chưa cấp điện cho relay. Các tiếp điểm ở trạng thái nghỉ tại vị trí này.
 
-Ngoài việc tô màu dây để cho biết dây nào xấp xỉ 9V và dây nào xấp xỉ 0V, tôi tô màu các LED để gợi ý chiếc nào sáng và chiếc nào tối. Các dây giữa LED và resistor màu đen, vì voltage sẽ ở đâu đó giữa 0V và 9V, nhưng tôi không biết giá trị chính xác.
+Ngoài việc tô màu dây để cho biết dây nào xấp xỉ 9V và dây nào xấp xỉ 0V, tôi tô màu các LED để gợi ý chiếc nào sáng và chiếc nào tối. Các dây giữa LED và resistor màu đen, vì điện áp sẽ ở đâu đó giữa 0V và 9V, nhưng tôi không biết giá trị chính xác.
 
 Giờ hãy nhìn Hình 8-11, và bạn thấy coil relay nhận nguồn và kích hoạt switch, khiến LED kia sáng lên.
 
@@ -140,7 +140,7 @@ Nếu bạn thắc mắc tại sao chỉ có một resistor 470-ohm bảo vệ h
 
 ## Làm cho nó kêu rè rè
 
-Bước tiếp theo là sửa mạch để nó thú vị hơn. Hãy nhìn schematic mới trong Hình 8-12, và so sánh với phiên bản trước trong Hình 8-10. Bạn có nhận ra điểm khác không? Trong phiên bản mới, current từ bus phải vòng qua các tiếp điểm bên trong relay trước khi tới nút bấm, nút có thể cấp điện cho coil.
+Bước tiếp theo là sửa mạch để nó thú vị hơn. Hãy nhìn schematic mới trong Hình 8-12, và so sánh với phiên bản trước trong Hình 8-10. Bạn có nhận ra điểm khác không? Trong phiên bản mới, dòng điện từ bus phải vòng qua các tiếp điểm bên trong relay trước khi tới nút bấm, nút có thể cấp điện cho coil.
 
 ![](images/fig150.png)
 
@@ -176,7 +176,7 @@ Nếu capacitor của bạn có lead dài, chúng có thể với ngang qua các
 
 Giờ khi bạn giữ nút, relay sẽ kêu tách tách ngắt quãng thay vì rè rè, và các LED sẽ nhấp nháy luân phiên.
 
-Capacitor giống như một viên pin sạc tí hon, nhưng nó tích được voltage trong một phần nhỏ của giây, trước cả khi relay kịp mở cặp tiếp điểm dưới. Rồi, khi các tiếp điểm mở, capacitor nhả năng lượng của nó cho relay (và cho LED left-hand) để giữ coil relay được cấp điện thêm một lúc.
+Capacitor giống như một viên pin sạc tí hon, nhưng nó tích được điện áp trong một phần nhỏ của giây, trước cả khi relay kịp mở cặp tiếp điểm dưới. Rồi, khi các tiếp điểm mở, capacitor nhả năng lượng của nó cho relay (và cho LED left-hand) để giữ coil relay được cấp điện thêm một lúc.
 
 ![](images/fig154.png)
 
@@ -194,9 +194,9 @@ Ban đầu capacitor lấy năng lượng từ mạch, rồi trả lại. Trong 
 
 Trước tiên hãy ấn nút dưới trong một giây. Nút này được nối qua board và một resistor 100-ohm, ngang qua hai lead của capacitor. Khi bạn giữ nút, mọi điện tích ở một phía của capacitor sẽ trung hoà điện tích ở phía kia, nên bạn đưa nó về không.
 
-Nếu bạn thắc mắc tại sao cần resistor, đó là để bảo vệ các tiếp điểm trong tactile switch khỏi dòng current tăng vọt đột ngột, vì chúng chỉ được định mức 50mA.
+Nếu bạn thắc mắc tại sao cần resistor, đó là để bảo vệ các tiếp điểm trong tactile switch khỏi dòng điện tăng vọt đột ngột, vì chúng chỉ được định mức 50mA.
 
-Thả nút dưới ra. Giờ hãy giữ nút trên, và LED sáng lên từ từ; thả nút ra và LED mờ dần. Hãy hình dung đường đi của current, và bạn sẽ thấy rằng khi bạn ấn nút trên, nguồn đi qua một resistor 1K tới lead trên của capacitor. Capacitor có điện trở trong thấp đến mức khi bắt đầu nạp, nó hút current—nhưng khi voltage trên capacitor tăng lên, LED cùng chia sẻ voltage đó, vì dây dẫn bên trong breadboard truyền nó đi. Tất cả diễn ra tương đối chậm, vì resistor 1K hạn chế current.
+Thả nút dưới ra. Giờ hãy giữ nút trên, và LED sáng lên từ từ; thả nút ra và LED mờ dần. Hãy hình dung đường đi của dòng điện, và bạn sẽ thấy rằng khi bạn ấn nút trên, nguồn đi qua một resistor 1K tới lead trên của capacitor. Capacitor có điện trở trong thấp đến mức khi bắt đầu nạp, nó hút dòng điện—nhưng khi điện áp trên capacitor tăng lên, LED cùng chia sẻ điện áp đó, vì dây dẫn bên trong breadboard truyền nó đi. Tất cả diễn ra tương đối chậm, vì resistor 1K hạn chế dòng điện.
 
 ![](images/fig156.png)
 
@@ -226,7 +226,7 @@ Bạn cũng có thể thấy hình nhìn xuyên thấu x-ray của mạch trên 
 
 - Capacitor loại bạn đang dùng có thể chứa hai dải lá nhôm rất mỏng cuộn lại với nhau, mỗi dải gắn với một lead của capacitor. Các dải lá này thường được gọi là *bản cực* (plate), vì các capacitor rất đời đầu đúng là gồm hai tấm kim loại với một khe hở nhỏ giữa chúng.
 
-- Khi một bản cực có voltage dương, nó hút voltage âm đến bản cực kia, đó là lý do lead dưới của capacitor trong mạch này phải nối ground. Các dây xanh dương cung cấp nguồn electron.
+- Khi một bản cực có điện áp dương, nó hút điện áp âm đến bản cực kia, đó là lý do lead dưới của capacitor trong mạch này phải nối ground. Các dây xanh dương cung cấp nguồn electron.
 
 Khái niệm các điện tích trái dấu hút nhau bên trong capacitor được cho trong Hình 8-18.
 
@@ -284,7 +284,7 @@ Ký hiệu schematic của capacitor có hai biến thể đáng chú ý, đư�
 
 - Vì ceramic capacitor có thể nối chiều nào cũng được, bạn luôn có thể dùng nó thay cho electrolytic capacitor.
 
-- Nếu một mạch được thiết kế sao cho current có thể chạy theo cả hai chiều qua một capacitor, bạn nên tránh dùng electrolytic capacitor.
+- Nếu một mạch được thiết kế sao cho dòng điện có thể chạy theo cả hai chiều qua một capacitor, bạn nên tránh dùng electrolytic capacitor.
 
 - Có loại electrolytic capacitor không phân cực (Non-polarized), nhưng ít khi được dùng. Thực ra chúng gồm hai electrolytic thông thường mắc nối tiếp, với cực tính ngược nhau.
 
@@ -292,21 +292,21 @@ Nếu nhìn lại schematic trong Hình 8-16, bạn sẽ thấy rất rõ phía 
 
 ## Chặn DC
 
-Bạn đã thấy rằng capacitor có thể tích trữ và nhả điện tích. Nhưng điều này không giống với việc cho current đi qua. Thực ra, capacitor sẽ chặn dòng DC—nói chung là vậy—vì các bản cực bên trong nó không chạm nhau.
+Bạn đã thấy rằng capacitor có thể tích trữ và nhả điện tích. Nhưng điều này không giống với việc cho dòng điện đi qua. Thực ra, capacitor sẽ chặn dòng DC—nói chung là vậy—vì các bản cực bên trong nó không chạm nhau.
 
-Bạn có thể làm một thí nghiệm rất đơn giản để kiểm tra điều này. Đặt meter đo mA, và mắc nó nối tiếp với một resistor 10K và một ceramic capacitor 1uF. Đặt 9V từ đầu này đến đầu kia của chuỗi nối tiếp, và bạn sẽ đo được không có current nào chạy qua. Rút capacitor ra và cắm lại theo chiều ngược lại. Bạn vẫn sẽ không thấy current nào. Ceramic capacitor không có cực tính.
+Bạn có thể làm một thí nghiệm rất đơn giản để kiểm tra điều này. Đặt meter đo mA, và mắc nó nối tiếp với một resistor 10K và một ceramic capacitor 1uF. Đặt 9V từ đầu này đến đầu kia của chuỗi nối tiếp, và bạn sẽ đo được không có dòng điện nào chạy qua. Rút capacitor ra và cắm lại theo chiều ngược lại. Bạn vẫn sẽ không thấy dòng điện nào. Ceramic capacitor không có cực tính.
 
-Bạn có thể thử điều tương tự với một electrolytic capacitor 100uF. Mắc nó nối tiếp với resistor 10K và meter, và khi cực tính của capacitor đúng, current mà meter đo được sẽ giảm dần về gần không, vì capacitor chặn current. Giờ hãy xoay ngược capacitor, và meter sẽ cho thấy capacitor đang cho một ít current đi qua.
+Bạn có thể thử điều tương tự với một electrolytic capacitor 100uF. Mắc nó nối tiếp với resistor 10K và meter, và khi cực tính của capacitor đúng, dòng điện mà meter đo được sẽ giảm dần về gần không, vì capacitor chặn dòng điện. Giờ hãy xoay ngược capacitor, và meter sẽ cho thấy capacitor đang cho một ít dòng điện đi qua.
 
 - Electrolytic capacitor chặn dòng DC khi được dùng đúng, nhưng nếu bạn dùng nó ngược chiều, nó có điện trở tương đối nhỏ.
 
-Chuyện gì sẽ xảy ra nếu bạn bỏ meter ra và đặt current trực tiếp vào capacitor, sai cực tính, và không có resistor 10K mắc nối tiếp để bảo vệ nó?
+Chuyện gì sẽ xảy ra nếu bạn bỏ meter ra và đặt dòng điện trực tiếp vào capacitor, sai cực tính, và không có resistor 10K mắc nối tiếp để bảo vệ nó?
 
 Tôi không nghĩ đây là một ý hay. Bạn sẽ làm hỏng capacitor vĩnh viễn, và thực tế nó có thể nóng đủ mức, đủ nhanh, để nổ tung.
 
 Electrolytic không phải là loại capacitor duy nhất đòi hỏi bạn chú ý cực tính. Ví dụ, tantalum capacitor rất kén về việc lắp đúng chiều. Bạn phải cẩn thận với chúng, nhớ rằng cực tính của chúng được đánh dấu bằng một dấu cộng nhỏ đến mức một số người có thể không để ý. Ví dụ như những người như tôi.
 
-Hình 8-21 cho thấy chuyện gì đã xảy ra sau khi tôi nối ngược một tantalum capacitor vào một nguồn có thể cấp current đáng kể. Sau khoảng mười giây, capacitor nổ bung như một quả pháo hoa tí hon và văng ra những mảnh nhỏ đang cháy, vài mảnh cháy xuyên vào breadboard. Vậy đó—bài học đã rõ. Hãy chú ý cực tính!
+Hình 8-21 cho thấy chuyện gì đã xảy ra sau khi tôi nối ngược một tantalum capacitor vào một nguồn có thể cấp dòng điện đáng kể. Sau khoảng mười giây, capacitor nổ bung như một quả pháo hoa tí hon và văng ra những mảnh nhỏ đang cháy, vài mảnh cháy xuyên vào breadboard. Vậy đó—bài học đã rõ. Hãy chú ý cực tính!
 
 ![](images/fig161.png)
 
@@ -326,15 +326,15 @@ Công trình của ông mang lại cho ông nhiều vinh dự, và chân dung ô
 
 ## Đọc electrolytic capacitor
 
-Electrolytic capacitor có in giá trị trên thân, cùng với working voltage, là mức tối đa mà capacitor chịu được một cách đáng tin cậy. Điều này quan trọng, vì lớp cách điện bên trong capacitor rất mỏng và có thể bị đánh thủng nếu chịu voltage quá mức.
+Electrolytic capacitor có in giá trị trên thân, cùng với điện áp làm việc, là mức tối đa mà capacitor chịu được một cách đáng tin cậy. Điều này quan trọng, vì lớp cách điện bên trong capacitor rất mỏng và có thể bị đánh thủng nếu chịu điện áp quá mức.
 
 ![](images/fig163.png)
 
 *Hình 8-23. Ceramic capacitor hiện đại rất nhỏ và thường có hình tròn. Các vạch chia thang đo cách nhau 0.1".*
 
-Tuy nhiên, capacitor luôn có thể được dùng với voltage thấp hơn working voltage định mức của nó.
+Tuy nhiên, capacitor luôn có thể được dùng với điện áp thấp hơn điện áp làm việc định mức của nó.
 
-Thật sao? Câu này có giới hạn nào không? Giả sử bạn có một capacitor định mức 250V—bạn có thể dùng nó trong mạch có nguồn 5V không? Có, bạn có thể. Định mức voltage cao hơn chỉ có nghĩa là capacitor có lẽ sẽ to hơn về kích thước và đắt hơn. Nó vẫn hoạt động ở voltage thấp hơn.
+Thật sao? Câu này có giới hạn nào không? Giả sử bạn có một capacitor định mức 250V—bạn có thể dùng nó trong mạch có nguồn 5V không? Có, bạn có thể. Định mức điện áp cao hơn chỉ có nghĩa là capacitor có lẽ sẽ to hơn về kích thước và đắt hơn. Nó vẫn hoạt động ở điện áp thấp hơn.
 
 ## Đọc ceramic capacitor
 
@@ -372,10 +372,10 @@ Hãy nhớ cách đổi từ đơn vị nhỏ sang đơn vị lớn hơn bằng 
 
 Nếu một mã chỉ gồm hai chữ số, như 22, thì sao? Đây sẽ là giá trị tính bằng picofarad, không có thêm số không nào—như trường hợp capacitor màu xanh dương trong Hình 8-23.
 
-Nhưng làm sao bạn biết working voltage? Thường voltage không được ghi, và bạn phải dựa vào nhà cung cấp cho biết. Khi bạn mua linh kiện nhỏ, thường chúng sẽ được giao trong túi nhựa nhỏ có dán nhãn, và bạn có thể cất capacitor theo cách đó. Hoặc, nếu bạn muốn giữ linh kiện trong hộp đựng linh kiện (như chiếc trong Hình 24-3), bạn sẽ phải tự làm nhãn nhỏ. Hệ thống cất giữ capacitor của riêng tôi được cho trong Hình 24-7.
+Nhưng làm sao bạn biết điện áp làm việc? Thường điện áp không được ghi, và bạn phải dựa vào nhà cung cấp cho biết. Khi bạn mua linh kiện nhỏ, thường chúng sẽ được giao trong túi nhựa nhỏ có dán nhãn, và bạn có thể cất capacitor theo cách đó. Hoặc, nếu bạn muốn giữ linh kiện trong hộp đựng linh kiện (như chiếc trong Hình 24-3), bạn sẽ phải tự làm nhãn nhỏ. Hệ thống cất giữ capacitor của riêng tôi được cho trong Hình 24-7.
 
-Nếu bạn lấy một ceramic capacitor ra khỏi hộp đựng và quên working voltage của nó, bạn gặp rắc rối. May mắn là hầu hết được định mức 25VDC hoặc cao hơn (không như electrolytic, có thể chỉ định mức thấp tới 5VDC). Khi tôi kiểm tra một số nhà cung cấp, tôi thấy chưa tới 1 phần trăm ceramic capacitor through-hole được định mức dưới 25VDC. Vì có lẽ bạn sẽ không lắp mạch dùng quá 12VDC, tôi đề nghị nếu tự mua linh kiện, bạn luôn chọn ceramic capacitor định mức 25VDC hoặc cao hơn. Khi đó bạn sẽ không phải lo về định mức voltage của chúng.
+Nếu bạn lấy một ceramic capacitor ra khỏi hộp đựng và quên điện áp làm việc của nó, bạn gặp rắc rối. May mắn là hầu hết được định mức 25VDC hoặc cao hơn (không như electrolytic, có thể chỉ định mức thấp tới 5VDC). Khi tôi kiểm tra một số nhà cung cấp, tôi thấy chưa tới 1 phần trăm ceramic capacitor through-hole được định mức dưới 25VDC. Vì có lẽ bạn sẽ không lắp mạch dùng quá 12VDC, tôi đề nghị nếu tự mua linh kiện, bạn luôn chọn ceramic capacitor định mức 25VDC hoặc cao hơn. Khi đó bạn sẽ không phải lo về định mức điện áp của chúng.
 
 ## Cẩn thận: Bị điện giật
 
-Nếu một capacitor rất lớn được nạp với voltage cao, nó có thể giữ voltage đó trong nhiều phút hoặc thậm chí nhiều giờ. Vì các mạch trong cuốn sách này dùng voltage thấp, bạn không phải lo về điều này ở đây, nhưng nếu bạn đủ liều lĩnh để mở một thiết bị cũ dùng voltage cao (như một chiếc TV cổ có ống tia âm cực (cathode-ray tube)), bạn có thể gặp một bất ngờ có thể gây tử vong. Nói nghiêm túc: Nếu bạn đã cắm điện một chiếc TV cũ, đừng chọc ngoáy bên trong nó, kể cả sau khi đã rút phích. Các voltage đó có thể gây chết người.
+Nếu một capacitor rất lớn được nạp với điện áp cao, nó có thể giữ điện áp đó trong nhiều phút hoặc thậm chí nhiều giờ. Vì các mạch trong cuốn sách này dùng điện áp thấp, bạn không phải lo về điều này ở đây, nhưng nếu bạn đủ liều lĩnh để mở một thiết bị cũ dùng điện áp cao (như một chiếc TV cổ có ống tia âm cực (cathode-ray tube)), bạn có thể gặp một bất ngờ có thể gây tử vong. Nói nghiêm túc: Nếu bạn đã cắm điện một chiếc TV cũ, đừng chọc ngoáy bên trong nó, kể cả sau khi đã rút phích. Các điện áp đó có thể gây chết người.

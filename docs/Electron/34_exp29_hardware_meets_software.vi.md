@@ -244,7 +244,7 @@ Giờ, các câu lệnh trong chương trình có nghĩa là gì?
 
 Ở dòng 6, `digitalWrite` là một lệnh để điều chỉnh output của một chân. Chân nào? Tôi chỉ định 13. Nếu bạn xem lại Hình 29-2, bạn sẽ thấy các số trắng nhỏ được in trên board cạnh header đen ở phía trên ảnh. Các chân input và output lập trình được đánh số từ 0 đến 13, và tôi chọn dùng chân 13, nằm ngay cạnh **GND**, chân negative-ground.
 
-Chân **GND** có thể được dùng kết hợp với các chân digital. Một chương trình có thể bảo microcontroller đặt một chân ở trạng thái `HIGH`, lúc đó nó sẽ cấp voltage dương. Current sẽ đi từ chân, qua một linh kiện nhỏ như LED, và vào chân **GND**.
+Chân **GND** có thể được dùng kết hợp với các chân digital. Một chương trình có thể bảo microcontroller đặt một chân ở trạng thái `HIGH`, lúc đó nó sẽ cấp điện áp dương. Dòng điện sẽ đi từ chân, qua một linh kiện nhỏ như LED, và vào chân **GND**.
 
 Chương trình của tôi bảo Arduino rằng Chân 13 sẽ là một digital output, và ở dòng 6 chương trình nói rằng chân này nên lên trạng thái `HIGH`.
 
@@ -360,9 +360,9 @@ Con số này là dư dả với một thẻ nhớ cho điện thoại hay máy 
 
 ## Các vấn đề về Uno và Nano
 
-Nano có thể lấy nguồn từ cáp USB, giống Uno, nhưng nó không có jack để nhận nguồn từ AC adapter. Nếu bạn muốn dùng Nano khi nó đã ngắt khỏi máy tính, bạn có thể cấp bất kỳ voltage chưa ổn áp nào từ 6VDC đến 20VDC vào Chân 30 (ghi nhãn **VIN**), hoặc nguồn 5VDC đã ổn áp vào Chân 27 (ghi nhãn **5V**).
+Nano có thể lấy nguồn từ cáp USB, giống Uno, nhưng nó không có jack để nhận nguồn từ AC adapter. Nếu bạn muốn dùng Nano khi nó đã ngắt khỏi máy tính, bạn có thể cấp bất kỳ điện áp chưa ổn áp nào từ 6VDC đến 20VDC vào Chân 30 (ghi nhãn **VIN**), hoặc nguồn 5VDC đã ổn áp vào Chân 27 (ghi nhãn **5V**).
 
-Nếu bạn mắc lỗi thì sao? Nếu bạn vô tình đặt voltage cao hơn vào Chân 27, bạn có thể làm hỏng chip. Nếu bạn vô tình đặt 5V vào Chân 30, sẽ không có gì xảy ra. Do đó, dùng nguồn 5V đã ổn áp an toàn hơn, theo cùng cách như khi cấp nguồn cho một chip logic.
+Nếu bạn mắc lỗi thì sao? Nếu bạn vô tình đặt điện áp cao hơn vào Chân 27, bạn có thể làm hỏng chip. Nếu bạn vô tình đặt 5V vào Chân 30, sẽ không có gì xảy ra. Do đó, dùng nguồn 5V đã ổn áp an toàn hơn, theo cùng cách như khi cấp nguồn cho một chip logic.
 
 Nếu bạn nối Nano với nguồn ngược chiều thì sao? Có lẽ bạn sẽ có một chiếc Nano chết. Nếu bạn dùng Uno, đó sẽ là một chiếc Uno chết.
 
@@ -440,4 +440,4 @@ Nhiều người sẵn lòng xử lý các vấn đề này vì microcontroller 
 
 - Dữ liệu có thể bị mất do vô ý.
 
-- Output current hạn chế so với các thiết bị TTL như 555 timer.
+- Dòng output hạn chế so với các thiết bị TTL như 555 timer.

@@ -30,15 +30,15 @@ Chương này chứa nhiều phần giải thích và tóm tắt dữ kiện. T�
 
 ## Regulator
 
-Các chip số có part number bắt đầu bằng 74 đòi hỏi khắt khe hơn 555 timer hay counter 4026B mà bạn đã dùng đến giờ. Hầu hết cần đúng 5VDC, không có dao động hay “spike” nào trong dòng current.
+Các chip số có part number bắt đầu bằng 74 đòi hỏi khắt khe hơn 555 timer hay counter 4026B mà bạn đã dùng đến giờ. Hầu hết cần đúng 5VDC, không có dao động hay “spike” nào trong dòng điện.
 
-May mắn là việc này dễ và rẻ: Chỉ cần lắp breadboard với một voltage regulator LM7805. Khi bạn cấp cho nó một voltage input từ 7.5VDC đến 12VDC, nó cho bạn output 5VDC hoàn toàn đáng tin cậy.
+May mắn là việc này dễ và rẻ: Chỉ cần lắp breadboard với một voltage regulator LM7805. Khi bạn cấp cho nó một điện áp input từ 7.5VDC đến 12VDC, nó cho bạn output 5VDC hoàn toàn đáng tin cậy.
 
 ![](images/fig359.png)
 
 *Hình 19-1. Voltage regulator LM7805.*
 
-Regulator được cho trong Hình 19-1. Nó trông khá khác với các linh kiện khác bạn đã làm việc đến giờ, vì nó được thiết kế để chịu current tới 1.5A. Mặt lưng bằng nhôm của regulator hấp thụ nhiệt, và lỗ ở trên cho phép bạn bắt vít nó vào một heat sink lớn hơn. Với mục đích của chúng ta, điều này không quan trọng, vì các mạch logic mà tôi sẽ dùng regulator chỉ lấy rất ít current. Bạn có thể lắp nó đơn giản bằng cách ấn nó vào breadboard. Các chân dẹt hơi chặt, nhưng thuyết phục một chút, chúng sẽ vào.
+Regulator được cho trong Hình 19-1. Nó trông khá khác với các linh kiện khác bạn đã làm việc đến giờ, vì nó được thiết kế để chịu dòng điện tới 1.5A. Mặt lưng bằng nhôm của regulator hấp thụ nhiệt, và lỗ ở trên cho phép bạn bắt vít nó vào một heat sink lớn hơn. Với mục đích của chúng ta, điều này không quan trọng, vì các mạch logic mà tôi sẽ dùng regulator chỉ lấy rất ít dòng điện. Bạn có thể lắp nó đơn giản bằng cách ấn nó vào breadboard. Các chân dẹt hơi chặt, nhưng thuyết phục một chút, chúng sẽ vào.
 
 Hình minh họa mà tôi sẽ dùng cho regulator trong sơ đồ breadboard được cho trong Hình 19- 2, phía trên một ký hiệu schematic. Trong các schematic bạn có thể thấy ở nơi khác, linh kiện này thường chỉ được biểu diễn là một hình chữ nhật có part number bên trong.
 
@@ -46,7 +46,7 @@ Tôi sẽ tiếp tục dùng nguồn 9VDC, để bạn không phải mua riêng 
 
 - Lưu ý rằng phía âm của nguồn 9V và chân âm của voltage regulator cùng dùng chung một bus âm.
 
-Hãy cẩn thận không cấp 9V cho bất kỳ chip logic dòng 74xx nào bạn sẽ dùng. Chúng có thể không sống sót qua trải nghiệm này. Trong các sơ đồ breadboard, tôi sẽ vẽ voltage regulator ở bất cứ đâu cần đến. Trong schematic, tôi sẽ không vẽ regulator nhưng sẽ ghi nhãn bus với voltage mà nó phải mang. Tôi cũng sẽ vẽ dây đỏ có chấm đen để nhắc bạn rằng chúng đang cấp 5V, không phải 9V.
+Hãy cẩn thận không cấp 9V cho bất kỳ chip logic dòng 74xx nào bạn sẽ dùng. Chúng có thể không sống sót qua trải nghiệm này. Trong các sơ đồ breadboard, tôi sẽ vẽ voltage regulator ở bất cứ đâu cần đến. Trong schematic, tôi sẽ không vẽ regulator nhưng sẽ ghi nhãn bus với điện áp mà nó phải mang. Tôi cũng sẽ vẽ dây đỏ có chấm đen để nhắc bạn rằng chúng đang cấp 5V, không phải 9V.
 
 ![](images/fig360.png)
 
@@ -64,19 +64,19 @@ Hãy cẩn thận không cấp 9V cho bất kỳ chip logic dòng 74xx nào bạ
 
 Đừng nhầm nó với AC adapter, thiết bị dùng dòng điện xoay chiều từ ổ điện trong nhà. Đừng đặt AC vào input của voltage regulator.
 
-**Current tối đa . LM7805 làm rất tốt việc**
+**Dòng điện tối đa . LM7805 làm rất tốt việc**
 
-giữ output ở một voltage gần như không đổi, bất kể bạn lấy bao nhiêu current qua nó—miễn là bạn ở trong dải định mức của nó. Tôi đề nghị 1A là mức tối đa thực tế khi không có heat sink.
+giữ output ở một điện áp gần như không đổi, bất kể bạn lấy bao nhiêu dòng điện qua nó—miễn là bạn ở trong dải định mức của nó. Tôi đề nghị 1A là mức tối đa thực tế khi không có heat sink.
 
-**Voltage tối đa . Dù voltage regulator là một thiết bị**
+**Điện áp tối đa . Dù voltage regulator là một thiết bị**
 
-solid-state, nó hoạt động hơi giống resistor ở chỗ nó toả nhiệt trong quá trình giảm voltage. Bạn đặt voltage càng cao vào regulator, và càng nhiều current đi qua nó, nó càng phải thải nhiều nhiệt. Đây là lý do tôi đề nghị input tối đa 12VDC.
+solid-state, nó hoạt động hơi giống resistor ở chỗ nó toả nhiệt trong quá trình giảm điện áp. Bạn đặt điện áp càng cao vào regulator, và càng nhiều dòng điện đi qua nó, nó càng phải thải nhiều nhiệt. Đây là lý do tôi đề nghị input tối đa 12VDC.
 
-**Voltage tối thiểu . Như mọi thiết bị bán dẫn,**
+**Điện áp tối thiểu . Như mọi thiết bị bán dẫn,**
 
-regulator cấp một voltage output thấp hơn voltage input của nó. Đây là lý do tôi đề nghị voltage input tối thiểu 7.5VDC.
+regulator cấp một điện áp output thấp hơn điện áp input của nó. Đây là lý do tôi đề nghị điện áp input tối thiểu 7.5VDC.
 
-Sau khi lắp voltage regulator, đặt meter đo volt DC và đo voltage giữa các bus dương và âm trên breadboard, chỉ để chắc chắn. Lưu ý rằng hai capacitor làm mượt quan trọng để chặn dao động từ LM805 *(ghi chú: đúng là LM7805)*.
+Sau khi lắp voltage regulator, đặt meter đo volt DC và đo điện áp giữa các bus dương và âm trên breadboard, chỉ để chắc chắn. Lưu ý rằng hai capacitor làm mượt quan trọng để chặn dao động từ LM805 *(ghi chú: đúng là LM7805)*.
 
 ![](images/fig362.png)
 
@@ -90,7 +90,7 @@ Sau khi lắp voltage regulator, đặt meter đo volt DC và đo voltage giữa
 
 Giờ bạn đã có breadboard 5VDC sẵn sàng, hãy lấy vài tactile switch, hai resistor 10K, một LED và một resistor 1K, và đặt chúng quanh một chip logic 74HC08 như trong Hình 19-5.
 
-Vì chip logic có khả năng cấp current hạn chế, tôi yêu cầu bạn dùng 1K làm giá trị resistor nối tiếp với LED, dù voltage nguồn giờ chỉ 5VDC. LED sẽ mờ, nhưng bạn sẽ không gặp khó khăn gì để thấy nó. Trong Hình 19-6 cùng mạch đơn giản này được cho dưới dạng schematic.
+Vì chip logic có khả năng cấp dòng điện hạn chế, tôi yêu cầu bạn dùng 1K làm giá trị resistor nối tiếp với LED, dù điện áp nguồn giờ chỉ 5VDC. LED sẽ mờ, nhưng bạn sẽ không gặp khó khăn gì để thấy nó. Trong Hình 19-6 cùng mạch đơn giản này được cho dưới dạng schematic.
 
 Bạn có thể thấy nhiều chân của chip được nối trực tiếp với phía âm của nguồn. Đó là vì chúng là các chân input không dùng, vì những lý do tôi sẽ giải thích ngay sau đây.
 
@@ -120,7 +120,7 @@ Gỡ 74HC08 ra khỏi board, cẩn thận đừng làm cong chân nào. Luồn m
 
 Cổng logic có thể được biểu diễn bằng các ký hiệu đặc biệt dùng trong một loại schematic gọi là *sơ đồ logic* (logic diagram). Sơ đồ logic cho mạch bạn vừa lắp, dùng cổng AND, được cho trong Hình 19-7.
 
-Không có nguồn nào được vẽ cho cổng trong sơ đồ logic, nhưng thực ra chip chứa các cổng AND phải được cấp nguồn ở chân 7 (negative ground) và 14 (dương). Đây là cách mỗi logic output có thể cấp nhiều current hơn lượng mà các input của nó lấy vào.
+Không có nguồn nào được vẽ cho cổng trong sơ đồ logic, nhưng thực ra chip chứa các cổng AND phải được cấp nguồn ở chân 7 (negative ground) và 14 (dương). Đây là cách mỗi logic output có thể cấp nhiều dòng điện hơn lượng mà các input của nó lấy vào.
 
 ![](images/fig366.png)
 
@@ -218,7 +218,7 @@ Cuối cùng, CMOS đã thắng cuộc. Khi các nâng cấp kỹ thuật cải 
 
 Các phiên bản TTL nguyên bản nay đã lỗi thời, dù đôi khi bạn vẫn có thể tìm thấy một số chip 74LSxx được bán làm linh kiện thay thế (spare-part).
 
-Các chip 4xxx cũ vẫn còn tồn tại, như 4026B mà bạn đã dùng trong Thí nghiệm 18. Trong một số ứng dụng, tốc độ tương đối chậm của chúng không quan trọng, và chúng có một ưu điểm độc đáo: Chúng có thể dùng dải voltage rộng hơn nhiều so với chip 74xx. Trong cuốn sách này, tôi đã dùng một chip 4xxx vì nó có thể dùng chung nguồn 9VDC với vài 555 timer.
+Các chip 4xxx cũ vẫn còn tồn tại, như 4026B mà bạn đã dùng trong Thí nghiệm 18. Trong một số ứng dụng, tốc độ tương đối chậm của chúng không quan trọng, và chúng có một ưu điểm độc đáo: Chúng có thể dùng dải điện áp rộng hơn nhiều so với chip 74xx. Trong cuốn sách này, tôi đã dùng một chip 4xxx vì nó có thể dùng chung nguồn 9VDC với vài 555 timer.
 
 Đây là vài chi tiết cần nhớ:
 
@@ -308,19 +308,19 @@ Dù vậy, có vài quy tắc cần nhớ.
 
 **Không được phép:**
 
-- Không để input thả nổi! Trên chip logic CMOS, bạn phải luôn nối mọi chân input với một voltage xác định. Các chân input của cổng không dùng trên chip nên được nối với negative ground.
+- Không để input thả nổi! Trên chip logic CMOS, bạn phải luôn nối mọi chân input với một điện áp xác định. Các chân input của cổng không dùng trên chip nên được nối với negative ground.
 
 - Mọi switch single-throw hoặc pushbutton nên được dùng với một pullup hoặc pull-down resistor, để khi các tiếp điểm mở, input vào chip không bị thả nổi.
 
 - Đừng dùng nguồn chưa ổn áp, hoặc hơn năm volt, hoặc dưới năm volt, để cấp nguồn cho chip 74HCxx.
 
-- Hãy cẩn thận khi dùng output từ chip logic 74HCxx để cấp nguồn cho LED. Nếu bạn lấy hơn 4mA từ chip, điều này có khả năng kéo voltage output xuống. Do đó, nếu bạn cũng nối output với input của một chip thứ hai, voltage có thể xuống dưới mức tối thiểu mà chip thứ hai cần để nhận biết nó là logic-high. Nói chung, cố đừng dùng một logic output để cấp nguồn cho LED *cùng lúc với* input của một chip logic khác. (Tôi đã vi phạm quy tắc này trong một mạch của cuốn sách này. Có lẽ bạn có thể tìm ra nó.)
+- Hãy cẩn thận khi dùng output từ chip logic 74HCxx để cấp nguồn cho LED. Nếu bạn lấy hơn 4mA từ chip, điều này có khả năng kéo điện áp output xuống. Do đó, nếu bạn cũng nối output với input của một chip thứ hai, điện áp có thể xuống dưới mức tối thiểu mà chip thứ hai cần để nhận biết nó là logic-high. Nói chung, cố đừng dùng một logic output để cấp nguồn cho LED *cùng lúc với* input của một chip logic khác. (Tôi đã vi phạm quy tắc này trong một mạch của cuốn sách này. Có lẽ bạn có thể tìm ra nó.)
 
 ![](images/fig384.png)
 
 *Hình 19-26. Để tránh lỗi, hãy ở trong dải input khuyến nghị cho chip logic.*
 
-- Một output logic-gate có thể source (cấp) current nếu nó ở logic-high, hoặc sink (hút) current nếu nó ở logic-low, nhưng chỉ khi bạn kiểm soát current. Đừng bao giờ nối output logic-gate trực tiếp với nguồn hoặc negative ground.
+- Một output logic-gate có thể source (cấp) dòng điện nếu nó ở logic-high, hoặc sink (hút) dòng điện nếu nó ở logic-low, nhưng chỉ khi bạn kiểm soát dòng điện. Đừng bao giờ nối output logic-gate trực tiếp với nguồn hoặc negative ground.
 
 - Tránh nối chung output từ hai hay nhiều cổng logic với nhau.
 

@@ -214,17 +214,17 @@ Bạn có nghĩ nó sẽ chạy không? Hãy cùng tìm hiểu.
 
 ## Bố trí phần cứng
 
-Hình 30-1 cho thấy bảy LED được đi dây trên breadboard để hiển thị các chấm trên một con xúc xắc. Khái niệm giống như trong dự án Xúc xắc xinh ban đầu, chỉ khác là giờ các LED đều được mắc song song, thay vì nối tiếp, vì Arduino có thể cấp nhiều current hơn một chip logic 74HCxx. Giờ tôi sẽ không phải lo cân bằng độ sáng của các LED.
+Hình 30-1 cho thấy bảy LED được đi dây trên breadboard để hiển thị các chấm trên một con xúc xắc. Khái niệm giống như trong dự án Xúc xắc xinh ban đầu, chỉ khác là giờ các LED đều được mắc song song, thay vì nối tiếp, vì Arduino có thể cấp nhiều dòng điện hơn một chip logic 74HCxx. Giờ tôi sẽ không phải lo cân bằng độ sáng của các LED.
 
 - Một chân digital output trên Arduino Uno (hoặc Nano) có thể dễ dàng cấp 20mA. Mức tối đa tuyệt đối là 40mA, nhưng bạn nên tránh chạm tới giới hạn đó.
 
-Khi tôi thử một LED đỏ tiêu chuẩn ở 5V với một resistor nối tiếp 470-ohm, nó chỉ lấy 6mA, nhưng sáng ở mức chấp nhận được. Khi một chân output điều khiển hai LED như vậy mắc song song, tổng current sẽ là 12mA, nên Arduino sẽ không gặp vấn đề gì.
+Khi tôi thử một LED đỏ tiêu chuẩn ở 5V với một resistor nối tiếp 470-ohm, nó chỉ lấy 6mA, nhưng sáng ở mức chấp nhận được. Khi một chân output điều khiển hai LED như vậy mắc song song, tổng dòng điện sẽ là 12mA, nên Arduino sẽ không gặp vấn đề gì.
 
 Trong Hình 30-1, bạn có thể thấy cặp LED left-right sẽ được cấp nguồn bởi Chân 1 của microcontroller, Chân 2 sẽ cấp nguồn cho LED giữa, Chân 3 sẽ cấp nguồn cho hai LED góc, và Chân 4 sẽ cấp nguồn cho hai LED góc còn lại. Đó là những lựa chọn tuỳ ý của tôi. Trong khi đó, Chân 0 sẽ là một chân input, nối với pushbutton, và negative-ground sẽ đi tới chân **GND** trên Arduino.
 
 Sau khi lắp các LED lên breadboard, đừng nối negative ground với board Uno vội. Upload chương trình trước thì an toàn hơn, vì Uno có thể đã có sẵn một chương trình khác cài trong nó, và tôi không biết nó có thể đã cấu hình các chân input/output thế nào.
 
-- Bạn phải cẩn thận để mạch không đặt bất kỳ voltage nào vào một chân digital được cấu hình làm output.
+- Bạn phải cẩn thận để mạch không đặt bất kỳ điện áp nào vào một chân digital được cấu hình làm output.
 
 Tôi chỉ dùng các chân từ 0 đến 4 trong mạch này. Tôi có nên nối đất các chân không dùng của Arduino, theo cùng cách như khi dùng một chip logic không?
 
@@ -371,7 +371,7 @@ Nhưng:
 
 ## Biện pháp phòng ngừa
 
-Sau khi viết một chương trình và nạp nó vào Arduino, bạn có thể tiếp tục cấp nguồn cho nó từ cổng USB, hoặc bạn có thể bố trí board với nguồn riêng. Khi chọn cách thứ hai, tôi nghĩ nên ngắt kết nối USB trước khi bạn cấp nguồn từ một nguồn khác. Nếu bạn đặt voltage vào sai chân, và cáp USB vẫn còn cắm, có nguy cơ làm hỏng chip giao tiếp USB bên trong máy tính của bạn.
+Sau khi viết một chương trình và nạp nó vào Arduino, bạn có thể tiếp tục cấp nguồn cho nó từ cổng USB, hoặc bạn có thể bố trí board với nguồn riêng. Khi chọn cách thứ hai, tôi nghĩ nên ngắt kết nối USB trước khi bạn cấp nguồn từ một nguồn khác. Nếu bạn đặt điện áp vào sai chân, và cáp USB vẫn còn cắm, có nguy cơ làm hỏng chip giao tiếp USB bên trong máy tính của bạn.
 
 Một số biện pháp phòng ngừa bổ sung có thể đáng để bạn cân nhắc. Hãy tìm trên mạng:
 

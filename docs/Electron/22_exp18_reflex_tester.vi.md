@@ -50,7 +50,7 @@ Các màn hình số mà tôi chỉ định cho dự án này có pinout đượ
 
 *Hình 18-1. Loại màn hình 7-segment dùng trong thí nghiệm này.*
 
-Ở một số màn hình, bề mặt quanh chữ số màu đen, còn ở số khác thì màu trắng. Điều này không quan trọng theo quan điểm của chúng ta. Khi chữ số sáng, các đoạn có thể màu đỏ, hổ phách, xanh lá hoặc xanh dương; theo kinh nghiệm của tôi, màu đỏ cho nhiều ánh sáng hơn ở current thấp sẽ dùng trong thí nghiệm này.
+Ở một số màn hình, bề mặt quanh chữ số màu đen, còn ở số khác thì màu trắng. Điều này không quan trọng theo quan điểm của chúng ta. Khi chữ số sáng, các đoạn có thể màu đỏ, hổ phách, xanh lá hoặc xanh dương; theo kinh nghiệm của tôi, màu đỏ cho nhiều ánh sáng hơn ở dòng điện thấp sẽ dùng trong thí nghiệm này.
 
 Tôi đề nghị bạn bắt đầu bằng một phép thử nhanh một chữ số và chip 4026B sẽ điều khiển nó. Trong Hình 18-2 bạn có thể thấy một mạch đơn giản lắp trên breadboard sẽ đếm lặp đi lặp lại từ 0 đến 9, còn Hình 18-3 cho thấy schematic. Tôi đã đưa vào các chip và chữ số bổ sung mà bạn sẽ dùng sau trong thí nghiệm này, vì tôi muốn bạn đặt mọi thứ chính xác trên board.
 
@@ -74,7 +74,7 @@ Bạn có thể thấy Chân 3, Output Pin của timer, được nối trực ti
 
 Giữ nút reset, và counter reset về không. Thả nút ra, và nó bắt đầu đếm lại. Vì R10 có vẻ là một pulldown resistor, và nút reset đi tắt qua nó, bạn có thể suy ra rằng input high vào Chân 15 của counter buộc nó reset, còn input low để nó yên.
 
-Nếu mạch của bạn không hoạt động thì sao? Nếu bạn không thấy chữ số nào cả, hãy kiểm tra voltage quanh breadboard. Nếu một số đoạn của chữ số hiện ra, nhưng chúng lộn xộn, bạn đã mắc lỗi ở các dây xanh lá đi ra từ counter. Rất dễ đặt lệch vài dây này một lỗ theo hướng này hay hướng kia.
+Nếu mạch của bạn không hoạt động thì sao? Nếu bạn không thấy chữ số nào cả, hãy kiểm tra điện áp quanh breadboard. Nếu một số đoạn của chữ số hiện ra, nhưng chúng lộn xộn, bạn đã mắc lỗi ở các dây xanh lá đi ra từ counter. Rất dễ đặt lệch vài dây này một lỗ theo hướng này hay hướng kia.
 
 Nếu màn hình hiện số 0 không thay đổi, bạn đã đấu dây 555 timer sai, hoặc không nối timer với chip 4026B đúng cách.
 
@@ -94,9 +94,9 @@ Bảy đoạn sáng lên khi chúng nhận nguồn dương. Đây được gọi
 
 Ở màn hình *common anode* (anode chung), tình huống đảo ngược, và bạn sẽ kích hoạt các đoạn bằng cách đặt nguồn âm vào từng đoạn, trong khi tất cả dùng chung một kết nối dương bên trong. Bạn dùng loại màn hình nào tiện trong mạch, nhưng màn hình common-cathode có lẽ phổ biến hơn, và chip counter 4026B có output dương, nên nó dùng được với màn hình common-cathode.
 
-Đến đây vẫn ổn, nhưng tôi đã bỏ qua một thông tin quan trọng: như mọi LED, các đoạn trong một chữ số phải được bảo vệ bằng resistor nối tiếp. Việc này phiền phức, và có thể bạn thắc mắc tại sao nhà sản xuất không tích hợp resistor vào package. Câu trả lời là màn hình phải dùng được với nhiều mức voltage khác nhau, và voltage sẽ quyết định giá trị resistor bạn cần.
+Đến đây vẫn ổn, nhưng tôi đã bỏ qua một thông tin quan trọng: như mọi LED, các đoạn trong một chữ số phải được bảo vệ bằng resistor nối tiếp. Việc này phiền phức, và có thể bạn thắc mắc tại sao nhà sản xuất không tích hợp resistor vào package. Câu trả lời là màn hình phải dùng được với nhiều mức điện áp khác nhau, và điện áp sẽ quyết định giá trị resistor bạn cần.
 
-Chà—tại sao ta không thể dùng chỉ một resistor mà mọi đoạn dùng chung? Có, ta có thể làm vậy, và thực ra tôi đã làm vậy trong mạch demo của bạn. Nó được ký hiệu là R11 trong Hình 18-3, đặt giữa chân negative-ground của chữ số và bus âm trên breadboard. Tuy nhiên, một resistor đó làm sụt voltage và hạn chế current cho khi thì 2 đoạn, khi thì 5 đoạn, và khi thì cả 7 đoạn, tuỳ chữ số nào đang được hiển thị. Do đó, một số chữ số sẽ sáng hơn số khác.
+Chà—tại sao ta không thể dùng chỉ một resistor mà mọi đoạn dùng chung? Có, ta có thể làm vậy, và thực ra tôi đã làm vậy trong mạch demo của bạn. Nó được ký hiệu là R11 trong Hình 18-3, đặt giữa chân negative-ground của chữ số và bus âm trên breadboard. Tuy nhiên, một resistor đó làm sụt điện áp và hạn chế dòng điện cho khi thì 2 đoạn, khi thì 5 đoạn, và khi thì cả 7 đoạn, tuỳ chữ số nào đang được hiển thị. Do đó, một số chữ số sẽ sáng hơn số khác.
 
 ![](images/fig351.png)
 
@@ -116,7 +116,7 @@ Chip 4026B được gọi là *decade counter* (bộ đếm thập phân), vì n
 
 Một số nhà sản xuất tuyên bố chip có thể hoạt động với nguồn từ 3V đến 18V, nhưng datasheet nguyên bản đời cũ của Texas Instruments ghi “điều kiện hoạt động khuyến nghị” từ 5V đến 15V, mà tôi nghĩ là thực tế hơn.
 
-Tiếc là 4026B không thể cấp nhiều current output. Datasheet khuyên bạn chỉ lấy khoảng 1mA từ mỗi chân output khi dùng nguồn 9VDC, nhưng theo kinh nghiệm của tôi, 5mA là chấp nhận được nếu counter không chạy ở tần số cao. Quá trình đếm bên trong thực ra tiêu thụ nhiều năng lượng ở tần số cao, và sinh nhiệt. Tôi sẽ dùng nó ở khoảng 1kHz, mức không phải là “cao” trong thế giới chip số. Counter hoàn toàn có thể chạy nhanh gấp 1,000 lần.
+Tiếc là 4026B không thể cấp nhiều dòng điện output. Datasheet khuyên bạn chỉ lấy khoảng 1mA từ mỗi chân output khi dùng nguồn 9VDC, nhưng theo kinh nghiệm của tôi, 5mA là chấp nhận được nếu counter không chạy ở tần số cao. Quá trình đếm bên trong thực ra tiêu thụ nhiều năng lượng ở tần số cao, và sinh nhiệt. Tôi sẽ dùng nó ở khoảng 1kHz, mức không phải là “cao” trong thế giới chip số. Counter hoàn toàn có thể chạy nhanh gấp 1,000 lần.
 
 Lý tưởng nhất là bạn nên khuếch đại các output từ counter, và thực ra bạn có thể mua một chip chứa bảy cặp transistor cho đúng mục đích này. Nó được gọi là *Darlington array*. (Nếu bạn muốn hiển thị cả dấu chấm thập phân, cũng như bảy đoạn thì sao? Không vấn đề gì. Bạn có thể mua một Darlington array khác chứa tám cặp transistor.)
 
@@ -138,7 +138,7 @@ Giờ tôi sẽ điểm qua các tính năng khác của 4026B.
 
 **Clock Input (Chân 1) nhận một chuỗi xung high và**
 
-low. Chip không quan tâm xung dài bao lâu. Nó chỉ phản hồi bằng cách cộng 1 vào số đếm, mỗi lần nó cảm nhận voltage input tăng từ low lên high. Nó đếm trên *sườn lên* (rising edge) của mỗi xung.
+low. Chip không quan tâm xung dài bao lâu. Nó chỉ phản hồi bằng cách cộng 1 vào số đếm, mỗi lần nó cảm nhận điện áp input tăng từ low lên high. Nó đếm trên *sườn lên* (rising edge) của mỗi xung.
 
 **Clock Disable (chân 2) bảo counter bỏ qua**
 
@@ -224,7 +224,7 @@ Nút Reset rất đơn giản, và bạn đã dùng nó. Nút này chỉ bảo c
 
 Trong Hình 18-6 bạn có thể thấy Chân 15 của counter thứ nhất được nối bằng một jumper vàng dài tới Chân 15 của counter thứ hai, và một jumper vàng khác nối nó với counter thứ ba, để khi bạn reset counter thứ nhất, bạn reset cả ba.
 
-Quá trình đếm được điều khiển bởi IC2, một 555 timer đấu dây ở chế độ bistable. Output của nó đi tới Chân 2 của counter thứ nhất. Hãy nhớ, Chân 2 trên counter là Clock Disable Pin. Voltage cao bảo nó bỏ qua các xung đi vào trên Chân 1. Voltage thấp cho phép nó đếm chúng.
+Quá trình đếm được điều khiển bởi IC2, một 555 timer đấu dây ở chế độ bistable. Output của nó đi tới Chân 2 của counter thứ nhất. Hãy nhớ, Chân 2 trên counter là Clock Disable Pin. Điện áp cao bảo nó bỏ qua các xung đi vào trên Chân 1. Điện áp thấp cho phép nó đếm chúng.
 
 Khi bạn ấn nút Stop, nó cấp một xung low vào Trigger Pin của IC2, lật output của nó sang trạng thái high và ngăn counter phản hồi các xung đi vào. Rồi khi IC2 nhận một xung low vào Chân 4 (Reset Pin của nó), việc này lật output của nó sang trạng thái low—bảo counter tiếp tục đếm xung.
 
@@ -238,17 +238,17 @@ Toàn bộ chuỗi sự kiện bắt đầu khi bạn ấn nút Start, việc n�
 
 Cái khó khi thiết kế mạch này là làm cho các 555 timer hoà hợp với các counter 4026B. Mọi chip đều phải vui vẻ, nhưng chúng không nói cùng một ngôn ngữ. Trong thế giới 555 timer, input low trên Chân 2 kích output high trên Chân 3, thường được dùng để bảo một linh kiện khác bắt đầu làm gì đó. Nhưng counter 4026B lại cho rằng input high (trên Chân 2 của nó) nghĩa là nó nên *dừng* đếm. Do đó tôi phải hỏi IC2 xem nó có phiền không nếu giữ output high hầu hết thời gian, và hạ nó xuống để bảo counter bắt đầu đếm.
 
-Điều này đòi hỏi tôi kích IC2 bằng cách gửi một xung tới Reset Pin của nó, và hoá ra việc này có vấn đề. Trigger Pin của 555 timer rất dễ đoán: Nếu trạng thái của nó xuống dưới một phần ba (one-third) voltage nguồn, nó kích timer. Reset Pin thực ra cần voltage thấp hơn thế để dừng timer. Thấp hơn bao nhiêu? Điều này có vẻ tuỳ vào nhà sản xuất. Voltage chính xác không được nhắc đến trong bất kỳ datasheet nào tôi từng thấy.
+Điều này đòi hỏi tôi kích IC2 bằng cách gửi một xung tới Reset Pin của nó, và hoá ra việc này có vấn đề. Trigger Pin của 555 timer rất dễ đoán: Nếu trạng thái của nó xuống dưới một phần ba (one-third) điện áp nguồn, nó kích timer. Reset Pin thực ra cần điện áp thấp hơn thế để dừng timer. Thấp hơn bao nhiêu? Điều này có vẻ tuỳ vào nhà sản xuất. Điện áp chính xác không được nhắc đến trong bất kỳ datasheet nào tôi từng thấy.
 
-Trong schematic ở Hình 18-8, bạn có thể thấy hai resistor, R6 và R7, cả hai đều nối với Reset Pin của IC2. R6 là 10K, còn R7 là 47K. Các resistor này hoạt động như một voltage divider, kéo voltage trên Chân 4 xuống một chút, để khi một xung đi tới qua C4, voltage trên Chân 4 sẽ xuống hẳn về không. Bất kỳ mức nào lớn hơn không có thể không đủ thấp để làm IC2 thoả mãn.
+Trong schematic ở Hình 18-8, bạn có thể thấy hai resistor, R6 và R7, cả hai đều nối với Reset Pin của IC2. R6 là 10K, còn R7 là 47K. Các resistor này hoạt động như một voltage divider, kéo điện áp trên Chân 4 xuống một chút, để khi một xung đi tới qua C4, điện áp trên Chân 4 sẽ xuống hẳn về không. Bất kỳ mức nào lớn hơn không có thể không đủ thấp để làm IC2 thoả mãn.
 
 Nếu bạn gặp vấn đề khi khiến IC2 khởi động counter, hãy thay R7 bằng một resistor thấp hơn một chút.
 
 Tôi chỉ định đèn báo LED 3mm cho mạch này vì không có nhiều chỗ cho chúng. Bạn có thể dùng loại 5mm nếu xếp vừa. Tôi cũng đề nghị dùng màu khác nhau, vì một LED bảo bạn “Chuẩn bị” còn LED kia bảo bạn “Đi.”
 
-Trong Hình 18-8 bạn có thể thấy hai LED quay theo hai chiều ngược nhau, để chiếc thứ nhất hút current vào IC1 khi output của nó ở mức low, còn chiếc thứ hai sáng khi output từ IC1 ở mức high. Trước đây tôi chưa nhắc rằng bạn có thể sink (hút) current vào Chân 3 của 555 timer, nhưng thực ra nó không gặp vấn đề gì khi hút current lúc ở trạng thái low.
+Trong Hình 18-8 bạn có thể thấy hai LED quay theo hai chiều ngược nhau, để chiếc thứ nhất hút dòng điện vào IC1 khi output của nó ở mức low, còn chiếc thứ hai sáng khi output từ IC1 ở mức high. Trước đây tôi chưa nhắc rằng bạn có thể sink (hút) dòng điện vào Chân 3 của 555 timer, nhưng thực ra nó không gặp vấn đề gì khi hút dòng điện lúc ở trạng thái low.
 
-Tính năng duy nhất khác tôi cần giải thích là C1, capacitor 100µF ngay ở đầu mạch. Trong Hình 18-6 nó trông như được nghĩ thêm sau cùng, nhưng thực ra nó rất quan trọng. Nó chặn các spike voltage mà 555 timer tạo ra khi bật output. Vậy thì—nó không nên đặt gần các timer hơn sao? Không, những spike khó chịu đó lan khắp toàn mạch, và C1 có vẻ xử lý được chúng ở vị trí như trong hình.
+Tính năng duy nhất khác tôi cần giải thích là C1, capacitor 100µF ngay ở đầu mạch. Trong Hình 18-6 nó trông như được nghĩ thêm sau cùng, nhưng thực ra nó rất quan trọng. Nó chặn các xung nhọn điện áp mà 555 timer tạo ra khi bật output. Vậy thì—nó không nên đặt gần các timer hơn sao? Không, những spike khó chịu đó lan khắp toàn mạch, và C1 có vẻ xử lý được chúng ở vị trí như trong hình.
 
 Phần giải thích của tôi đến đây là hết. Giờ đến phần quan trọng: Làm nó chạy nhanh hơn, và hiệu chỉnh nó.
 

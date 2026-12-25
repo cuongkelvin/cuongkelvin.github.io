@@ -92,7 +92,7 @@ Một lựa chọn khác là gắn dây vào con vít trên tấm che của ổ 
 
 Cách chắc ăn (sure-fire) để có kết nối đất tốt là ra ngoài và đóng một cọc nối đất bọc đồng (copper-clad) vào đất tương đối ẩm. Bất kỳ đại lý bán sỉ thiết bị điện nào cũng có thể bán cho bạn một cọc. Chúng thường được dùng để nối đất thiết bị hàn điện. Nhưng hãy thử các lựa chọn dễ hơn trước.
 
-Cuối cùng bạn cần vài món hơi khó tìm (hard-to-find): một diode germanium, hoạt động như diode dựa trên silicon (silicon-based) nhưng phù hợp hơn với voltage và current nhỏ xíu mà bạn sẽ làm việc, và một tai nghe high-impedance. Loại tai nghe hay ear bud bạn dùng với máy nghe nhạc sẽ không dùng được ở đây; nó phải là một món kiểu cũ (old-school), như chiếc trong Hình 28-6. Nếu nó có phích cắm ở đầu, bạn sẽ phải cắt bỏ nó rồi cẩn thận tuốt lớp cách điện ở đầu mỗi dây.
+Cuối cùng bạn cần vài món hơi khó tìm (hard-to-find): một diode germanium, hoạt động như diode dựa trên silicon (silicon-based) nhưng phù hợp hơn với điện áp và dòng điện nhỏ xíu mà bạn sẽ làm việc, và một tai nghe high-impedance. Loại tai nghe hay ear bud bạn dùng với máy nghe nhạc sẽ không dùng được ở đây; nó phải là một món kiểu cũ (old-school), như chiếc trong Hình 28-6. Nếu nó có phích cắm ở đầu, bạn sẽ phải cắt bỏ nó rồi cẩn thận tuốt lớp cách điện ở đầu mỗi dây.
 
 ![](images/fig485.png)
 
@@ -114,7 +114,7 @@ Nếu bạn sống quá xa đài radio, hoặc không thể dựng một ăng-te
 
 Để chọn giữa các đài radio, di chuyển kẹp cá sấu ở đầu test lead từ tap này sang tap khác trên coil. Tuỳ nơi bạn sống, bạn có thể bắt được chỉ một đài, hoặc vài đài, phát riêng lẻ hoặc đồng thời.
 
-Có vẻ như bạn đang được thứ gì đó mà không mất gì ở đây, nhưng thực ra bạn đang lấy năng lượng từ máy phát đặt ở đài radio. Máy phát bơm năng lượng vào một tháp phát sóng, điều chế một tần số cố định. Khi tổ hợp coil và ăng-ten của bạn cộng hưởng với tần số đó, bạn đang hút vào vừa đủ voltage và current để cấp năng lượng cho một tai nghe high-impedance.
+Có vẻ như bạn đang được thứ gì đó mà không mất gì ở đây, nhưng thực ra bạn đang lấy năng lượng từ máy phát đặt ở đài radio. Máy phát bơm năng lượng vào một tháp phát sóng, điều chế một tần số cố định. Khi tổ hợp coil và ăng-ten của bạn cộng hưởng với tần số đó, bạn đang hút vào vừa đủ điện áp và dòng điện để cấp năng lượng cho một tai nghe high-impedance.
 
 Lý do bạn phải tạo một kết nối đất tốt là mặt đất phối hợp với ăng-ten để tạo điện dung khi thu tín hiệu radio. Máy phát cũng có kết nối đất. Xem Hình 28-10.
 
@@ -124,7 +124,7 @@ Lý do bạn phải tạo một kết nối đất tốt là mặt đất phối
 
 ## Cải tiến
 
-Nếu bạn khó nghe thấy gì qua tai nghe, hãy thử thay bằng một *piezoelectric transducer* loại như trong Hình 28-11. Cẩn thận chọn đúng thứ: Nó phải là một piezo speaker hay audio alert *thụ động* (passive). Nếu nó được mô tả là “beeper” hay “buzzer” thì có thể nó chứa một mạch tạo tiếng bíp khi bạn cấp điện. Từ “passive” có nghĩa là nó chỉ tái tạo bất kỳ dao động voltage nào bạn đưa vào.
+Nếu bạn khó nghe thấy gì qua tai nghe, hãy thử thay bằng một *piezoelectric transducer* loại như trong Hình 28-11. Cẩn thận chọn đúng thứ: Nó phải là một piezo speaker hay audio alert *thụ động* (passive). Nếu nó được mô tả là “beeper” hay “buzzer” thì có thể nó chứa một mạch tạo tiếng bíp khi bạn cấp điện. Từ “passive” có nghĩa là nó chỉ tái tạo bất kỳ dao động điện áp nào bạn đưa vào.
 
 Ấn chặt nó vào tai, và có thể bạn sẽ thấy nó hoạt động tốt ngang tai nghe, hoặc tốt hơn.
 
@@ -166,13 +166,13 @@ Năng lượng của sóng mang thay đổi theo các đỉnh và đáy của â
 
 Ở đầu thu, một tổ hợp rất đơn giản gồm một capacitor và một coil có thể phát hiện tần số sóng mang giữa các nhiễu khác trong phổ điện từ. Giá trị của capacitor và coil phải được chọn sao cho mạch của chúng cộng hưởng ở cùng tần số với sóng mang.
 
-Tai nghe không thể nào theo kịp tần số của sóng mang. Nó sẽ cứ lưỡng lự ở điểm giữa các đỉnh cao và đáy thấp, không tạo ra âm thanh nào cả. Một diode giải quyết vấn đề này bằng cách loại bỏ nửa dưới của tín hiệu, chỉ để lại các biến thiên voltage dương. Dù chúng vẫn rất nhỏ và nhanh, giờ chúng đều đẩy cùng một hướng, nên tai nghe lấy trung bình chúng, tái tạo xấp xỉ sóng âm gốc.
+Tai nghe không thể nào theo kịp tần số của sóng mang. Nó sẽ cứ lưỡng lự ở điểm giữa các đỉnh cao và đáy thấp, không tạo ra âm thanh nào cả. Một diode giải quyết vấn đề này bằng cách loại bỏ nửa dưới của tín hiệu, chỉ để lại các biến thiên điện áp dương. Dù chúng vẫn rất nhỏ và nhanh, giờ chúng đều đẩy cùng một hướng, nên tai nghe lấy trung bình chúng, tái tạo xấp xỉ sóng âm gốc.
 
 ![](images/fig494.png)
 
 *Hình 28-15. Dùng một sóng mang tần số cố định để truyền tín hiệu âm thanh. Trong thực tế, sóng mang có tần số cao hơn nhiều so với minh họa ở đây, tương đối so với tín hiệu âm thanh; nhưng nguyên lý là như nhau.*
 
-Mỗi xung đến của sóng mang từ máy phát radio ban đầu bị chặn bởi self-inductance của coil, nên năng lượng của xung nạp vào capacitor. Nếu một xung âm bằng như vậy được nhận sau một khoảng thời gian được đồng bộ đúng với giá trị của coil và capacitor, nó sẽ trùng với lúc capacitor xả và coil dẫn điện. Trên cơ sở này, tần số sóng mang đúng làm mạch cộng hưởng. Đồng thời, các dao động tần số âm thanh (audio-frequency) trong cường độ tín hiệu được chuyển thành các dao động voltage trong mạch.
+Mỗi xung đến của sóng mang từ máy phát radio ban đầu bị chặn bởi self-inductance của coil, nên năng lượng của xung nạp vào capacitor. Nếu một xung âm bằng như vậy được nhận sau một khoảng thời gian được đồng bộ đúng với giá trị của coil và capacitor, nó sẽ trùng với lúc capacitor xả và coil dẫn điện. Trên cơ sở này, tần số sóng mang đúng làm mạch cộng hưởng. Đồng thời, các dao động tần số âm thanh (audio-frequency) trong cường độ tín hiệu được chuyển thành các dao động điện áp trong mạch.
 
 Nếu bạn thắc mắc điều gì xảy ra với các tần số khác mà ăng-ten thu vào, các tần số cao hơn bị coil chặn, còn các tần số thấp hơn đi qua coil xuống đất. Chúng chỉ đơn giản bị “vứt đi.”
 

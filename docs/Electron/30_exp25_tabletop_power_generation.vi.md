@@ -38,11 +38,11 @@ Trước tiên, bạn cần một nam châm. Nam châm neodymium là loại mạ
 
 Nếu bạn thắc mắc liệu nam châm có mất bớt sức mạnh do tạo ra điện không—không, không có. Bạn đang cấp một ít năng lượng vào nam châm, bằng cách di chuyển nó. Nam châm chuyển năng lượng sang dây dẫn và meter.
 
-Hãy thử quấn một coil lớn hơn, với các lớp chồng lên nhau, như trong Hình 25-2. Di chuyển nam châm nhanh lần nữa. Bạn sẽ thấy mình đang tạo ra nhiều voltage hơn.
+Hãy thử quấn một coil lớn hơn, với các lớp chồng lên nhau, như trong Hình 25-2. Di chuyển nam châm nhanh lần nữa. Bạn sẽ thấy mình đang tạo ra nhiều điện áp hơn.
 
 - Trong thí nghiệm trước, tôi đã đưa ra một công thức cho thấy việc cho điện đi qua nhiều vòng dây hơn sẽ cảm ứng ra từ trường mạnh hơn thế nào. Nó đúng theo cả hai chiều:
 
-- Nhiều vòng dây hơn nói chung sẽ cảm ứng ra voltage cao hơn, khi một nam châm chuyển động qua các vòng dây.
+- Nhiều vòng dây hơn nói chung sẽ cảm ứng ra điện áp cao hơn, khi một nam châm chuyển động qua các vòng dây.
 
 Điều này khiến tôi tự hỏi—nếu ta có một nam châm to hơn, mạnh hơn và *rất nhiều* vòng dây, ta có thể tạo đủ điện để cấp nguồn cho thứ gì đó, như, có lẽ, một LED không? Tôi mô tả phần tiếp theo của thí nghiệm này là “tuỳ chọn”, vì nó sẽ cần thêm vật tư.
 
@@ -56,7 +56,7 @@ Nói chung, coil mạnh hơn khi nó chứa nhiều vòng dây hơn trong không
 
 ![](images/fig456.png)
 
-*Hình 25-2. Thêm vòng dây sẽ làm tăng voltage đo được khi nam châm chuyển động qua chúng.*
+*Hình 25-2. Thêm vòng dây sẽ làm tăng điện áp đo được khi nam châm chuyển động qua chúng.*
 
 ![](images/fig457.png)
 
@@ -104,13 +104,13 @@ nằm hoàn toàn ngoài coil.
 
 *Hình 25-5. Một cuộn magnet wire với đầu bên trong có thể tiếp cận được, khoanh tròn màu đỏ.*
 
-Dùng vài test lead kẹp cá sấu để nối hai đầu coil với các probe của meter, và đặt meter đo volt AC, như bạn đã làm trước đây. Tuy nhiên, lần này, đặt nó đo tới 2V. Khi bạn lắc nam châm nhanh nhất có thể, bạn sẽ thấy voltage 0.5V đến 0.7V.
+Dùng vài test lead kẹp cá sấu để nối hai đầu coil với các probe của meter, và đặt meter đo volt AC, như bạn đã làm trước đây. Tuy nhiên, lần này, đặt nó đo tới 2V. Khi bạn lắc nam châm nhanh nhất có thể, bạn sẽ thấy điện áp 0.5V đến 0.7V.
 
 Bạn đã chịu khó đến vậy, mà chỉ được chưa tới một volt?
 
-À, nhưng meter của bạn đang *lấy trung bình* current. Mỗi xung có lẽ đạt đỉnh ở voltage cao hơn.
+À, nhưng meter của bạn đang *lấy trung bình* dòng điện. Mỗi xung có lẽ đạt đỉnh ở điện áp cao hơn.
 
-Ngắt meter và dùng test lead để nối một LED vào các dây từ coil. LED đỏ sẽ cho bạn cơ hội thấy được gì đó tốt hơn LED trắng hay xanh dương, vốn cần forward voltage cao hơn. Giờ khi bạn di chuyển nam châm mạnh mẽ, bạn sẽ thấy LED nháy.
+Ngắt meter và dùng test lead để nối một LED vào các dây từ coil. LED đỏ sẽ cho bạn cơ hội thấy được gì đó tốt hơn LED trắng hay xanh dương, vốn cần điện áp thuận cao hơn. Giờ khi bạn di chuyển nam châm mạnh mẽ, bạn sẽ thấy LED nháy.
 
 Nếu nó không hoạt động, vấn đề gần như chắc chắn là nam châm di chuyển không đủ nhanh. Hãy thử thế này: Nắm chặt ống quấn, ngón tay bịt một đầu ống và ngón cái bịt đầu kia, và vung tay mạnh như thể đang ném bóng chày. Vẫn không có gì? Đảo chiều nối LED, vì có thể bạn vung tay theo một hướng nhanh hơn hướng kia, và nam châm có cực tính.
 
@@ -130,7 +130,7 @@ Nếu may mắn, magnet wire của bạn sẽ được cung cấp trên một �
 
 Để bóc lớp màng cách điện mỏng khỏi hai đầu magnet wire, bạn có thể chà chúng bằng giấy nhám mịn, hoặc v-e-e-r-y (c-ự-c kỳ) cẩn thận cạo chúng bằng lưỡi dao rọc giấy. Kiểm tra bằng kính lúp để chắc chắn đã bóc được một phần lớp cách điện. Bạn có thể dùng meter để kiểm tra điện trở của cả cuộn dây, giá trị này phải nhỏ hơn 100 ohm.
 
-Giờ bạn có thể nối một LED vào hai đầu magnet wire trên ống cuộn, và tạo voltage bằng cách đẩy nam châm vào và ra khỏi lòng ống cuộn, như trong Hình 25-6. LED sẽ nháy rất dễ dàng.
+Giờ bạn có thể nối một LED vào hai đầu magnet wire trên ống cuộn, và tạo điện áp bằng cách đẩy nam châm vào và ra khỏi lòng ống cuộn, như trong Hình 25-6. LED sẽ nháy rất dễ dàng.
 
 ![](images/fig461.png)
 
@@ -140,7 +140,7 @@ Nếu ống cuộn sai cỡ, hoặc nếu không tiếp cận được đuôi d�
 
 Hình 25-7 cho thấy một thiết bị cỡ lớn hơn (larger-scale) mà tôi đã làm cho mục đích trình diễn. Cuộn magnet wire được phủ keo epoxy, để nó không bị bung, và tôi gắn ống vào một khối nhựa giữ nó chắc chắn. Nam châm neodymium của tôi hút vào một mẩu thép được đóng vào đầu một thanh nhôm, cũng thấy được trong ảnh.
 
-Tôi thêm hai LED high-intensity vào coil, với cực tính ngược chiều nhau. Khi nam châm chạy lên xuống, các LED làm sáng cả căn phòng. Hơn nữa, vì các LED được mắc song song nhưng ngược cực tính, chúng cho thấy voltage chạy qua coil theo một chiều khi đẩy lên (up-stroke), và theo chiều kia khi kéo xuống (down-stroke). Xem Hình 25-8.
+Tôi thêm hai LED high-intensity vào coil, với cực tính ngược chiều nhau. Khi nam châm chạy lên xuống, các LED làm sáng cả căn phòng. Hơn nữa, vì các LED được mắc song song nhưng ngược cực tính, chúng cho thấy điện áp chạy qua coil theo một chiều khi đẩy lên (up-stroke), và theo chiều kia khi kéo xuống (down-stroke). Xem Hình 25-8.
 
 ![](images/fig462.png)
 
@@ -158,7 +158,7 @@ với lực tăng dần khi khoảng cách giữa nó và vật khác nhỏ lạ
 
 ![](images/fig463.png)
 
-*Hình 25-9. Một diode cho phép bạn tích voltage từ coil vào một capacitor.*
+*Hình 25-9. Một diode cho phép bạn tích điện áp từ coil vào một capacitor.*
 
 **Nam châm không bao giờ ngủ . Trong thế giới điện tử, chúng ta**
 
@@ -182,16 +182,16 @@ Cuối cùng nhưng không kém phần quan trọng, nam châm mạnh có thể 
 
 Đây là một việc khác để thử. Ngắt LED khỏi cuộn dây bạn đã tạo, và nối một electrolytic capacitor 1,000µF nối tiếp với một signal diode, như trong Hình 25-9. Gắn meter, đo volt DC (lần này không phải AC), ngang qua capacitor.
 
-Nếu meter của bạn có chế độ chọn dải thủ công, hãy đặt nó ít nhất 2VDC. Hãy chắc chắn phía dương (không đánh dấu) của diode được nối với phía âm (có đánh dấu) của capacitor, để voltage dương sẽ tích tụ ở một phía của capacitor trong khi electron có thể đến phía kia, qua diode.
+Nếu meter của bạn có chế độ chọn dải thủ công, hãy đặt nó ít nhất 2VDC. Hãy chắc chắn phía dương (không đánh dấu) của diode được nối với phía âm (có đánh dấu) của capacitor, để điện áp dương sẽ tích tụ ở một phía của capacitor trong khi electron có thể đến phía kia, qua diode.
 
-Giờ di chuyển nam châm mạnh lên xuống trong coil. Meter sẽ cho thấy capacitor đang tích điện. Khi bạn ngừng di chuyển nam châm, số đọc voltage có thể giảm rất chậm, chủ yếu vì capacitor tự xả qua điện trở trong của meter.
+Giờ di chuyển nam châm mạnh lên xuống trong coil. Meter sẽ cho thấy capacitor đang tích điện. Khi bạn ngừng di chuyển nam châm, số đọc điện áp có thể giảm rất chậm, chủ yếu vì capacitor tự xả qua điện trở trong của meter.
 
-Thí nghiệm này quan trọng hơn vẻ bề ngoài. Hãy nhớ rằng khi bạn đẩy nam châm vào coil, nó cảm ứng current theo một chiều, và khi bạn kéo nó ra lại, nó cảm ứng current theo chiều ngược lại. Bạn thực sự đang tạo ra dòng điện xoay chiều.
+Thí nghiệm này quan trọng hơn vẻ bề ngoài. Hãy nhớ rằng khi bạn đẩy nam châm vào coil, nó cảm ứng dòng điện theo một chiều, và khi bạn kéo nó ra lại, nó cảm ứng dòng điện theo chiều ngược lại. Bạn thực sự đang tạo ra dòng điện xoay chiều.
 
-Diode chỉ cho current chạy theo một chiều qua mạch. Nó chặn dòng chảy ngược lại, đó là cách capacitor tích điện. Nếu bạn vội kết luận rằng diode có thể được dùng để chuyển dòng điện xoay chiều thành dòng điện một chiều, bạn hoàn toàn đúng, và quá trình này được gọi là *chỉnh lưu* (rectifying) dòng điện xoay chiều.
+Diode chỉ cho dòng điện chạy theo một chiều qua mạch. Nó chặn dòng chảy ngược lại, đó là cách capacitor tích điện. Nếu bạn vội kết luận rằng diode có thể được dùng để chuyển dòng điện xoay chiều thành dòng điện một chiều, bạn hoàn toàn đúng, và quá trình này được gọi là *chỉnh lưu* (rectifying) dòng điện xoay chiều.
 
 Một diode chỉ hoạt động như một *half-wave rectifier* (chỉnh lưu nửa sóng), vì nó chỉ cho một nửa AC đi qua, trong khi chặn nửa kia. Bạn có thể dùng bốn diode để làm một *fullwave rectifier* (chỉnh lưu toàn sóng), như trong Hình 25-10. Cho các ứng dụng thực tế, output phải được làm mượt, và thường thêm capacitor cho mục đích đó.
 
 ## Tiếp theo: Âm thanh
 
-Thí nghiệm 24 đã cho thấy voltage có thể tạo ra một nam châm. Thí nghiệm 25 đã cho thấy nam châm có thể tạo ra voltage. Giờ ta đã sẵn sàng áp dụng các khái niệm này vào việc thu và tái tạo âm thanh.
+Thí nghiệm 24 đã cho thấy điện áp có thể tạo ra một nam châm. Thí nghiệm 25 đã cho thấy nam châm có thể tạo ra điện áp. Giờ ta đã sẵn sàng áp dụng các khái niệm này vào việc thu và tái tạo âm thanh.

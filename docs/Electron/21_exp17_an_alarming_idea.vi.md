@@ -6,7 +6,7 @@ Một mạch báo động đột nhập phát cảnh báo nghe được bên tro
 
 - Breadboard, hookup wire, kìm cắt dây, kìm tuốt dây, multimeter.
 
-- AC adapter 9V. Nếu bạn chạy mạch này lâu, nó có thể dùng quá nhiều current đối với pin 9V.
+- AC adapter 9V. Nếu bạn chạy mạch này lâu, nó có thể dùng quá nhiều dòng điện đối với pin 9V.
 
 - Resistor: 100 ohm (1), 470 ohm (4), 10K (5), 47K (4), 470K (2).
 
@@ -86,13 +86,13 @@ Bước đầu tiên của tôi là quyết định hệ thống này sẽ giao 
 
 Tôi có xu hướng coi linh kiện như những sinh vật sống. Nhiệm vụ của tôi là giữ cho chúng vui vẻ bằng cách cho chúng thứ chúng cần, để chúng sống lâu và cư xử đúng mực.
 
-Trong trường hợp 555 timer, nó cần một voltage xác định rõ ràng trên Trigger Pin. Như bạn đã biết từ Thí nghiệm 15, nếu voltage trên Chân 2 giảm xuống dưới một phần ba (one-third) nguồn, output từ timer lên high. Nếu voltage giữ trên một phần ba (one-third) nguồn, output ở mức low và timer chỉ nằm đó chờ. Nhưng nếu không có voltage cụ thể nào được đặt vào Trigger Pin, timer sẽ hành xử khó lường. Nó sẽ không vui, và nếu nó không vui, tôi cũng sẽ không vui.
+Trong trường hợp 555 timer, nó cần một điện áp xác định rõ ràng trên Trigger Pin. Như bạn đã biết từ Thí nghiệm 15, nếu điện áp trên Chân 2 giảm xuống dưới một phần ba (one-third) nguồn, output từ timer lên high. Nếu điện áp giữ trên một phần ba (one-third) nguồn, output ở mức low và timer chỉ nằm đó chờ. Nhưng nếu không có điện áp cụ thể nào được đặt vào Trigger Pin, timer sẽ hành xử khó lường. Nó sẽ không vui, và nếu nó không vui, tôi cũng sẽ không vui.
 
 ![](images/fig325.png)
 
 *Hình 17-6. Khái niệm cơ bản cho một mạch cảm biến báo động.*
 
-Với suy nghĩ đó, tôi quyết định đặt một voltage dương vào một đầu của chuỗi cảm biến báo động, dẫn đến Trigger Pin của timer, như trong Hình 17-6. Chừng nào mọi cảm biến còn đóng, Trigger Pin có voltage tương đối cao, và timer vẫn vui vẻ, không làm gì.
+Với suy nghĩ đó, tôi quyết định đặt một điện áp dương vào một đầu của chuỗi cảm biến báo động, dẫn đến Trigger Pin của timer, như trong Hình 17-6. Chừng nào mọi cảm biến còn đóng, Trigger Pin có điện áp tương đối cao, và timer vẫn vui vẻ, không làm gì.
 
 Nếu bất kỳ switch nào bị mở, kết nối dương bị đứt. Trong tình huống này một pulldown resistor tiếp quản và kích timer. Khi timer bị kích, output của nó lên high—điều mà tôi nghĩ mình có thể dùng theo cách nào đó, dù lúc đó tôi chưa chắc lắm là bằng cách nào.
 
@@ -106,7 +106,7 @@ Hình 17-7 cho thấy một cách rất đơn giản để làm điều này. Tr
 
 *Hình 17-7. Thêm IC1 để cung cấp khoảng ân hạn 30-second .*
 
-Bạn có thể coi diode và pulldown resistor như một voltage divider. Diode có một điện trở hiệu dụng nào đó, nhưng rất nhỏ so với pulldown resistor, vốn sẽ là 10K. Do đó, voltage giữa chúng sẽ gần với voltage output của IC1, khoảng 8V. Mức đó thừa sức để ngăn pulldown resistor kích Chân 2 của IC2.
+Bạn có thể coi diode và pulldown resistor như một voltage divider. Diode có một điện trở hiệu dụng nào đó, nhưng rất nhỏ so với pulldown resistor, vốn sẽ là 10K. Do đó, điện áp giữa chúng sẽ gần với điện áp output của IC1, khoảng 8V. Mức đó thừa sức để ngăn pulldown resistor kích Chân 2 của IC2.
 
 Nhưng tại sao tôi lại dùng diode? Vì output từ IC1 ở mức low khi nó không tạo xung exit. Tôi không muốn output low đi tới IC2, nên tôi chặn nó bằng diode.
 
@@ -114,7 +114,7 @@ Tóm tắt tiến độ của tôi đến giờ:
 
 - Bạn ấn một nút để khởi động IC1, và nó tạo ra một output high kéo dài 30 giây.
 
-- Bạn mở cửa để rời khu vực, nhưng IC2 không để ý, vì voltage từ IC1 ngăn nó bị kích.
+- Bạn mở cửa để rời khu vực, nhưng IC2 không để ý, vì điện áp từ IC1 ngăn nó bị kích.
 
 - Khi kết thúc exit delay, output của IC1 xuống low. Nó không còn ảnh hưởng gì đến IC2 nữa, và báo động nhạy với bất kỳ switch nào bị mở.
 
@@ -136,7 +136,7 @@ Thật ra, IC2 nên có pullup resistor, không phải pulldown resistor. Đó l
 
 Tôi sẽ sắp xếp điều này thế nào? Hình 17-8 minh họa vấn đề.
 
-Chà, bất cứ khi nào cần một xung ngắn, tôi nghĩ đến coupling capacitor. Nếu bạn lật lại Hình 9-12, bạn sẽ nhớ rằng một thay đổi điện thế đột ngột trên một bản cực của capacitor gửi một xung displacement current sang bản cực kia. Đó là xung high khi bản cực thứ nhất có voltage tăng đột ngột, nhưng sẽ là xung low nếu có sự giảm đột ngột.
+Chà, bất cứ khi nào cần một xung ngắn, tôi nghĩ đến coupling capacitor. Nếu bạn lật lại Hình 9-12, bạn sẽ nhớ rằng một thay đổi điện thế đột ngột trên một bản cực của capacitor gửi một xung dòng điện dịch sang bản cực kia. Đó là xung high khi bản cực thứ nhất có điện áp tăng đột ngột, nhưng sẽ là xung low nếu có sự giảm đột ngột.
 
 ![](images/fig328.png)
 
@@ -144,11 +144,11 @@ Chà, bất cứ khi nào cần một xung ngắn, tôi nghĩ đến coupling ca
 
 (Thật ra nghĩ theo kiểu “xung high” hay “xung low” không hoàn toàn chính xác, vì cả hai sự kiện này chỉ là dòng electron chạy theo chiều này hoặc chiều kia. Nhưng xung high và xung low là một cách tiện lợi để hình dung điều xảy ra.)
 
-Tôi tự hỏi liệu mình có thể nối các sensor switch như trong Hình 17-9 không. Khi mọi switch đóng, đường tiêu hao current duy nhất là qua một pulldown resistor, dễ dàng được đáp ứng bởi kết nối dương ở đầu xa của chuỗi switch. Trong khi đó, pullup resistor trên Chân 2 của IC2 giữ chân ở mức dương, và timer vui vẻ nằm yên không làm gì.
+Tôi tự hỏi liệu mình có thể nối các sensor switch như trong Hình 17-9 không. Khi mọi switch đóng, đường tiêu hao dòng điện duy nhất là qua một pulldown resistor, dễ dàng được đáp ứng bởi kết nối dương ở đầu xa của chuỗi switch. Trong khi đó, pullup resistor trên Chân 2 của IC2 giữ chân ở mức dương, và timer vui vẻ nằm yên không làm gì.
 
-Khi một switch bị mở, như ở nửa dưới của Hình 17-9, kết nối dương bị đứt đột ngột. Phía trái của capacitor xuống âm, do pulldown resistor. Sự thay đổi voltage đột ngột này gửi một xung low qua capacitor, lấn át ảnh hưởng của pullup resistor.
+Khi một switch bị mở, như ở nửa dưới của Hình 17-9, kết nối dương bị đứt đột ngột. Phía trái của capacitor xuống âm, do pulldown resistor. Sự thay đổi điện áp đột ngột này gửi một xung low qua capacitor, lấn át ảnh hưởng của pullup resistor.
 
-Màu sắc trong schematic hơi cường điệu một chút, vì input vào chip sẽ không hoàn toàn ở mức voltage nguồn, và khi một switch bị mở (ở nửa dưới của schematic) mạch sẽ không hoàn toàn xuống 0VDC. Dù vậy, nó sẽ gần như vậy.
+Màu sắc trong schematic hơi cường điệu một chút, vì input vào chip sẽ không hoàn toàn ở mức điện áp nguồn, và khi một switch bị mở (ở nửa dưới của schematic) mạch sẽ không hoàn toàn xuống 0VDC. Dù vậy, nó sẽ gần như vậy.
 
 Nó có hoạt động không? Cách duy nhất để biết là lắp thử trên breadboard, và—không, nó không hoạt động đáng tin cậy.
 
@@ -160,13 +160,13 @@ Ban đầu tôi dùng một capacitor 0.1µF và hai resistor 10K. Cuối cùng 
 
 Vậy, rốt cuộc có lẽ việc này sẽ thành công.
 
-Giờ tôi phải quay lại và đưa IC1 với diode của nó vào. Tôi vẫn cần đảm bảo rằng khi output từ IC1 lên high trong exit delay, và current dương chạy xuống qua diode, thì việc này đủ để giữ Input Pin của IC2 ở mức high, để nó bỏ qua các sensor switch. Nói cách khác, voltage dương sẽ chặn mọi xung âm đi qua capacitor. Hình 17-10, ở trang sau, cho thấy điều tôi hình dung.
+Giờ tôi phải quay lại và đưa IC1 với diode của nó vào. Tôi vẫn cần đảm bảo rằng khi output từ IC1 lên high trong exit delay, và dòng điện dương chạy xuống qua diode, thì việc này đủ để giữ Input Pin của IC2 ở mức high, để nó bỏ qua các sensor switch. Nói cách khác, điện áp dương sẽ chặn mọi xung âm đi qua capacitor. Hình 17-10, ở trang sau, cho thấy điều tôi hình dung.
 
-Hoá ra cách này hoạt động, khi tôi đo voltage trên Input Pin của IC2, nên tôi có thể tiếp tục lắp mạch cuối cùng. Bài học: Khi có gì đó không hoạt động, hãy nghỉ một lát và làm việc có phương pháp.
+Hoá ra cách này hoạt động, khi tôi đo điện áp trên Input Pin của IC2, nên tôi có thể tiếp tục lắp mạch cuối cùng. Bài học: Khi có gì đó không hoạt động, hãy nghỉ một lát và làm việc có phương pháp.
 
 ![](images/fig329.png)
 
-*Hình 17-10. Current dương từ IC1 qua diode có thể đủ để chặn xung âm qua capacitor.*
+*Hình 17-10. Dòng điện dương từ IC1 qua diode có thể đủ để chặn xung âm qua capacitor.*
 
 Tôi cũng tìm ra cách IC2 có thể kích IC3. Tôi cần nối chúng qua một coupling capacitor khác, để tạo một xung low khác. Tôi sẽ mô tả điều đó ngay sau đây.
 
@@ -180,7 +180,7 @@ Trong Hình 17-12 bạn thấy giá trị các linh kiện. Hãy để ý rằng
 
 *Hình 17-11. Mạch hoàn chỉnh cho báo động đột nhập.*
 
-Trong Hình 17-13 là schematic. Ở đây bạn sẽ thấy cách tôi thêm IC3, với C8, một coupling capacitor khác. Khi last-chance delay do IC2 tạo ra kết thúc, sự sụt voltage đột ngột từ Output Pin của nó tạo một xung âm qua C8. Việc này kích IC3, được đấu dây ở chế độ bistable, để output của nó giữ nguyên low hoặc high. Output của nó trong schematic chỉ đi qua một LED, để cho bạn thấy điều đang xảy ra, nhưng với một báo động thực, bạn sẽ dùng output từ IC3 làm nguồn cho một loại cảnh báo âm thanh nào đó. Đó có thể là một chiếc beeper off-the-shelf, hoặc một trong các mạch astable multivibrator tôi đã mô tả trước đây. Output 8VDC từ IC3 thừa đủ để cấp nguồn cho một trong các mạch đó.
+Trong Hình 17-13 là schematic. Ở đây bạn sẽ thấy cách tôi thêm IC3, với C8, một coupling capacitor khác. Khi last-chance delay do IC2 tạo ra kết thúc, sự sụt điện áp đột ngột từ Output Pin của nó tạo một xung âm qua C8. Việc này kích IC3, được đấu dây ở chế độ bistable, để output của nó giữ nguyên low hoặc high. Output của nó trong schematic chỉ đi qua một LED, để cho bạn thấy điều đang xảy ra, nhưng với một báo động thực, bạn sẽ dùng output từ IC3 làm nguồn cho một loại cảnh báo âm thanh nào đó. Đó có thể là một chiếc beeper off-the-shelf, hoặc một trong các mạch astable multivibrator tôi đã mô tả trước đây. Output 8VDC từ IC3 thừa đủ để cấp nguồn cho một trong các mạch đó.
 
 ![](images/fig331.png)
 
@@ -300,7 +300,7 @@ Và, tôi biết tôi đang lặp lại, nhưng hãy luôn kiểm tra mọi mố
 
 Nếu mạch đã hoạt động trên breadboard lại không hoạt động sau khi bạn hàn nó lên perforated board, quy trình dò lỗi của bạn sẽ hơi khác so với quy trình tôi đã phác thảo trước đây.
 
-Trước tiên hãy xem vị trí linh kiện, vì đây là điều dễ kiểm chứng nhất. Nếu mọi linh kiện đã được đặt đúng, kẹp cố định lead đen của meter vào phía âm của nguồn, rồi bật nguồn và đi qua mạch từng điểm một, từ trên xuống dưới, kiểm tra voltage tại mỗi điểm bằng lead đỏ của meter trong khi bẻ nhẹ board. Trong hầu hết các mạch, gần như mọi phần đều phải có ít nhất một voltage nào đó. Nếu có một vùng chết, hoặc nếu meter phản hồi chập chờn, bạn có thể khoanh vùng một mối hàn có vấn đề, dù bề ngoài nó trông tốt. Hãy nhớ rằng một khe hở 0.001” hoặc nhỏ hơn hoàn toàn đủ để làm mạch ngừng hoạt động.
+Trước tiên hãy xem vị trí linh kiện, vì đây là điều dễ kiểm chứng nhất. Nếu mọi linh kiện đã được đặt đúng, kẹp cố định lead đen của meter vào phía âm của nguồn, rồi bật nguồn và đi qua mạch từng điểm một, từ trên xuống dưới, kiểm tra điện áp tại mỗi điểm bằng lead đỏ của meter trong khi bẻ nhẹ board. Trong hầu hết các mạch, gần như mọi phần đều phải có ít nhất một điện áp nào đó. Nếu có một vùng chết, hoặc nếu meter phản hồi chập chờn, bạn có thể khoanh vùng một mối hàn có vấn đề, dù bề ngoài nó trông tốt. Hãy nhớ rằng một khe hở 0.001” hoặc nhỏ hơn hoàn toàn đủ để làm mạch ngừng hoạt động.
 
 Hình 17-24 cho thấy perforated board có mạ khi quá trình hàn mới làm được một phần (part-way).
 

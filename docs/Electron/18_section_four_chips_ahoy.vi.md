@@ -72,39 +72,39 @@ Một trong các dự án chip của tôi sẽ hiển thị output bằng *màn 
 
 ## Voltage regulator
 
-Vì nhiều chip logic cần 5VDC, bạn sẽ thêm một *voltage regulator* (bộ ổn áp) vào AC adapter hoặc pin. Regulator nhận bất kỳ voltage input nào từ 7.5VDC đến 12VDC và cấp đúng 5VDC ở output.
+Vì nhiều chip logic cần 5VDC, bạn sẽ thêm một *voltage regulator* (bộ ổn áp) vào AC adapter hoặc pin. Regulator nhận bất kỳ điện áp input nào từ 7.5VDC đến 12VDC và cấp đúng 5VDC ở output.
 
 ![](images/fig286.png)
 
-*Hình 15-6. Voltage regulator này cấp 5VDC khi được cấp bất kỳ voltage nào từ 7.5VDC đến 12VDC.*
+*Hình 15-6. Voltage regulator này cấp 5VDC khi được cấp bất kỳ điện áp nào từ 7.5VDC đến 12VDC.*
 
 LM7805 không phải là regulator hiện đại nhất, nhưng nó bền và rẻ. Part number sẽ có một chữ viết tắt đứng trước hoặc sau, cho biết nhà sản xuất và kiểu package, mà bạn có thể bỏ qua, miễn là package trông giống chiếc trong Hình 15-6.
 
 ## Diode
 
-Một linh kiện cơ bản chưa cần đến trong các thí nghiệm đến giờ là chiếc *diode* khiêm tốn. Giống LED (mà bạn còn nhớ là light-emitting diode), nó cho dòng điện đi theo một chiều nhưng chặn nó theo chiều ngược lại. Khác với LED, nó có thể được chế tạo rất bền: Một diode lớn có thể chịu current thuận đáng kể và có thể chịu reverse bias (phân cực ngược) đáng kể miễn là voltage nằm trong thông số kỹ thuật của nó.
+Một linh kiện cơ bản chưa cần đến trong các thí nghiệm đến giờ là chiếc *diode* khiêm tốn. Giống LED (mà bạn còn nhớ là light-emitting diode), nó cho dòng điện đi theo một chiều nhưng chặn nó theo chiều ngược lại. Khác với LED, nó có thể được chế tạo rất bền: Một diode lớn có thể chịu dòng điện thuận đáng kể và có thể chịu reverse bias (phân cực ngược) đáng kể miễn là điện áp nằm trong thông số kỹ thuật của nó.
 
 ![](images/fig287.png)
 
 *Hình 15-7. Một số loại diode.*
 
-Đầu của diode cần âm hơn (more-negative) được gọi là *cathode* và được đánh dấu bằng một vạch, như trên các mẫu trong Hình 15-7. Current thuận đi vào qua đầu kia, được gọi là *anode*.
+Đầu của diode cần âm hơn (more-negative) được gọi là *cathode* và được đánh dấu bằng một vạch, như trên các mẫu trong Hình 15-7. Dòng điện thuận đi vào qua đầu kia, được gọi là *anode*.
 
 ## LED công suất thấp (Low-Power)
 
-Chip logic dòng HC không được thiết kế để cấp current vượt quá 4mA—theo datasheet của chúng. Trên thực tế, theo một người bạn trong ngành bán dẫn, chúng có thể source (cấp) gấp đôi lượng current đó, nhưng thông số kỹ thuật của chúng chưa bao giờ được cập nhật để cho thấy điều này.
+Chip logic dòng HC không được thiết kế để cấp dòng điện vượt quá 4mA—theo datasheet của chúng. Trên thực tế, theo một người bạn trong ngành bán dẫn, chúng có thể source (cấp) gấp đôi lượng dòng điện đó, nhưng thông số kỹ thuật của chúng chưa bao giờ được cập nhật để cho thấy điều này.
 
-Dựa trên kinh nghiệm của mình, tôi gần như chắc chắn rằng nếu bạn muốn điều khiển một LED từ chân output của một chip dòng 74HCxx, và resistor nối tiếp cho phép 10mA chạy qua, chip sẽ không sao. Điều tôi không biết là voltage của chân output sẽ bị kéo xuống bao nhiêu bởi current quá mức đó.
+Dựa trên kinh nghiệm của mình, tôi gần như chắc chắn rằng nếu bạn muốn điều khiển một LED từ chân output của một chip dòng 74HCxx, và resistor nối tiếp cho phép 10mA chạy qua, chip sẽ không sao. Điều tôi không biết là điện áp của chân output sẽ bị kéo xuống bao nhiêu bởi dòng điện quá mức đó.
 
-Điều này quan trọng vì nếu bạn dùng output của một chip 74HCxx để điều khiển input của chip 74HCxx thứ hai, chip thứ hai sẽ cố xác định xem mức voltage là “logic low” hay “logic high,” và nếu có linh kiện khác (như LED) dùng chung output và kéo voltage xuống, có thể xảy ra hiểu lầm giữa các chip.
+Điều này quan trọng vì nếu bạn dùng output của một chip 74HCxx để điều khiển input của chip 74HCxx thứ hai, chip thứ hai sẽ cố xác định xem mức điện áp là “logic low” hay “logic high,” và nếu có linh kiện khác (như LED) dùng chung output và kéo điện áp xuống, có thể xảy ra hiểu lầm giữa các chip.
 
 Do đó tôi đã đưa ra quyết định tuỳ ý sau cho các mạch trong cuốn sách này: Output từ chân logic của chip 74HCxx sẽ không vượt quá 5mA. Nếu bạn nhích con số này lên một chút vì muốn LED sáng hơn, mọi thứ có lẽ vẫn ổn, nhưng tôi không thể đảm bảo.
 
-Có thể bạn tự nghĩ, “Chà, nếu current sẽ thấp, có lẽ tôi sẽ mua vài chiếc LED dòng thấp (low-current) đặc biệt mà tôi từng đọc qua.”
+Có thể bạn tự nghĩ, “Chà, nếu dòng điện sẽ thấp, có lẽ tôi sẽ mua vài chiếc LED dòng thấp (low-current) đặc biệt mà tôi từng đọc qua.”
 
-Cứ làm đi! Nhưng có thể bạn sẽ thất vọng. Tôi đã thử nhiều loại LED khác nhau, và dù những chiếc được mô tả là “low-current” quả thật hoạt động ở current thấp, ánh sáng phát ra của chúng thật thảm hại. Tôi thấy LED đỏ high-intensity thực ra hoạt động tốt hơn với current xuống khoảng 2mA. Cường độ sáng được đo bằng *millicandela* (viết tắt là *mcd*), và LED định mức 400 mcd trở lên sẽ cho ánh sáng tốt.
+Cứ làm đi! Nhưng có thể bạn sẽ thất vọng. Tôi đã thử nhiều loại LED khác nhau, và dù những chiếc được mô tả là “low-current” quả thật hoạt động ở dòng điện thấp, ánh sáng phát ra của chúng thật thảm hại. Tôi thấy LED đỏ high-intensity thực ra hoạt động tốt hơn với dòng điện xuống khoảng 2mA. Cường độ sáng được đo bằng *millicandela* (viết tắt là *mcd*), và LED định mức 400 mcd trở lên sẽ cho ánh sáng tốt.
 
-Dù thế nào, LED đỏ có xu hướng cần ít current hơn, ở forward voltage thấp hơn, so với LED xanh dương hay trắng tương đương. Tôi đề nghị bạn chỉ dùng LED đỏ khi muốn cấp nguồn cho chúng bằng chip logic.
+Dù thế nào, LED đỏ có xu hướng cần ít dòng điện hơn, ở điện áp thuận thấp hơn, so với LED xanh dương hay trắng tương đương. Tôi đề nghị bạn chỉ dùng LED đỏ khi muốn cấp nguồn cho chúng bằng chip logic.
 
 Và, một cân nhắc cuối cùng: Một số mạch dùng chip (chip-based) trong phần còn lại của sách sẽ khá chật linh kiện, chỉ vừa đủ chỗ cho LED 5mm. Do đó, từ điểm này trở đi trong sách, tôi khuyên dùng LED 3mm trong các thí nghiệm.
 

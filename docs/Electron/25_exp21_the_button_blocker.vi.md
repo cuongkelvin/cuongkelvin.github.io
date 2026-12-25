@@ -80,7 +80,7 @@ Giờ là lúc thực tế hơn một chút và bỏ các mũi tên. Các latch 
 
 Cổng OR cơ bản chỉ có hai input logic. Điều này có ngăn tôi thêm người chơi không? Không, vì bạn có thể mua OR có tới tám input, hoặc bạn có thể xếp chồng các cổng OR như trong Hình 20-5 ở dự án Unlocker. Mọi cổng OR đều hoạt động như nhau: Nếu bất kỳ input nào high, output sẽ high.
 
-Giờ tôi phải quyết định latch sẽ hoạt động thế nào. Tôi có thể mua một chip flip-flop off-the-shelf, chip này lật “on” nếu nhận một tín hiệu và “off” nếu nhận tín hiệu khác, nhưng chip chứa flip-flops có xu hướng có nhiều tính năng hơn mức tôi cần cho một mạch đơn giản như thế này, và chúng có output công suất thấp (low-powered), như hầu hết chip logic. Tôi sẽ giới thiệu chúng cho bạn ở thí nghiệm tiếp theo, nhưng cho dự án này tôi sẽ lại dùng 555 timer. Chúng cần rất ít kết nối, hoạt động rất đơn giản, và có thể cấp lượng current khá để điều khiển LED sáng.
+Giờ tôi phải quyết định latch sẽ hoạt động thế nào. Tôi có thể mua một chip flip-flop off-the-shelf, chip này lật “on” nếu nhận một tín hiệu và “off” nếu nhận tín hiệu khác, nhưng chip chứa flip-flops có xu hướng có nhiều tính năng hơn mức tôi cần cho một mạch đơn giản như thế này, và chúng có output công suất thấp (low-powered), như hầu hết chip logic. Tôi sẽ giới thiệu chúng cho bạn ở thí nghiệm tiếp theo, nhưng cho dự án này tôi sẽ lại dùng 555 timer. Chúng cần rất ít kết nối, hoạt động rất đơn giản, và có thể cấp lượng dòng điện khá để điều khiển LED sáng.
 
 Vì mạch này sẽ chứa hai con 555 tương tác với nhau, tôi sẽ nhắc lại cho bạn mỗi con hoạt động thế nào ở chế độ bistable. Trong Hình 21-6 bạn có thể thấy rằng khi Reset Pin ở mức low, điều này tạo output low bất kể trạng thái của Trigger Pin. Đây đúng là điều tôi muốn cho Quizmaster Switch trong mạch Button Blocker.
 
@@ -96,9 +96,9 @@ Tôi vẫn dùng mũi tên ở những chỗ tôi còn mơ hồ về chi tiết.
 
 Tôi sẽ phải suy nghĩ kỹ. Khi Quizmaster Switch ở vị trí reset (gạt sang trái), nó reset các con 555 và output của chúng bị ép xuống low. Rồi switch gạt sang phải, để bắt đầu trò chơi.
 
-Lúc này, vì output timer vẫn ở mức low, các input OR ở mức low. Do đó, tại điểm A, voltage ở mức low.
+Lúc này, vì output timer vẫn ở mức low, các input OR ở mức low. Do đó, tại điểm A, điện áp ở mức low.
 
-Giờ tôi sẽ chỉ xem xét tình huống của Người chơi 1. Nút của người chơi chưa được ấn, nên pullup resistor đặt một voltage cao vào điểm B. Trong hoàn cảnh này, tôi chưa muốn con 555 phản hồi, nên input của nó phải ở mức high. Do đó:
+Giờ tôi sẽ chỉ xem xét tình huống của Người chơi 1. Nút của người chơi chưa được ấn, nên pullup resistor đặt một điện áp cao vào điểm B. Trong hoàn cảnh này, tôi chưa muốn con 555 phản hồi, nên input của nó phải ở mức high. Do đó:
 
 ![](images/fig404.png)
 
@@ -110,7 +110,7 @@ Giờ Người chơi 1 ấn nút. Output của nó xuống low. Việc này sẽ
 
 A low, B low: C phải xuống low.
 
-Timer bị kích, nên output của nó lên high. Nó vòng ngược qua cổng OR, nên giờ OR có một input high. Output của nó lên high, và voltage tại vị trí A lên high. Điều này phải chặn mọi lần ấn nút (button-presses) tiếp theo. Vậy:
+Timer bị kích, nên output của nó lên high. Nó vòng ngược qua cổng OR, nên giờ OR có một input high. Output của nó lên high, và điện áp tại vị trí A lên high. Điều này phải chặn mọi lần ấn nút (button-presses) tiếp theo. Vậy:
 
 A high, B low-or-high: C phải ở mức high.
 
