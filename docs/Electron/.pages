@@ -1,0 +1,48 @@
+title: Electronics
+nav:
+  - index.md
+  - Introduction: 00_introduction_how_to_have_fun_with_this_book.vi.md
+  - Part One – The Basics:
+    - Overview: 01_section_one_the_basics.vi.md
+    - 1. Taste the Power: 02_exp01_taste_the_power.vi.md
+    - 2. Go with the Flow: 03_exp02_go_with_the_flow.vi.md
+    - 3. Applying Pressure: 04_exp03_applying_pressure.vi.md
+    - 4. Heat and Power: 05_exp04_heat_and_power.vi.md
+    - 5. Let's Make a Battery: 06_exp05_lets_make_a_battery.vi.md
+  - Part Two – Switching:
+    - Overview: 07_section_two_switching.vi.md
+    - 6. Getting Connected: 08_exp06_getting_connected.vi.md
+    - 7. Investigating a Relay: 09_exp07_investigating_a_relay.vi.md
+    - 8. A Relay Oscillator: 10_exp08_a_relay_oscillator.vi.md
+    - 9. Time and Capacitors: 11_exp09_time_and_capacitors.vi.md
+    - 10. Transistor Switching: 12_exp10_transistor_switching.vi.md
+    - 11. Light and Sound: 13_exp11_light_and_sound.vi.md
+  - Part Three – Soldering:
+    - Overview: 14_section_three_soldering.vi.md
+    - 12. Joining Two Wires Together: 15_exp12_joining_two_wires_together.vi.md
+    - 13. Roasting an LED: 16_exp13_roasting_an_led.vi.md
+    - 14. A Wearable Multivibrator: 17_exp14_a_wearable_multivibrator.vi.md
+  - Part Four – Chips, Ahoy!:
+    - Overview: 18_section_four_chips_ahoy.vi.md
+    - 15. Emitting a Pulse: 19_exp15_emitting_a_pulse.vi.md
+    - 16. Set Your Tone: 20_exp16_set_your_tone.vi.md
+    - 17. An Alarming Idea: 21_exp17_an_alarming_idea.vi.md
+    - 18. Reflex Tester: 22_exp18_reflex_tester.vi.md
+    - 19. Learning Logic: 23_exp19_learning_logic.vi.md
+    - 20. The Unlocker: 24_exp20_the_unlocker.vi.md
+    - 21. The Button Blocker: 25_exp21_the_button_blocker.vi.md
+    - 22. Flipping and Bouncing: 26_exp22_flipping_and_bouncing.vi.md
+    - 23. Nice Dice: 27_exp23_nice_dice.vi.md
+  - Part Five – What Next?:
+    - Overview: 28_section_five_what_next.vi.md
+    - 24. Magnetism: 29_exp24_magnetism.vi.md
+    - 25. Tabletop Power Generation: 30_exp25_tabletop_power_generation.vi.md
+    - 26. Speaker Destruction: 31_exp26_speaker_destruction.vi.md
+    - 27. Making a Coil React: 32_exp27_making_a_coil_react.vi.md
+    - 28. One Radio, No Solder, No Power: 33_exp28_one_radio_no_solder_no_power.vi.md
+    - 29. Hardware Meets Software: 34_exp29_hardware_meets_software.vi.md
+    - 30. Nicer Dice: 35_exp30_nicer_dice.vi.md
+  - 31. The Learning Process: 36_ch31_the_learning_process.vi.md
+  - A. Specifications: 37_appendix_a_specifications.vi.md
+  - B. Sources: 38_appendix_b_sources.vi.md
+  - ...
