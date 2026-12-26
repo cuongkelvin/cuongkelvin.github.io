@@ -1,0 +1,23 @@
+title: Lessons In Electric Circuits – Vol. I DC
+nav:
+  - Title Page: 00_lessons_in_electric_circuits_volume_i_dc.vi.md
+  - 1. Basic Concepts of Electricity: 01_ch01_basic_concepts_of_electricity.vi.md
+  - 2. Ohm's Law: 02_ch02_ohms_law.vi.md
+  - 3. Electrical Safety: 03_ch03_electrical_safety.vi.md
+  - 4. Scientific Notation and Metric Prefixes: 04_ch04_scientific_notation_and_metric_prefixes.vi.md
+  - 5. Series and Parallel Circuits: 05_ch05_series_and_parallel_circuits.vi.md
+  - 6. Divider Circuits and Kirchhoff's Laws: 06_ch06_divider_circuits_and_kirchhoffs_laws.vi.md
+  - 7. Series-Parallel Combination Circuits: 07_ch07_series_parallel_combination_circuits.vi.md
+  - 8. DC Metering Circuits: 08_ch08_dc_metering_circuits.vi.md
+  - 9. Electrical Instrumentation Signals: 09_ch09_electrical_instrumentation_signals.vi.md
+  - 10. DC Network Analysis: 10_ch10_dc_network_analysis.vi.md
+  - 11. Batteries and Power Systems: 11_ch11_batteries_and_power_systems.vi.md
+  - 12. Physics of Conductors and Insulators: 12_ch12_physics_of_conductors_and_insulators.vi.md
+  - 13. Capacitors: 13_ch13_capacitors.vi.md
+  - 14. Magnetism and Electromagnetism: 14_ch14_magnetism_and_electromagnetism.vi.md
+  - 15. Inductors: 15_ch15_inductors.vi.md
+  - 16. RC and L/R Time Constants: 16_ch16_rc_and_l_r_time_constants.vi.md
+  - A-1. About This Book: 17_appendix_a1_about_this_book.vi.md
+  - A-2. Contributor List: 18_appendix_a2_contributor_list.vi.md
+  - A-3. Design Science License: 19_appendix_a3_design_science_license.vi.md
+  - ...
