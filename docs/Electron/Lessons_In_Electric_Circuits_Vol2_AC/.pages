@@ -1,0 +1,21 @@
+title: Lessons In Electric Circuits – Vol. II AC
+nav:
+  - Title Page: 00_lessons_in_electric_circuits_volume_ii_ac.vi.md
+  - 1. Basic AC Theory: 01_ch01_basic_ac_theory.vi.md
+  - 2. Complex Numbers: 02_ch02_complex_numbers.vi.md
+  - 3. Reactance and Impedance – Inductive: 03_ch03_reactance_and_impedance_inductive.vi.md
+  - 4. Reactance and Impedance – Capacitive: 04_ch04_reactance_and_impedance_capacitive.vi.md
+  - 5. Reactance and Impedance – R, L and C: 05_ch05_reactance_and_impedance_r_l_and_c.vi.md
+  - 6. Resonance: 06_ch06_resonance.vi.md
+  - 7. Mixed-Frequency AC Signals: 07_ch07_mixed_frequency_ac_signals.vi.md
+  - 8. Filters: 08_ch08_filters.vi.md
+  - 9. Transformers: 09_ch09_transformers.vi.md
+  - 10. Polyphase AC Circuits: 10_ch10_polyphase_ac_circuits.vi.md
+  - 11. Power Factor: 11_ch11_power_factor.vi.md
+  - 12. AC Metering Circuits: 12_ch12_ac_metering_circuits.vi.md
+  - 13. AC Motors: 13_ch13_ac_motors.vi.md
+  - 14. Transmission Lines: 14_ch14_transmission_lines.vi.md
+  - A-1. About This Book: 15_appendix_a1_about_this_book.vi.md
+  - A-2. Contributor List: 16_appendix_a2_contributor_list.vi.md
+  - A-3. CC BY License: 17_appendix_a3_cc_by_license.vi.md
+  - ...

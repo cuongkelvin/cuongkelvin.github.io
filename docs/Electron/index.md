@@ -70,3 +70,26 @@ Bản dịch tiếng Việt, kèm hình minh họa của sách. Giáo trình m�
 - [A-1. About This Book](Lessons_In_Electric_Circuits_Vol1_DC/17_appendix_a1_about_this_book.vi.md)
 - [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol1_DC/18_appendix_a2_contributor_list.vi.md)
 - [A-3. Design Science License](Lessons_In_Electric_Circuits_Vol1_DC/19_appendix_a3_design_science_license.vi.md)
+
+## Theo sách *Lessons In Electric Circuits, Vol. II – AC*
+
+Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập tiếp theo về mạch điện xoay chiều: lý thuyết AC, số phức, điện kháng và trở kháng, cộng hưởng, bộ lọc, transformer, mạch nhiều pha, hệ số công suất, đo lường AC, motor AC và đường dây truyền dẫn.
+
+- [Title Page](Lessons_In_Electric_Circuits_Vol2_AC/00_lessons_in_electric_circuits_volume_ii_ac.vi.md)
+- [1. Basic AC Theory](Lessons_In_Electric_Circuits_Vol2_AC/01_ch01_basic_ac_theory.vi.md)
+- [2. Complex Numbers](Lessons_In_Electric_Circuits_Vol2_AC/02_ch02_complex_numbers.vi.md)
+- [3. Reactance and Impedance – Inductive](Lessons_In_Electric_Circuits_Vol2_AC/03_ch03_reactance_and_impedance_inductive.vi.md)
+- [4. Reactance and Impedance – Capacitive](Lessons_In_Electric_Circuits_Vol2_AC/04_ch04_reactance_and_impedance_capacitive.vi.md)
+- [5. Reactance and Impedance – R, L and C](Lessons_In_Electric_Circuits_Vol2_AC/05_ch05_reactance_and_impedance_r_l_and_c.vi.md)
+- [6. Resonance](Lessons_In_Electric_Circuits_Vol2_AC/06_ch06_resonance.vi.md)
+- [7. Mixed-Frequency AC Signals](Lessons_In_Electric_Circuits_Vol2_AC/07_ch07_mixed_frequency_ac_signals.vi.md)
+- [8. Filters](Lessons_In_Electric_Circuits_Vol2_AC/08_ch08_filters.vi.md)
+- [9. Transformers](Lessons_In_Electric_Circuits_Vol2_AC/09_ch09_transformers.vi.md)
+- [10. Polyphase AC Circuits](Lessons_In_Electric_Circuits_Vol2_AC/10_ch10_polyphase_ac_circuits.vi.md)
+- [11. Power Factor](Lessons_In_Electric_Circuits_Vol2_AC/11_ch11_power_factor.vi.md)
+- [12. AC Metering Circuits](Lessons_In_Electric_Circuits_Vol2_AC/12_ch12_ac_metering_circuits.vi.md)
+- [13. AC Motors](Lessons_In_Electric_Circuits_Vol2_AC/13_ch13_ac_motors.vi.md)
+- [14. Transmission Lines](Lessons_In_Electric_Circuits_Vol2_AC/14_ch14_transmission_lines.vi.md)
+- [A-1. About This Book](Lessons_In_Electric_Circuits_Vol2_AC/15_appendix_a1_about_this_book.vi.md)
+- [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol2_AC/16_appendix_a2_contributor_list.vi.md)
+- [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol2_AC/17_appendix_a3_cc_by_license.vi.md)

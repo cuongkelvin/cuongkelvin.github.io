@@ -17,4 +17,4 @@ Lưu trữ những kiến thức đã học về công việc, cuộc sống.
 - [**Software Architecture**](software_architecture/index.md): kiến trúc phần mềm và các đánh đổi khi thiết kế
 - [**Embedded Security & Safety**](embedded_security/index.md): an toàn và bảo mật cho hệ thống nhúng
 - [**NXP**](NXP/index.md): Layerscape, secure boot, kiến trúc mạng DPAA2
-- [**Electronics**](Electron/index.md): điện tử cơ bản qua thí nghiệm, mạch điện một chiều
+- [**Electronics**](Electron/index.md): điện tử cơ bản qua thí nghiệm, mạch điện một chiều và xoay chiều
