@@ -93,3 +93,25 @@ Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập tiếp the
 - [A-1. About This Book](Lessons_In_Electric_Circuits_Vol2_AC/15_appendix_a1_about_this_book.vi.md)
 - [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol2_AC/16_appendix_a2_contributor_list.vi.md)
 - [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol2_AC/17_appendix_a3_cc_by_license.vi.md)
+
+## Theo sách *Lessons In Electric Circuits, Vol. III – Semiconductors*
+
+Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập về linh kiện bán dẫn: lý thuyết bán dẫn, diode và chỉnh lưu, transistor BJT, JFET, MOSFET, thyristor, op-amp, mạch analog thực tế, bộ lọc tích cực, truyền động động cơ DC và AC, và đèn điện tử.
+
+- [Title Page](Lessons_In_Electric_Circuits_Vol3_Semiconductors/00_lessons_in_electric_circuits_volume_iii_semiconduc.vi.md)
+- [1. Amplifiers and Active Devices](Lessons_In_Electric_Circuits_Vol3_Semiconductors/01_ch01_amplifiers_and_active_devices.vi.md)
+- [2. Solid-State Device Theory](Lessons_In_Electric_Circuits_Vol3_Semiconductors/02_ch02_solid_state_device_theory.vi.md)
+- [3. Diodes and Rectifiers](Lessons_In_Electric_Circuits_Vol3_Semiconductors/03_ch03_diodes_and_rectifiers.vi.md)
+- [4. Bipolar Junction Transistors](Lessons_In_Electric_Circuits_Vol3_Semiconductors/04_ch04_bipolar_junction_transistors.vi.md)
+- [5. Junction Field-Effect Transistors](Lessons_In_Electric_Circuits_Vol3_Semiconductors/05_ch05_junction_field_effect_transistors.vi.md)
+- [6. Insulated-Gate Field-Effect Transistors](Lessons_In_Electric_Circuits_Vol3_Semiconductors/06_ch06_insulated_gate_field_effect_transistors.vi.md)
+- [7. Thyristors](Lessons_In_Electric_Circuits_Vol3_Semiconductors/07_ch07_thyristors.vi.md)
+- [8. Operational Amplifiers](Lessons_In_Electric_Circuits_Vol3_Semiconductors/08_ch08_operational_amplifiers.vi.md)
+- [9. Practical Analog Semiconductor Circuits](Lessons_In_Electric_Circuits_Vol3_Semiconductors/09_ch09_practical_analog_semiconductor_circuits.vi.md)
+- [10. Active Filters](Lessons_In_Electric_Circuits_Vol3_Semiconductors/10_ch10_active_filters.vi.md)
+- [11. DC Motor Drives](Lessons_In_Electric_Circuits_Vol3_Semiconductors/11_ch11_dc_motor_drives.vi.md)
+- [12. Inverters and AC Motor Drives](Lessons_In_Electric_Circuits_Vol3_Semiconductors/12_ch12_inverters_and_ac_motor_drives.vi.md)
+- [13. Electron Tubes](Lessons_In_Electric_Circuits_Vol3_Semiconductors/13_ch13_electron_tubes.vi.md)
+- [A-1. About This Book](Lessons_In_Electric_Circuits_Vol3_Semiconductors/14_appendix_a1_about_this_book.vi.md)
+- [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol3_Semiconductors/15_appendix_a2_contributor_list.vi.md)
+- [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol3_Semiconductors/16_appendix_a3_cc_by_license.vi.md)
