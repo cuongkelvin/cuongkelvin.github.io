@@ -1,0 +1,17 @@
+title: Lessons In Electric Circuits – Vol. V Reference
+nav:
+  - Title Page: 00_lessons_in_electric_circuits_volume_v_reference.vi.md
+  - 1. Useful Equations and Conversion Factors: 01_ch01_useful_equations_and_conversion_factors.vi.md
+  - 2. Color Codes: 02_ch02_color_codes.vi.md
+  - 3. Conductor and Insulator Tables: 03_ch03_conductor_and_insulator_tables.vi.md
+  - 4. Algebra Reference: 04_ch04_algebra_reference.vi.md
+  - 5. Trigonometry Reference: 05_ch05_trigonometry_reference.vi.md
+  - 6. Calculus Reference: 06_ch06_calculus_reference.vi.md
+  - 7. Using the SPICE Simulator: 07_ch07_using_the_spice_circuit_simulation_program.vi.md
+  - 8. Troubleshooting – Theory and Practice: 08_ch08_troubleshooting_theory_and_practice.vi.md
+  - 9. Circuit Schematic Symbols: 09_ch09_circuit_schematic_symbols.vi.md
+  - 10. Periodic Table of the Elements: 10_ch10_periodic_table_of_the_elements.vi.md
+  - A-1. About This Book: 11_appendix_a1_about_this_book.vi.md
+  - A-2. Contributor List: 12_appendix_a2_contributor_list.vi.md
+  - A-3. CC BY License: 13_appendix_a3_cc_by_license.vi.md
+  - ...

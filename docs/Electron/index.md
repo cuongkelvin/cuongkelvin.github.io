@@ -140,3 +140,22 @@ Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập về đi�
 - [A-1. About This Book](Lessons_In_Electric_Circuits_Vol4_Digital/17_appendix_a1_about_this_book.vi.md)
 - [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol4_Digital/18_appendix_a2_contributor_list.vi.md)
 - [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol4_Digital/19_appendix_a3_cc_by_license.vi.md)
+
+## Theo sách *Lessons In Electric Circuits, Vol. V – Reference*
+
+Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập tra cứu đi kèm bộ sách: công thức và hệ số chuyển đổi, mã màu, bảng vật dẫn và cách điện, ôn đại số, lượng giác, giải tích, cách dùng SPICE, xử lý sự cố, ký hiệu sơ đồ mạch và bảng tuần hoàn.
+
+- [Title Page](Lessons_In_Electric_Circuits_Vol5_Reference/00_lessons_in_electric_circuits_volume_v_reference.vi.md)
+- [1. Useful Equations and Conversion Factors](Lessons_In_Electric_Circuits_Vol5_Reference/01_ch01_useful_equations_and_conversion_factors.vi.md)
+- [2. Color Codes](Lessons_In_Electric_Circuits_Vol5_Reference/02_ch02_color_codes.vi.md)
+- [3. Conductor and Insulator Tables](Lessons_In_Electric_Circuits_Vol5_Reference/03_ch03_conductor_and_insulator_tables.vi.md)
+- [4. Algebra Reference](Lessons_In_Electric_Circuits_Vol5_Reference/04_ch04_algebra_reference.vi.md)
+- [5. Trigonometry Reference](Lessons_In_Electric_Circuits_Vol5_Reference/05_ch05_trigonometry_reference.vi.md)
+- [6. Calculus Reference](Lessons_In_Electric_Circuits_Vol5_Reference/06_ch06_calculus_reference.vi.md)
+- [7. Using the SPICE Simulator](Lessons_In_Electric_Circuits_Vol5_Reference/07_ch07_using_the_spice_circuit_simulation_program.vi.md)
+- [8. Troubleshooting – Theory and Practice](Lessons_In_Electric_Circuits_Vol5_Reference/08_ch08_troubleshooting_theory_and_practice.vi.md)
+- [9. Circuit Schematic Symbols](Lessons_In_Electric_Circuits_Vol5_Reference/09_ch09_circuit_schematic_symbols.vi.md)
+- [10. Periodic Table of the Elements](Lessons_In_Electric_Circuits_Vol5_Reference/10_ch10_periodic_table_of_the_elements.vi.md)
+- [A-1. About This Book](Lessons_In_Electric_Circuits_Vol5_Reference/11_appendix_a1_about_this_book.vi.md)
+- [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol5_Reference/12_appendix_a2_contributor_list.vi.md)
+- [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol5_Reference/13_appendix_a3_cc_by_license.vi.md)
