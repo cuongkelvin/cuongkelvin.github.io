@@ -115,3 +115,28 @@ Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập về linh 
 - [A-1. About This Book](Lessons_In_Electric_Circuits_Vol3_Semiconductors/14_appendix_a1_about_this_book.vi.md)
 - [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol3_Semiconductors/15_appendix_a2_contributor_list.vi.md)
 - [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol3_Semiconductors/16_appendix_a3_cc_by_license.vi.md)
+
+## Theo sách *Lessons In Electric Circuits, Vol. IV – Digital*
+
+Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập về điện tử số: hệ đếm và số học nhị phân, cổng logic, relay và ladder logic, đại số Boole, bìa Karnaugh, mạch tổ hợp và tuần tự, thanh ghi dịch, chuyển đổi digital-analog, truyền thông số, bộ nhớ và nguyên lý máy tính số.
+
+- [Title Page](Lessons_In_Electric_Circuits_Vol4_Digital/00_lessons_in_electric_circuits_volume_iv_digital.vi.md)
+- [1. Numeration Systems](Lessons_In_Electric_Circuits_Vol4_Digital/01_ch01_numeration_systems.vi.md)
+- [2. Binary Arithmetic](Lessons_In_Electric_Circuits_Vol4_Digital/02_ch02_binary_arithmetic.vi.md)
+- [3. Logic Gates](Lessons_In_Electric_Circuits_Vol4_Digital/03_ch03_logic_gates.vi.md)
+- [4. Switches](Lessons_In_Electric_Circuits_Vol4_Digital/04_ch04_switches.vi.md)
+- [5. Electromechanical Relays](Lessons_In_Electric_Circuits_Vol4_Digital/05_ch05_electromechanical_relays.vi.md)
+- [6. Ladder Logic](Lessons_In_Electric_Circuits_Vol4_Digital/06_ch06_ladder_logic.vi.md)
+- [7. Boolean Algebra](Lessons_In_Electric_Circuits_Vol4_Digital/07_ch07_boolean_algebra.vi.md)
+- [8. Karnaugh Mapping](Lessons_In_Electric_Circuits_Vol4_Digital/08_ch08_karnaugh_mapping.vi.md)
+- [9. Combinational Logic Functions](Lessons_In_Electric_Circuits_Vol4_Digital/09_ch09_combinational_logic_functions.vi.md)
+- [10. Multivibrators](Lessons_In_Electric_Circuits_Vol4_Digital/10_ch10_multivibrators.vi.md)
+- [11. Sequential Circuits](Lessons_In_Electric_Circuits_Vol4_Digital/11_ch11_sequential_circuits.vi.md)
+- [12. Shift Registers](Lessons_In_Electric_Circuits_Vol4_Digital/12_ch12_shift_registers.vi.md)
+- [13. Digital-Analog Conversion](Lessons_In_Electric_Circuits_Vol4_Digital/13_ch13_digital_analog_conversion.vi.md)
+- [14. Digital Communication](Lessons_In_Electric_Circuits_Vol4_Digital/14_ch14_digital_communication.vi.md)
+- [15. Digital Storage (Memory)](Lessons_In_Electric_Circuits_Vol4_Digital/15_ch15_digital_storage_memory.vi.md)
+- [16. Principles of Digital Computing](Lessons_In_Electric_Circuits_Vol4_Digital/16_ch16_principles_of_digital_computing.vi.md)
+- [A-1. About This Book](Lessons_In_Electric_Circuits_Vol4_Digital/17_appendix_a1_about_this_book.vi.md)
+- [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol4_Digital/18_appendix_a2_contributor_list.vi.md)
+- [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol4_Digital/19_appendix_a3_cc_by_license.vi.md)
