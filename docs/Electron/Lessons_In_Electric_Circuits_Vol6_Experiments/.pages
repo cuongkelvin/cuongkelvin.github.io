@@ -1,0 +1,15 @@
+title: Lessons In Electric Circuits – Vol. VI Experiments
+nav:
+  - Title Page: 00_lessons_in_electric_circuits_volume_vi_experiments.vi.md
+  - 1. Introduction: 01_ch01_introduction.vi.md
+  - 2. Basic Concepts and Test Equipment: 02_ch02_basic_concepts_and_test_equipment.vi.md
+  - 3. DC Circuits: 03_ch03_dc_circuits.vi.md
+  - 4. AC Circuits: 04_ch04_ac_circuits.vi.md
+  - 5. Discrete Semiconductor Circuits: 05_ch05_discrete_semiconductor_circuits.vi.md
+  - 6. Analog Integrated Circuits: 06_ch06_analog_integrated_circuits.vi.md
+  - 7. Digital Integrated Circuits: 07_ch07_digital_integrated_circuits.vi.md
+  - 8. 555 Timer Circuits: 08_ch08_555_timer_circuits.vi.md
+  - A-1. About This Book: 09_appendix_a1_about_this_book.vi.md
+  - A-2. Contributor List: 10_appendix_a2_contributor_list.vi.md
+  - A-3. CC BY License: 11_appendix_a3_cc_by_license.vi.md
+  - ...

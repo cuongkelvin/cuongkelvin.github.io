@@ -159,3 +159,20 @@ Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập tra cứu 
 - [A-1. About This Book](Lessons_In_Electric_Circuits_Vol5_Reference/11_appendix_a1_about_this_book.vi.md)
 - [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol5_Reference/12_appendix_a2_contributor_list.vi.md)
 - [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol5_Reference/13_appendix_a3_cc_by_license.vi.md)
+
+## Theo sách *Lessons In Electric Circuits, Vol. VI – Experiments*
+
+Bản dịch tiếng Việt, kèm hình minh họa của sách. Tập thí nghiệm thực hành đi kèm bộ sách: dụng cụ đo và khái niệm cơ bản, rồi các bài lắp mạch DC, AC, bán dẫn rời, IC analog, IC digital và mạch định thời 555.
+
+- [Title Page](Lessons_In_Electric_Circuits_Vol6_Experiments/00_lessons_in_electric_circuits_volume_vi_experiments.vi.md)
+- [1. Introduction](Lessons_In_Electric_Circuits_Vol6_Experiments/01_ch01_introduction.vi.md)
+- [2. Basic Concepts and Test Equipment](Lessons_In_Electric_Circuits_Vol6_Experiments/02_ch02_basic_concepts_and_test_equipment.vi.md)
+- [3. DC Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/03_ch03_dc_circuits.vi.md)
+- [4. AC Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/04_ch04_ac_circuits.vi.md)
+- [5. Discrete Semiconductor Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/05_ch05_discrete_semiconductor_circuits.vi.md)
+- [6. Analog Integrated Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/06_ch06_analog_integrated_circuits.vi.md)
+- [7. Digital Integrated Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/07_ch07_digital_integrated_circuits.vi.md)
+- [8. 555 Timer Circuits](Lessons_In_Electric_Circuits_Vol6_Experiments/08_ch08_555_timer_circuits.vi.md)
+- [A-1. About This Book](Lessons_In_Electric_Circuits_Vol6_Experiments/09_appendix_a1_about_this_book.vi.md)
+- [A-2. Contributor List](Lessons_In_Electric_Circuits_Vol6_Experiments/10_appendix_a2_contributor_list.vi.md)
+- [A-3. CC BY License](Lessons_In_Electric_Circuits_Vol6_Experiments/11_appendix_a3_cc_by_license.vi.md)
